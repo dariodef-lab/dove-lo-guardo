@@ -42,7 +42,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git add docs/data.json data/cache.json
-          git diff --cached --quiet || (git commit -m "Aggiorna watchlist" && git push)
+          git diff --cached --quiet && exit 0
+          git commit -m "Aggiorna watchlist"
+          # se nel frattempo il repository è cambiato, riallinea e riprova
+          git push || (git pull --rebase origin main && git push)
 
       - uses: actions/configure-pages@v5
         continue-on-error: true
