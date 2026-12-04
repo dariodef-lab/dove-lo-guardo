@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-04T12:32:26+00:00",
+ "updated": "2026-12-04T12:42:50+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -76,6 +76,17 @@
      }
     ]
    },
+   "title_it": "Io sono nessuno 2",
+   "backdrop": "https://images.justwatch.com/backdrop/331205860/s1920/nobody-2.jpg",
+   "desc": "Il padre di periferia Hutch Mansell, un ex assassino letale, viene riportato nel suo passato violento dopo aver sventato un'invasione domestica, innescando una catena di eventi che svela i segreti sul passato di sua moglie Becca e sul suo.",
+   "runtime": 89,
+   "genres": [
+    "act",
+    "cmy",
+    "crm",
+    "trl"
+   ],
+   "imdb": 6.3,
    "found": true,
    "added": "2026-12-04"
   },
@@ -135,6 +146,14 @@
      }
     ]
    },
+   "title_it": "Paranormal Activity",
+   "backdrop": "https://images.justwatch.com/backdrop/336048086/s1920/paranormal-activity.jpg",
+   "desc": "Due ragazzi, Micah e Katie, si trasferiscono in una nuova casa, nella periferia di San Diego, dove cominciano presto ad avvertire la presenza di una misteriosa entità che si manifesta soprattutto di notte e si convincono che la propria abitazione sia infestata da uno spirito malefico. Un po' per gioco, un po' per provare la sua nuova telecamera, di cui è particolarmente fiero, Micah decide di riprendere quasi tutto ciò che fanno lui e Katie, ma soprattutto di lasciare la telecamera accesa nella loro camera da letto, di notte, per verificare se effettivamente accada qualcosa mentre dormono. La presenza della videocamera sembra tuttavia scatenare un'escalation di attività paranormali e a soffrirne è soprattutto Katie, che si sente direttamente perseguitata dall'entità negativa.",
+   "runtime": 86,
+   "genres": [
+    "hrr"
+   ],
+   "imdb": 6.3,
    "found": true,
    "added": "2026-12-04"
   },
@@ -220,6 +239,15 @@
      }
     ]
    },
+   "title_it": "Blow",
+   "backdrop": "https://images.justwatch.com/backdrop/322514674/s1920/blow.jpg",
+   "desc": "George Jung è figlio di un operaio spesso in lite con la moglie che ritiene guadagni troppo poco. Non appena diventa adulto riesce in poco tempo a diventare il punto di riferimento negli States degli anni Sessanta per il traffico della cocaina colombiana. L'ascesa resistibile di un giovane che riesce ad avere talmente tanti soldi da non sapere fisicamente dove metterli in casa che viene catturato due volte dall'FBI e la seconda volta è per una condanna a 60 anni",
+   "runtime": 124,
+   "genres": [
+    "crm",
+    "drm"
+   ],
+   "imdb": 7.5,
    "found": true,
    "added": "2026-12-04"
   },
@@ -241,6 +269,17 @@
      }
     ]
    },
+   "title_it": "The Irishman",
+   "backdrop": "https://images.justwatch.com/backdrop/159383782/s1920/the-irishman.jpg",
+   "desc": "Frank Sheeran è un sicario della mafia e veterano della seconda guerra mondiale che sviluppa le sue abilità da esecutore criminale durante il suo servizio in Italia. Diventato vecchio, Sheeran riflette sugli eventi che hanno definito la sua carriera di sicario, in particolare il ruolo che ha avuto nella scomparsa del leader sindacale Jimmy Hoffa, suo amico di vecchia data, e del suo coinvolgimento con la famiglia criminale Bufalino.",
+   "runtime": 209,
+   "genres": [
+    "crm",
+    "drm",
+    "hst",
+    "trl"
+   ],
+   "imdb": 7.8,
    "found": true,
    "added": "2026-12-04"
   },
@@ -350,6 +389,15 @@
      }
     ]
    },
+   "title_it": "Matrix",
+   "backdrop": "https://images.justwatch.com/backdrop/8668185/s1920/the-matrix.jpg",
+   "desc": "Seguendo un tatuaggio sulla spalla di una ragazza, l'hacker Neo scopre che la cosiddetta \"realtà\" è solo un impulso elettrico fornito al cervello degli umani da un'intelligenza artificiale. Per sopravvivere alla catastrofe l'umanità ha infatti avuto bisogno delle macchine, ma queste hanno vinto e necessitano degli uomini come fonte di energia. L'illusione in cui li fanno vivere è quindi finalizzata a \"coltivarli\" meglio. Nessuno è a conoscenza del tempo che è passato da quando il neurosimulatore ha assegnato una data fittizia al tempo. Solo Neo, con l'aiuto del pirata informatico Morpheus e della bella Trinity, può tentare di scoprire la verità, ma non sarà un'impresa facile.",
+   "runtime": 136,
+   "genres": [
+    "act",
+    "scf"
+   ],
+   "imdb": 8.7,
    "found": true,
    "added": "2026-12-04"
   },
@@ -383,6 +431,15 @@
      }
     ]
    },
+   "title_it": "I sette samurai",
+   "backdrop": "https://images.justwatch.com/backdrop/8671176/s1920/i-sette-samurai.jpg",
+   "desc": "Nel Giappone del XVI secolo in cui orde di soldati sbandati e dediti al brigantaggio saccheggiano le campagne, la popolazione di un povero villaggio decide di ricorrere ai samurai, nobile casta di soldati di ventura, nella speranza di trovare qualcuno disposto a impegnarsi in un'impresa così umile e così poco remunerata. Li trovano.",
+   "runtime": 207,
+   "genres": [
+    "act",
+    "drm"
+   ],
+   "imdb": 8.6,
    "found": true,
    "added": "2026-12-04"
   },
@@ -468,6 +525,16 @@
      }
     ]
    },
+   "title_it": "Psyco",
+   "backdrop": "https://images.justwatch.com/backdrop/315430040/s1920/psycho-1960.jpg",
+   "desc": "Marion Crane, impiegata in una società immobiliare, scappa con 40.000$ rubati dalle casse della ditta. Durante la fuga verso casa del fidanzato però, decide di fermarsi nel Motel gestito dal giovane Norman Bates e dalla madre, che però vive rintanata nella casa attigua al Motel stesso.  Il capolavoro di Alfred Hitchcock.",
+   "runtime": 109,
+   "genres": [
+    "drm",
+    "hrr",
+    "trl"
+   ],
+   "imdb": 8.5,
    "found": true,
    "added": "2026-12-04"
   },
@@ -533,6 +600,16 @@
      }
     ]
    },
+   "title_it": "Strade perdute",
+   "backdrop": "https://images.justwatch.com/backdrop/301112093/s1920/lost-highway.jpg",
+   "desc": "Fred Madison è un musicista sposato ad una splendida dark lady; il sospetto che la moglie lo tradisca lo induce a perdere la fiducia in se stesso e in lei, fino a trascinarlo in una spirale di follia e violenza inaudite...",
+   "runtime": 134,
+   "genres": [
+    "drm",
+    "trl",
+    "eur"
+   ],
+   "imdb": 7.6,
    "found": true,
    "added": "2026-12-04"
   },
@@ -545,6 +622,16 @@
    "poster": "https://images.justwatch.com/poster/312390699/s718/.jpg",
    "release": "1966-07-15",
    "offers": {},
+   "title_it": "Il volto di un altro",
+   "backdrop": "https://images.justwatch.com/backdrop/306584455/s1920/.jpg",
+   "desc": "Un uomo d'affari con una faccia sfigurata ottiene una maschera realistica dal suo medico, ma la maschera inizia ad alterare la sua personalità.",
+   "runtime": 122,
+   "genres": [
+    "drm",
+    "trl",
+    "scf"
+   ],
+   "imdb": 7.8,
    "found": true,
    "added": "2026-12-04"
   },
@@ -578,6 +665,16 @@
      }
     ]
    },
+   "title_it": "Anatomia di un rapimento",
+   "backdrop": "https://images.justwatch.com/backdrop/353593670/s1920/anatomia-di-un-rapimento.jpg",
+   "desc": "Il figlio di un autista viene rapito, ma è il frutto di un errore di persona. Il vero oggetto del desiderio per lo studente protagonista era il figlio di un industriale. Il commissario di polizia indaga in ricerca del rapitore e si addentrerà nei gironi di un inferno senza uscita.",
+   "runtime": 142,
+   "genres": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 8.4,
    "found": true,
    "added": "2026-12-04"
   },
@@ -645,6 +742,17 @@
      }
     ]
    },
+   "title_it": "Il cielo sopra Berlino",
+   "backdrop": "https://images.justwatch.com/backdrop/119949997/s1920/il-cielo-sopra-berlino.jpg",
+   "desc": "Due angeli, Damiel e Cassiel, scendono dal cielo sopra Berlino sulla città ed osservano il comportamento degli umani, la loro disperazione, ma non possono fare nulla per aiutarli. Alla fine Damiel, innamoratosi di una bella trapezista dal cuore puro, perderà la sua condizione di angelo e resterà nella città.",
+   "runtime": 128,
+   "genres": [
+    "drm",
+    "fnt",
+    "rma",
+    "eur"
+   ],
+   "imdb": 7.9,
    "found": true,
    "added": "2026-12-04"
   },
@@ -730,6 +838,15 @@
      }
     ]
    },
+   "title_it": "Enemy",
+   "backdrop": "https://images.justwatch.com/backdrop/42359541/s1920/enemy.jpg",
+   "desc": "Jake Gyllenhaal è un insegnante di storia depresso che un giorno scopre all'interno di un film la presenza di un attore totalmente identico a se stesso, così com'era cinque anni prima. Parte quindi alla ricerca dell'uomo misterioso.",
+   "runtime": 91,
+   "genres": [
+    "drm",
+    "trl"
+   ],
+   "imdb": 6.8,
    "found": true,
    "added": "2026-12-04"
   },
@@ -759,6 +876,15 @@
      }
     ]
    },
+   "title_it": "This Is England",
+   "backdrop": "https://images.justwatch.com/backdrop/343208330/s1920/this-is-england.jpg",
+   "desc": "Luglio 1983. Shaun ha 12 dodici anni, vive con sua mamma, suo padre è morto nella guerra delle Falkland. A scuola è vittima del bullismo ed è considerato da tutti un perdente, proprio in questo periodo turbolento, Shaun si trova sempre più isolato dal resto dei giovani ragazzi e passa le giornate alla spiaggia praticamente solo. Dopo l'ennesimo litigio a scuola, dovuto al suo abbigliamento ritenuto da sfigato con i pantaloni a zampa di elefante, Shaun incontra un gruppo di skinheads che sembrano non curarsi dei suoi vestiti. Grazie a loro troverà degli amici veri che lo faranno sentire parte di qualcosa e il coraggio che gli è sempre mancato, riuscendo a respingere la timidezza per conoscere Smell, una ragazza più grande di lui.",
+   "runtime": 102,
+   "genres": [
+    "crm",
+    "drm"
+   ],
+   "imdb": 7.7,
    "found": true,
    "added": "2026-12-04"
   },
@@ -844,6 +970,15 @@
      }
     ]
    },
+   "title_it": "The Great Beauty",
+   "backdrop": "https://images.justwatch.com/backdrop/339897137/s1920/the-great-beauty.jpg",
+   "desc": "Scrittore di un solo libro giovanile, \"L'apparato umano\", Jep Gambardella, giornalista di costume, critico teatrale, opinionista tuttologo, compie sessantacinque anni chiamando a sé, in una festa barocca e cafona, il campionario freaks di amici e conoscenti con cui ama trascorrere infinite serate sul bordo del suo terrazzo con vista sul Colosseo. Trasferitosi a Roma in giovane età, come un novello vitellone in cerca di fortuna, Jep rifluisce presto nel girone dantesco dell'alto borgo, diventandone il cantore supremo, il divo disincantato. Jep Gambardella tutti seduce e tutti fustiga con la sua lingua affilata, la sua intelligenza acuta, la sua disincantata ironia.",
+   "runtime": 141,
+   "genres": [
+    "drm",
+    "eur"
+   ],
+   "imdb": 7.7,
    "found": true,
    "added": "2026-12-04"
   },
@@ -911,6 +1046,14 @@
      }
     ]
    },
+   "title_it": "Aftersun",
+   "backdrop": "https://images.justwatch.com/backdrop/302228381/s1920/aftersun.jpg",
+   "desc": "In un resort che ha visto giorni migliori, l’undicenne Sophie si gode i rari momenti che riesce a trascorrere con suo padre, l’idealista e amorevole Calum. Vent’anni dopo, il ricordo della loro ultima vacanza diventa un ritratto potente e straziante del loro rapporto.",
+   "runtime": 102,
+   "genres": [
+    "drm"
+   ],
+   "imdb": 7.6,
    "found": true,
    "added": "2026-12-04"
   },
@@ -996,6 +1139,15 @@
      }
     ]
    },
+   "title_it": "Buon compleanno Mr. Grape",
+   "backdrop": "https://images.justwatch.com/backdrop/778323/s1920/buon-compleanno-mr-grape.jpg",
+   "desc": "Endora, una sperduta cittadina dell'Iowa, popolazione 1091 anime. Gilbert è un giovane uomo, poco più che un ragazzo. Ha una madre il cui peso, oltre 250 chili, sta lentamente distruggendo le fondamenta della casa. Non esce di casa da anni e vive mangiando, fumando e guardando la televisione in continuazione, tanto da essere diventata una sorta di mostruosa attrazione per i ragazzini che vengono a spiarla dalla finestra. Il fratello minore di Gilbert è handicappato. Incapace di badare a se stesso, ma capacissimo di mettersi nei guai, è sorvegliato e accudito amorevolmente da Gilbert. Un giorno arriva a Endora una sconosciuta che scatena una serie di eventi inaspettati.",
+   "runtime": 118,
+   "genres": [
+    "drm",
+    "rma"
+   ],
+   "imdb": 7.7,
    "found": true,
    "added": "2026-12-04"
   },
@@ -1051,6 +1203,17 @@
      }
     ]
    },
+   "title_it": "Hiroshima Mon Amour",
+   "backdrop": "https://images.justwatch.com/backdrop/348783659/s1920/hiroshima-mon-amour.jpg",
+   "desc": "In Giappone per un film sulla pace, un'attrice francese ha una relazione appassionata con un architetto giapponese. Questo amore le ricorda quello che durante la guerra ebbe nella nativa Nevers con un giovane soldato tedesco, ucciso sotto i suoi occhi. Sa benissimo che il tempo, così come ha cancellato quel dolore, cancellerà il suo nuovo amore rendendo, però, la passione presente ancora più travolgente.",
+   "runtime": 92,
+   "genres": [
+    "drm",
+    "hst",
+    "rma",
+    "eur"
+   ],
+   "imdb": 7.8,
    "found": true,
    "added": "2026-12-04"
   },
@@ -1128,6 +1291,16 @@
      }
     ]
    },
+   "title_it": "Blow-up",
+   "backdrop": "https://images.justwatch.com/backdrop/334403940/s1920/blow-up.jpg",
+   "desc": "Un fotografo di moda il cui mondo è fatto da passerelle, musica pop, droga e sesso facile trova la propria vita vuota e noiosa. Durante un set fotografico scatta l'istantanea di un omicidio, ma non se ne accorgerà fino a quando non svilupperà la pellicola. A quel punto continuerà a zoomare fino ai più piccoli dettagli per risolvere il caso.",
+   "runtime": 111,
+   "genres": [
+    "drm",
+    "trl",
+    "eur"
+   ],
+   "imdb": 7.4,
    "found": true,
    "added": "2026-12-04"
   },
@@ -1161,6 +1334,15 @@
      }
     ]
    },
+   "title_it": "Non aprite quella porta - Parte 2",
+   "backdrop": "https://images.justwatch.com/backdrop/335427471/s1920/non-aprite-quella-porta-parte-2.jpg",
+   "desc": "Nel Texas (siamo nel 1973) varie persone sono misteriosamente sparite nel nulla, tra gli altri il giovane congiunto dello sceriffo Lefty che ha giurato vendetta e che un giorno viene chiamato via radio presso una macchina, letteralmente insanguinata e tagliata in due da una gigantesca motosega. Stretch, una ragazza che lavora presso una trasmittente locale, è in possesso della registrazione di una conversazione svoltasi la sera prima tra la stazione in parola e due ragazzi occupanti la vettura, ad un certo momento terrorizzati da eventi inesplicabili. Scomparsi i suddetti, Stretch pensa bene di consegnare il nastro allo sceriffo, però due specie di mostri umani le piombano in ufficio, distruggendo tutto con una motosega, quasi massacrando il suo compagno di lavoro e recando il corpo di quest'ultimo in una loro spaventosa dimora sotterranea in aperta campagna.",
+   "runtime": 100,
+   "genres": [
+    "cmy",
+    "hrr"
+   ],
+   "imdb": 5.6,
    "found": true,
    "added": "2026-12-04"
   },
@@ -1242,6 +1424,16 @@
      }
     ]
    },
+   "title_it": "Hamnet - Nel nome del figlio",
+   "backdrop": "https://images.justwatch.com/backdrop/341426927/s1920/hamnet.jpg",
+   "desc": "In un bosco, una giovane donna dorme rannicchiata nella culla formata dalla radice emersa di un albero secolare: è vestita di rosso cupo, accompagnata da un falco che risponde ai suoi richiami, conosce erbe e pozioni, si dice non sia nata da sua madre ma da una donna venuta da lontano. Si chiama Agnes e quando Will la vede se ne innamora subito. Will è il giovane William Shakespeare, che riesce a sposarla nonostante l’ostilità delle famiglie e ad avere con lei tre figli, Susannah e i gemelli Judith e Hamnet. Ma un lutto li colpisce, quando il drammaturgo lavora già a Londra, e Hamnet diventa Hamlet. Tratta dal romanzo del 2020 di Maggie O’Farrell, la storia di Agnes (più che di William), intessuta di magia e femminilità.",
+   "runtime": 125,
+   "genres": [
+    "drm",
+    "hst",
+    "rma"
+   ],
+   "imdb": 7.8,
    "found": true,
    "added": "2026-12-04"
   },
@@ -1293,6 +1485,16 @@
      }
     ]
    },
+   "title_it": "Metropolis",
+   "backdrop": "https://images.justwatch.com/backdrop/258882665/s1920/metropolis-1927.jpg",
+   "desc": "Nel 2026 in una megalopoli a due livelli gli operai che lavorano come schiavi nei sotterranei sono incitati alla rivolta da un robot femmineo che riproduce le fattezze di una di loro, la mite e pia Maria. L'ha costruito uno scienziato al servizio dei padroni che vuole vendicarsi del potente John Fredersen, dominatore della città. La rivolta provoca un'inondazione che colpisce i quartieri operai finché, sollecitato da Maria, Freder, figlio di Fredersen, fa da mediatore tra padroni e operai. È nato un nuovo patto sociale. Realizzato nel 1926 a costi così alti che rischiarono di far fallire la UFA, fu proiettato a Berlino il 10-1-1927. Ne esistono varie copie, ciascuna diversa dall'altra per durata e montaggio.",
+   "runtime": 148,
+   "genres": [
+    "drm",
+    "scf",
+    "eur"
+   ],
+   "imdb": 8.2,
    "found": true,
    "added": "2026-12-04"
   },
@@ -1386,6 +1588,15 @@
      }
     ]
    },
+   "title_it": "“Cime Tempestose”",
+   "backdrop": "https://images.justwatch.com/backdrop/338760977/s1920/wuthering-heights.jpg",
+   "desc": "Una storia d'amore appassionata e tumultuosa ambientata sullo sfondo delle brughiere dello Yorkshire, che esplora la relazione intensa e distruttiva tra Heathcliff e Catherine Earnshaw.",
+   "runtime": 136,
+   "genres": [
+    "drm",
+    "rma"
+   ],
+   "imdb": 6.1,
    "found": true,
    "added": "2026-12-04"
   },
@@ -1467,6 +1678,17 @@
      }
     ]
    },
+   "title_it": "The Imitation Game",
+   "backdrop": "https://images.justwatch.com/backdrop/354912972/s1920/the-imitation-game.jpg",
+   "desc": "Manchester, primi anni '50. Alan Turing, brillante matematico ed esperto di crittografia, viene interrogato dall'agente di polizia che lo ha arrestato per atti osceni. Turing inizia a raccontare la sua storia partendo dall'episodio di maggiore rilevanza pubblica: il periodo, durante la Seconda Guerra Mondiale, in cui fu affidato a lui e ad un piccolo gruppo di cervelloni, fra cui un campione di scacchi e un'esperta di enigmistica, il compito di decrittare il codice Enigma, ideato dai Nazisti per comunicare le loro operazioni militari in forma segreta. È il primo di una serie di flashback che scandaglieranno la vita dello scienziato morto suicida a 41 anni e considerato oggi uno dei padri dell'informatica in quanto ideatore di una macchina progenitrice del computer.",
+   "runtime": 113,
+   "genres": [
+    "drm",
+    "hst",
+    "trl",
+    "war"
+   ],
+   "imdb": 8,
    "found": true,
    "added": "2026-12-04"
   },
@@ -1540,6 +1762,15 @@
      }
     ]
    },
+   "title_it": "The Apprentice - Alle origini di Trump",
+   "backdrop": "https://images.justwatch.com/backdrop/319889730/s1920/the-apprentice-2024.jpg",
+   "desc": "New York, anni '70. Determinato a uscire dall'ombra del potente padre e a farsi un nome nel settore immobiliare di Manhattan, l’aspirante magnate Donald J. Trump agli inizi della sua carriera incontra l'uomo che diventerà una delle figure più importanti della sua vita: il faccendiere Roy Cohn. Vedendo del potenziale in Trump, il controverso avvocato — che aveva ottenuto le condanne per spionaggio contro Julius ed Ethel Rosenberg e aveva investigato sui sospetti comunisti insieme al senatore McCarthy — insegna al suo nuovo allievo come accumulare ricchezza e potere con l'inganno, l'intimidazione e la manipolazione mediatica.  Il resto è storia.",
+   "runtime": 122,
+   "genres": [
+    "drm",
+    "hst"
+   ],
+   "imdb": 7.1,
    "found": true,
    "added": "2026-12-04"
   },
@@ -1589,6 +1820,14 @@
      }
     ]
    },
+   "title_it": "Il ladro",
+   "backdrop": "https://images.justwatch.com/backdrop/334958795/s1920/il-ladro.jpg",
+   "desc": "Manny Ballyster è un povero suonatore di contrabbasso che a stento riesce a mantenere la sua famiglia. Ciononostante è soddisfatto della sua vita dedicata tutta al lavoro e ai suoi affetti. Una sera, rientrando a casa, trova ancora sveglia la moglie Rosa, che a causa di un forte mal di denti non è riuscita ad addormentarsi. Il dentista che viene chiamato a visitarla dichiara che per la cura servono trecento dollari, una cifra altissima per Manny che si trova nella condizione di dover chiedere un prestito. La mattina seguente si reca così presso l'agenzia di una Compagnia d'Assicurazione e qui succede l'imprevedibile: alcune impiegate credono di riconoscere in lui il delinquente che qualche giorno prima aveva commesso una rapina nell'agenzia. Da quel momento tutto sembra mettersi contro il povero suonatore finchè?...",
+   "runtime": 105,
+   "genres": [
+    "drm"
+   ],
+   "imdb": 7.4,
    "found": true,
    "added": "2026-12-04"
   },
@@ -1662,6 +1901,18 @@
      }
     ]
    },
+   "title_it": "Gli uccelli",
+   "backdrop": "https://images.justwatch.com/backdrop/346648857/s1920/the-birds.jpg",
+   "desc": "Melanie Daniels incontra Mitch Brenner in un negozio di animali di San Francisco. Lui vorrebbe comprare una coppia di inseparabili per regalarli a sua sorella per il suo compleanno, lei finge di essere una commessa del negozio, lui non le crede, ma sta al gioco. Melanie decide poi di comprare una coppia di inseparabili e di andare a Bodega Bay, un tranquillo paesino costiero, dove Mitch passa i suoi fine settimana con la sorellina e la madre, per fargli una sorpresa. Al suo arrivo viene attaccata da un gabbiano, e sarà il primo di una lunga, inspiegabile serie di attacchi da parte degli uccelli...",
+   "runtime": 119,
+   "genres": [
+    "drm",
+    "hrr",
+    "trl",
+    "rma",
+    "eur"
+   ],
+   "imdb": 7.6,
    "found": true,
    "added": "2026-12-04"
   },
@@ -1735,6 +1986,16 @@
      }
     ]
    },
+   "title_it": "Intrigo internazionale",
+   "backdrop": "https://images.justwatch.com/backdrop/8678565/s1920/north-by-northwest.jpg",
+   "desc": "Un pubblicitario, Roger Thornhill, viene scambiato per un agente di nome George Kaplan e rapito da un’organizzazione spionistica che tenta di ucciderlo. Riesce a fuggire, ma nessuno vuol credere alla sua storia: anzi, per un altro equivoco, viene accusato dell’assassinio di un diplomatico. Una misteriosa bionda conosciuta sul treno, Eva Kendall, sembra aiutarlo...  Uno delle pellicole migliori mai realizzate.  Uno dei capolavori del maestro del brivido Alfred Hitchcock.",
+   "runtime": 136,
+   "genres": [
+    "act",
+    "drm",
+    "trl"
+   ],
+   "imdb": 8.2,
    "found": true,
    "added": "2026-12-04"
   },
@@ -1788,6 +2049,16 @@
      }
     ]
    },
+   "title_it": "Chiamami col tuo nome",
+   "backdrop": "https://images.justwatch.com/backdrop/56045292/s1920/chiamami-col-tuo-nome.jpg",
+   "desc": "Nel 1983, una calda estate segna per sempre la vita del diciassettenne Elio, un musicista più colto e sensibile dei suoi coetanei, che ogni estate trascorre le vacanze nella villa di famiglia. Il padre, un professore universitario, come ogni anno ospita uno studente straniero per lavorare alla sua tesi di post dottorato. L'arrivo di Oliver, ventiquattrenne statunitense, per la sua bellezza e i modi disinvolti, sconvolge la vita di Elio, che se ne innamora immediatamente. Tra lunghe passeggiate, nuotate e discussioni, tra i due giovani nasce un desiderio travolgente e irrefrenabile.",
+   "runtime": 132,
+   "genres": [
+    "drm",
+    "rma",
+    "eur"
+   ],
+   "imdb": 7.8,
    "found": true,
    "added": "2026-12-04"
   },
@@ -1849,6 +2120,16 @@
      }
     ]
    },
+   "title_it": "Se mi lasci ti cancello",
+   "backdrop": "https://images.justwatch.com/backdrop/296061382/s1920/eternal-sunshine-of-the-spotless-mind.jpg",
+   "desc": "Joel e Clementine sono una coppia molto innamorata. Stanca però della sua relazione ormai in fase di declino e mediante un esperimento scientifico, la ragazza decide di farsi asportare dalla mente la parte relativa alla storia con Joel. Il giovane, una volta venuto a conoscenza di questo fatto, sceglie di fare altrettanto ma, durante il procedimento, cambia idea.",
+   "runtime": 108,
+   "genres": [
+    "drm",
+    "rma",
+    "scf"
+   ],
+   "imdb": 8.3,
    "found": true,
    "added": "2026-12-04"
   },
@@ -1924,6 +2205,17 @@
      }
     ]
    },
+   "title_it": "M - Il mostro di Düsseldorf",
+   "backdrop": "https://images.justwatch.com/backdrop/176242564/s1920/m-il-mostro-di-dusseldorf.jpg",
+   "desc": "Nel 1931 Fritz Lang gira M - Il mostro di Düsseldorf (suo primo film sonoro), in cui un ignoto assassino violenta e uccide numerose bambine senza lasciare alcuna traccia. Nella città viene organizzata una fitta rete di ricerche a cui partecipano anche i mendicanti e i criminali. Così si scopre il primo indizio: l'assassino quando avvicina le vittime fischietta un macabro motivo, tratto dal Peer Gynt di Grieg. Presto il mostro viene individuato da un venditore di palloncini che riesce con un gesso a segnargli sulle spalle una grande M (che sta per Morder, assassino).",
+   "runtime": 110,
+   "genres": [
+    "crm",
+    "drm",
+    "trl",
+    "eur"
+   ],
+   "imdb": 8.3,
    "found": true,
    "added": "2026-12-04"
   },
@@ -2015,6 +2307,16 @@
      }
     ]
    },
+   "title_it": "Il laureato",
+   "backdrop": "https://images.justwatch.com/backdrop/284789346/s1920/the-graduate.jpg",
+   "desc": "Benjamin Braddock, appartenente ad una facoltosa famiglia americana, ritorna a casa dopo la laurea. i genitori organizzano una grande festa in suo onore ma lui, infastidito, preferisce isolarsi nella sua stanza. Qui viene raggiunto dalla signora Robinson, una piacente quarantenne, moglie del capo di suo padre. Questa gli chiede di accompagnarla a casa sua dove cerca di sedurlo. Solo l'arrivo del signor Robinson salva Benjamin dall'imbarazzante situazione. Ma la signora Robinson non demorde e tra i due inizia una relazione che viene interrotta solo dall'arrivo di Elaine, figlia dei Robinson, di ritorno dal college. A questo punto i due ragazzi si innamorano sempre contrastati dalla madre di lei che minaccia Benjamin di raccontare tutto a sua figlia.",
+   "runtime": 107,
+   "genres": [
+    "cmy",
+    "drm",
+    "rma"
+   ],
+   "imdb": 8,
    "found": true,
    "added": "2026-12-04"
   },
@@ -2136,6 +2438,15 @@
      }
     ]
    },
+   "title_it": "Salvate il soldato Ryan",
+   "backdrop": "https://images.justwatch.com/backdrop/344682066/s1920/saving-private-ryan.jpg",
+   "desc": "Il 6 giugno 1944 il cap. John Miller sbarca con i suoi uomini a Omaha Beach. È un massacro sotto il micidiale fuoco tedesco. Il generale George Marshall (Presnell), comandante supremo dell'armata angloamericana, apprende che la famiglia Ryan dell'Iowa ha già perduto tre figli e che un quarto fratello, James Francis Ryan, è stato paracadutato in Normandia oltre le linee nemiche. Dà ordine che sia ritrovato e rimandato a casa. L'incarico è affidato al cap. Miller che, con sei uomini e un interprete, parte alla sua ricerca.",
+   "runtime": 169,
+   "genres": [
+    "drm",
+    "war"
+   ],
+   "imdb": 8.6,
    "found": true,
    "added": "2026-12-04"
   },
@@ -2177,6 +2488,15 @@
      }
     ]
    },
+   "title_it": "Arizona Junior",
+   "backdrop": "https://images.justwatch.com/backdrop/289449512/s1920/raising-arizona.jpg",
+   "desc": "Hi e Ed, ex-carcerato ed ex-poliziotta, si sposano e sarebbero perfettamente felici se non fosse per il fatto che non riescono ad avere figli. Quando il magnate dell'arredamento Nathan Arizona ha cinque gemelli, Ed decide di rapirne uno...",
+   "runtime": 94,
+   "genres": [
+    "cmy",
+    "crm"
+   ],
+   "imdb": 7.3,
    "found": true,
    "added": "2026-12-04"
   },
@@ -2238,6 +2558,15 @@
      }
     ]
    },
+   "title_it": "I Saw the Devil",
+   "backdrop": "https://images.justwatch.com/backdrop/305265548/s1920/i-saw-the-devil.jpg",
+   "desc": "Dopo aver scoperto che la sua fidanzata è stata brutalmente uccisa, l'agente segreto Dae-Hoon è a pezzi. Con l'aiuto di suo suocero, mette a punto un piano per scovare l'assassino e vendicarsi. Presto riesce a identificarlo e lo massacra, senza però ucciderlo. Vuole continuare a provare il gusto di inseguire la sua preda per servirgli una vendetta ancor più dolorosa e spaventosa.",
+   "runtime": 144,
+   "genres": [
+    "act",
+    "trl"
+   ],
+   "imdb": 7.8,
    "found": true,
    "added": "2026-12-04"
   },
@@ -2279,6 +2608,16 @@
      }
     ]
    },
+   "title_it": "Ladykillers",
+   "backdrop": "https://images.justwatch.com/backdrop/324215224/s1920/the-ladykillers.jpg",
+   "desc": "Un gruppo di cinque musicisti in cerca di un posto dove provare la loro musica sacra, trova ospitalità a casa dell'anziana signora Munson. Ma le cose non stanno proprio come sembra: in realtà il prof. Goldthwait Higginson Dorr III e i suoi compagni altri non sono che un gruppo di banditi in procinto di fare il colpo del secolo. Quando la signora Munson scopre la verità e minaccia di chiamare le autorità i cinque gaglioffi decidono di farla fuori...",
+   "runtime": 104,
+   "genres": [
+    "cmy",
+    "crm",
+    "trl"
+   ],
+   "imdb": 6.2,
    "found": true,
    "added": "2026-12-04"
   },
@@ -2336,6 +2675,17 @@
      }
     ]
    },
+   "title_it": "1408",
+   "backdrop": "https://images.justwatch.com/backdrop/340995759/s1920/1408.jpg",
+   "desc": "Il famoso scrittore di libri horror Mike Enslin (John Cusack) crede solo in ciò che può vedere con i propri occhi. Dopo una serie di bestseller che screditano gli eventi paranormali avvenuti nelle case infestate dai fantasmi e nei cimiteri più famosi del mondo, non ha nessuna prova concreta di una vita dopo la morte. La serie di lunghe notti solitarie senza fantasmi di Mike, tuttavia, è destinata a cambiare quando entra nella stanza 1408 del famigerato Dolphin Hotel per il suo ultimo progetto, “Dieci Notti nelle Camere d’Albergo Infestate dai Fantasmi.” Sfidando gli avvertimenti del direttore dell’albergo (Samuel L. Jackson), decide di pernottare – il primo dopo anni - proprio nella stanza che tutti considerano infestata, nella speranza che possa essere l’inizio di un nuovo bestseller. Come molti degli eroi di Stephen King, Mike dovrà affrontare i suoi demoni, passando da scettico a credente, prima di superare la notte...",
+   "runtime": 104,
+   "genres": [
+    "fnt",
+    "hrr",
+    "trl",
+    "eur"
+   ],
+   "imdb": 6.8,
    "found": true,
    "added": "2026-12-04"
   },
@@ -2357,6 +2707,16 @@
      }
     ]
    },
+   "title_it": "Stalker",
+   "backdrop": "https://images.justwatch.com/backdrop/244731622/s1920/stalker.jpg",
+   "desc": "Un metorite caduto sulla terra ha prodotto strani fenomeni in una zona, prontamente protetta e recintata dall'esercito. Per entrarci esistono però delle guide clandestine, chiamate \"Stalker\", capaci di condurre chiunque lo richieda fino alla \"camera dei desideri\". Uno scrittore, uno scienziato e uno stalker partono verso la misteriosa zona. Ne torneranno profondamente cambiati.",
+   "runtime": 162,
+   "genres": [
+    "drm",
+    "scf",
+    "eur"
+   ],
+   "imdb": 8,
    "found": true,
    "added": "2026-12-04"
   },
@@ -2424,6 +2784,16 @@
      }
     ]
    },
+   "title_it": "Fa' la cosa giusta",
+   "backdrop": "https://images.justwatch.com/backdrop/9662778/s1920/do-the-right-thing.jpg",
+   "desc": "L'esplosione di tensioni razziali in un caldo pomeriggio in un quartiere di Brooklyn.",
+   "runtime": 120,
+   "genres": [
+    "cmy",
+    "drm",
+    "eur"
+   ],
+   "imdb": 7.9,
    "found": true,
    "added": "2026-12-04"
   },
@@ -2465,6 +2835,17 @@
      }
     ]
    },
+   "title_it": "La pelle che abito",
+   "backdrop": "https://images.justwatch.com/backdrop/9330815/s1920/the-skin-i-live-in.jpg",
+   "desc": "Da quando sua moglie è morta, bruciata in un incidente d'auto, il dottor Robert Ledgard, eminente chirurgo plastico, ha lavorato alla creazione di una nuova pelle con la quale avrebbe potuto salvarla. Dodici anni dopo riesce a coltivarla nel suo laboratorio, una pelle sensibile alle carezze ad insieme un'autentica corazza contro tutte le aggressioni sia esterne che interne delle quali è vittima il nostro organo più esteso. Oltre agli anni di studio e di sperimentazioni Robert aveva bisogno di ...",
+   "runtime": 120,
+   "genres": [
+    "drm",
+    "hrr",
+    "trl",
+    "eur"
+   ],
+   "imdb": 7.6,
    "found": true,
    "added": "2026-12-04"
   },
@@ -2550,6 +2931,16 @@
      }
     ]
    },
+   "title_it": "Persona",
+   "backdrop": "https://images.justwatch.com/backdrop/8715815/s1920/persona.jpg",
+   "desc": "Alma, giovane infermiera, assiste elisabeth, un'attrice che da tempo ha scelto di non parlare. Lontane dalla clinica, le due donne si trasferiscono in una casa in riva al mare: qui la convivenza forzata incrina il rapporto di amicizia e poco a poco l'astio e le incomprensioni prendono il sopravvento, in un confronto dove l'una scoprirà di avere sempre più bisogno dell'altra.",
+   "runtime": 85,
+   "genres": [
+    "drm",
+    "trl",
+    "eur"
+   ],
+   "imdb": 8,
    "found": true,
    "added": "2026-12-04"
   },
@@ -2629,6 +3020,15 @@
      }
     ]
    },
+   "title_it": "In the Mood for Love",
+   "backdrop": "https://images.justwatch.com/backdrop/318474271/s1920/in-the-mood-for-love.jpg",
+   "desc": "Hong Kong, 1962. I coniugi Chow e i coniugi Chan si trasferiscono lo stesso giorno in due appartamenti contigui. Sono il signor Chow e la signora Chan a rientrare più di frequente a casa ed è così che nel giro di breve tempo scoprono che i rispettivi consorti sono amanti. La volontà di comprendere le ragioni del tradimento subito li porterà a frequentarsi sempre più spesso e a condividere le sensazioni provate.",
+   "runtime": 99,
+   "genres": [
+    "drm",
+    "rma"
+   ],
+   "imdb": 8.1,
    "found": true,
    "added": "2026-12-04"
   },
@@ -2650,6 +3050,15 @@
      }
     ]
    },
+   "title_it": "Il sospetto",
+   "backdrop": "https://images.justwatch.com/backdrop/344343341/s1920/the-hunt.jpg",
+   "desc": "Dopo un difficile divorzio, il quarantenne Lucas ha una nuova compagna e un nuovo lavoro, e sta finalmente recuperando il rapporto col figlio adolescente, Marcus. Ma qualcosa va storto. Durante le feste natalizie, una storia inventata, una bugia qualsiasi si diffonde come un virus. Lo shock e i sospetti prendono il sopravvento e la piccola comunità viene travolta da un’ondata di isteria collettiva, mentre Lucas combatte una battaglia solitaria per difendere la sua vita e la sua dignità.",
+   "runtime": 116,
+   "genres": [
+    "drm",
+    "eur"
+   ],
+   "imdb": 8.3,
    "found": true,
    "added": "2026-12-04"
   },
@@ -2759,6 +3168,15 @@
      }
     ]
    },
+   "title_it": "Will Hunting - Genio ribelle",
+   "backdrop": "https://images.justwatch.com/backdrop/327369524/s1920/good-will-hunting.jpg",
+   "desc": "Will Hunting è un ragazzo orfano dedito a piccoli furti, ma con grandi capacità per la matematica. Queste doti vengono notate da un professore universitario, che mandandolo da un suo amico psichiatra cerca di aiutarlo a togliersi dalla strada.",
+   "runtime": 126,
+   "genres": [
+    "drm",
+    "rma"
+   ],
+   "imdb": 8.4,
    "found": true,
    "added": "2026-12-04"
   },
@@ -2844,6 +3262,15 @@
      }
     ]
    },
+   "title_it": "Apocalypse Now",
+   "backdrop": "https://images.justwatch.com/backdrop/338706592/s1920/apocalypse-now.jpg",
+   "desc": "A Saigon, durante la guerra in Vietnam il capitano dei corpi speciali Benjamin Willard riceve dai superiori l'ordine di trovare ed eliminare il colonnello Walter Kurtz che uscito con i suoi soldati dai ranghi dell'esercito americano, sta combattendo una guerra personale ai confini fra il Vietnam e la Cambogia. Scortato da alcuni uomini, Willard risale un fiume a caccia del colonnello. Dopo varie peripezie il capitano individua Kurtz all'interno di una sorta di reggia-tempio protetta dalla vegetazione e da numerosi indigeni armati. Willard non sa che fare, ma è lo stesso Kurtz che lo induce ad eseguire la condanna.",
+   "runtime": 147,
+   "genres": [
+    "drm",
+    "war"
+   ],
+   "imdb": 8.4,
    "found": true,
    "added": "2026-12-04"
   },
@@ -2856,6 +3283,17 @@
    "poster": "https://images.justwatch.com/poster/311770616/s718/yi-yi-e-uno-e-due.jpg",
    "release": "2000-09-20",
    "offers": {},
+   "title_it": "Yi yi - E uno... e due!",
+   "backdrop": "https://images.justwatch.com/backdrop/353873524/s1920/yi-yi-e-uno-e-due.jpg",
+   "desc": "Nj Jian e sua moglie Min-Min formano, con i loro due bambini, una famiglia di classe media di Taipei, dove vivono insieme alla madre di Min-Min. NJ, a causa di contrasti con la direzione della sua azienda di informatica, sta ipotizzando di associarsi con Ota, un innovatore nel campo della progettazione di giochi. Il giorno delle nozze della sorella di Min-Min, però una serie di imprevisti vanno a sconvolgere la vita della famiglia di NJ.",
+   "runtime": 173,
+   "genres": [
+    "doc",
+    "drm",
+    "rma",
+    "eur"
+   ],
+   "imdb": 8.1,
    "found": true,
    "added": "2026-12-04"
   },
@@ -2897,6 +3335,15 @@
      }
     ]
    },
+   "title_it": "The Game - Nessuna regola",
+   "backdrop": "https://images.justwatch.com/backdrop/176199216/s1920/the-game.jpg",
+   "desc": "Nicholas Van Horton è un uomo d'affari che riscuote molto successo e che è abituato a tenere sotto controllo ogni aspetto dei suoi investimenti. La sua vita, fin troppo ordinata, cambia improvvisamente corso nel momento in cui suo fratello Conrad, in occasione del suo compleanno, gli organizza una sorpresa, un vero e proprio gioco di ruolo. Appena entrato nel gioco Nicholas si rende conto che i rischi sono altissimi e scopre di essere tenuto sotto controllo, perfino dentro casa, da cospiratori sconosciuti che lo vogliono annientare.",
+   "runtime": 129,
+   "genres": [
+    "drm",
+    "trl"
+   ],
+   "imdb": 7.7,
    "found": true,
    "added": "2026-12-04"
   },
@@ -2982,6 +3429,16 @@
      }
     ]
    },
+   "title_it": "L'uomo senza sonno",
+   "backdrop": "https://images.justwatch.com/backdrop/193098210/s1920/luomo-senza-sonno.jpg",
+   "desc": "Trevor, un tornitore sofferente di insonnia, vive eventi insoliti al lavoro e a casa. Un uomo strano lo segue ovunque, ma nessun altro sembra vederlo.",
+   "runtime": 102,
+   "genres": [
+    "drm",
+    "trl",
+    "eur"
+   ],
+   "imdb": 7.6,
    "found": true,
    "added": "2026-12-04"
   },
@@ -3055,6 +3512,17 @@
      }
     ]
    },
+   "title_it": "Under the Skin",
+   "backdrop": "https://images.justwatch.com/backdrop/302450018/s1920/under-the-skin.jpg",
+   "desc": "Salvata in extremis dalla morte da un enigmatico Bad Man, una giovane aliena viene mandata sulla Terra con il compito di annientare l'umanità. Assunte sembianze da donna e il nome di Laura Flynn (Scarlett Johansson), comincia a seminare vittime per le colline scozzesi ricorrendo al sesso, unica arma a sua disposizione. Con il passare del tempo, però, Laura comincia ad assaporare i benefici apportati dall'essere umano e inaspettatamente mostra i primi segni di un tenero sentimento quando è attratta  da un uomo di mezza età, andando contro agli scopi per cui era stata mandata sulla Terra.",
+   "runtime": 107,
+   "genres": [
+    "drm",
+    "hrr",
+    "trl",
+    "scf"
+   ],
+   "imdb": 6.3,
    "found": true,
    "added": "2026-12-04"
   },
@@ -3120,6 +3588,17 @@
      }
     ]
    },
+   "title_it": "I fratelli Sisters",
+   "backdrop": "https://images.justwatch.com/backdrop/324354009/s1920/i-fratelli-sisters.jpg",
+   "desc": "Oregon, 1851. Hermann Kermit Warm, un chimico e aspirante cercatore d'oro, conserva un proficuo segreto che il Commodoro vuole sapere, così manda i fratelli Sisters, due famigerati assassini, a catturarlo mentre si recava in California.",
+   "runtime": 121,
+   "genres": [
+    "cmy",
+    "drm",
+    "wsn",
+    "eur"
+   ],
+   "imdb": 6.9,
    "found": true,
    "added": "2026-12-04"
   },
@@ -3199,6 +3678,17 @@
      }
     ]
    },
+   "title_it": "Kingsman: Il cerchio d'oro",
+   "backdrop": "https://images.justwatch.com/backdrop/16264179/s1920/kingsman-il-cerchio-doro.jpg",
+   "desc": "I nostri eroi si trovano a dover fronteggiare una nuova sfida. Quando il loro quartier generale viene distrutto e il mondo è tenuto in ostaggio, la loro missione li porta a scoprire un'organizzazione di spie alleata, con base negli Stati Uniti, chiamata Statesman e precedente alla formazione dei Kingsmen. In una nuova avventura che testerà la forza e l'arguzia degli agenti ai limiti estremi, queste due organizzazioni d'élite si uniranno per combattere contro il nemico comune per salvare il mondo.",
+   "runtime": 141,
+   "genres": [
+    "act",
+    "cmy",
+    "crm",
+    "trl"
+   ],
+   "imdb": 6.7,
    "found": true,
    "added": "2026-12-04"
   },
@@ -3308,6 +3798,15 @@
      }
     ]
    },
+   "title_it": "Il cavaliere oscuro - Il ritorno",
+   "backdrop": "https://images.justwatch.com/backdrop/682187/s1920/the-dark-knight-rises.jpg",
+   "desc": "Sono passati otto anni da quando Batman è svanito nella notte, trasformandosi in un istante da eroe a fuggitivo. Prendendosi la colpa della morte del procuratore Harvey Dent, il Cavaliere oscuro ha sacrificato tutto per ciò che lui e il Commissario Gordon speravano fosse un bene superiore. Per un po’ di tempo la bugia ha funzionato e l’attività criminale di Gotham City è stata schiacciata dal peso della legge anti-criminale Dent Act. Ma tutto cambierà con l’arrivo di un’astuta ladra con un misterioso piano. Ma molto più pericoloso è l’arrivo di Bane, un terrorista mascherato i cui spietati piani per Gotham costringono Bruce a uscire dal suo esilio auto imposto. Ma anche se indossa di nuovo il mantello e il cappuccio, Batman potrebbe non essere così forte da fermare Bane.",
+   "runtime": 165,
+   "genres": [
+    "crm",
+    "trl"
+   ],
+   "imdb": 8.4,
    "found": true,
    "added": "2026-12-04"
   },
@@ -3320,6 +3819,16 @@
    "poster": "https://images.justwatch.com/poster/358310052/s718/good-luck-have-fun-dont-die.jpg",
    "release": "2026-02-13",
    "offers": {},
+   "title_it": "Good Luck, Have Fun, Don't Die",
+   "backdrop": "https://images.justwatch.com/backdrop/338622480/s1920/good-luck-have-fun-dont-die.jpg",
+   "desc": "Un uomo sposato che passa troppo tempo con un gioco di ruolo fantasy online incontra un uomo proveniente dal futuro con uno strano piano.",
+   "runtime": 135,
+   "genres": [
+    "act",
+    "cmy",
+    "scf"
+   ],
+   "imdb": 7,
    "found": true,
    "added": "2026-12-04"
   },
@@ -3373,6 +3882,15 @@
      }
     ]
    },
+   "title_it": "Trainspotting",
+   "backdrop": "https://images.justwatch.com/backdrop/8733531/s1920/trainspotting.jpg",
+   "desc": "Edimburgo. Mark Renton, ladruncolo per necessità, ha scelto un'onesta e sincera tossicodipendenza. Begbie, uno psicopatico violento e alcolizzato spaventa perfino i suoi amici, ma non si sognerebbe nemmeno di toccare la droga. Spud, un disperato, ma amabile eroinomane. Sick Boy, un narciso dalle conoscenze enciclopediche su Sean Connery, in grado di tenere sotto controllo la propria dipendenza dall'eroina. Poi c'è Tommy che non si droga, è un maniaco delle escursioni all'aria aperta e di Iggy Pop. Ai margini della storia, ci sono le ragazze del gruppo.",
+   "runtime": 94,
+   "genres": [
+    "crm",
+    "drm"
+   ],
+   "imdb": 8.1,
    "found": true,
    "added": "2026-12-04"
   },
@@ -3420,6 +3938,16 @@
      }
     ]
    },
+   "title_it": "Crocevia della morte",
+   "backdrop": "https://images.justwatch.com/backdrop/8818267/s1920/millers-crossing.jpg",
+   "desc": "1929, in una città americana dell'Est: un potente e corrotto pezzo da 90 si scontra, a causa di una donna, con il suo amico e consigliere, mentre è in corso una lotta acerrima con un boss della malavita italoamericana. Film violento ma raffreddato, con risvolti di grottesco umorismo, dove l'intreccio tra politica, affari e criminalità organizzata è un dato di fatto quasi scontato, organico e non patologico.",
+   "runtime": 115,
+   "genres": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 7.7,
    "found": true,
    "added": "2026-12-04"
   },
@@ -3511,6 +4039,16 @@
      }
     ]
    },
+   "title_it": "La fine di Oak Street",
+   "backdrop": "https://images.justwatch.com/backdrop/348652491/s1920/flowervale-street.jpg",
+   "desc": "Quando un misterioso evento cosmico strappa Oak Street dalla periferia e trasporta l’intero quartiere in un luogo sconosciuto, la famiglia Platt si rende presto conto che la propria sopravvivenza dipende dalla capacità di restare uniti cercando di orientarsi in un ambiente ormai irriconoscibile.",
+   "runtime": 100,
+   "genres": [
+    "act",
+    "trl",
+    "scf"
+   ],
+   "imdb": 6.1,
    "found": true,
    "added": "2026-12-04"
   },
@@ -3523,6 +4061,16 @@
    "poster": "https://images.justwatch.com/poster/347187366/s718/the-invite-il-piacere-e-tutto-nostro.jpg",
    "release": "2026-06-25",
    "offers": {},
+   "title_it": "The Invite - Il Piacere è tutto nostro",
+   "backdrop": "https://images.justwatch.com/backdrop/344771245/s1920/the-invite-il-piacere-e-tutto-nostro.jpg",
+   "desc": "Il matrimonio di Joe e Angela è ormai logorato dalla routine, ma quando invitano a cena i loro enigmatici vicini di casa, una coppia affascinante e spregiudicata, la serata – e la loro relazione – prenderà una piega inaspettata.",
+   "runtime": 107,
+   "genres": [
+    "cmy",
+    "drm",
+    "rma"
+   ],
+   "imdb": 7.4,
    "found": true,
    "added": "2026-12-04"
   },
@@ -3602,6 +4150,16 @@
      }
     ]
    },
+   "title_it": "Il settimo sigillo",
+   "backdrop": "https://images.justwatch.com/backdrop/277493986/s1920/the-seventh-seal.jpg",
+   "desc": "La morte appare ad un cavaliere al suo ritorno dalla battaglia e cerca di portarlo via. Il cavaliere sfida la morte ad una partita a scacchi.",
+   "runtime": 96,
+   "genres": [
+    "drm",
+    "fnt",
+    "eur"
+   ],
+   "imdb": 8.1,
    "found": true,
    "added": "2026-12-04"
   },
@@ -3675,6 +4233,16 @@
      }
     ]
    },
+   "title_it": "Tetris",
+   "backdrop": "https://images.justwatch.com/backdrop/304360455/s1920/tetris.jpg",
+   "desc": "Basato sulla storia vera del rappresentante di videogiochi americano Henk Rogers e della sua scoperta di Tetris nel 1988. Intenzionato a diffondere il gioco in tutto il mondo, entrerà in una pericolosa rete di bugie e corruzione dietro la cortina di ferro.",
+   "runtime": 118,
+   "genres": [
+    "drm",
+    "hst",
+    "trl"
+   ],
+   "imdb": 7.4,
    "found": true,
    "added": "2026-12-04"
   },
@@ -3728,6 +4296,17 @@
      }
     ]
    },
+   "title_it": "Brothers",
+   "backdrop": "https://images.justwatch.com/backdrop/242301600/s1920/brothers.jpg",
+   "desc": "Quando il marine pluridecorato, Capitano Sam Cahill, viene dato per disperso in Afghanistan, a casa, suo fratello minore Tommy, considerato da sempre la pecora nera della famiglia, inizia a occuparsi di sua moglie e delle sue due figlie. Sam e Tommy sono estremamente diversi: il primo è un affidabile padre di famiglia sposato con la fiamma del liceo, Grace, con cui ha avuto due bimbe, Tommy è invece uno sbandato appena uscito di prigione, che ha sempre puntato sul suo fascino e sulla sua carica di simpatia. Inviato in Afghanistan, Sam viene considerato morto quando il suo elicottero Black Hawk viene abbattuto sulle montagne. A casa, la famiglia Cahill deve improvvisamente affrontare un vuoto scioccante che Tommy cercherà di colmare.",
+   "runtime": 105,
+   "genres": [
+    "drm",
+    "trl",
+    "war",
+    "eur"
+   ],
+   "imdb": 7.1,
    "found": true,
    "added": "2026-12-04"
   },
@@ -3740,6 +4319,16 @@
    "poster": "https://images.justwatch.com/poster/344392652/s718/normal-2026.jpg",
    "release": "2026-04-16",
    "offers": {},
+   "title_it": "Normal",
+   "backdrop": "https://images.justwatch.com/backdrop/335706878/s1920/normal-2026.jpg",
+   "desc": "An unassuming substitute sheriff with a troubled past responds to a bank robbery in a small, sleepy town and unknowingly uncovers something far more explosive.",
+   "runtime": 91,
+   "genres": [
+    "act",
+    "crm",
+    "trl"
+   ],
+   "imdb": 6.3,
    "found": true,
    "added": "2026-12-04"
   },
@@ -3767,6 +4356,18 @@
      }
     ]
    },
+   "title_it": "Wild Horse Nine",
+   "backdrop": "https://images.justwatch.com/backdrop/343212175/s1920/wild-horse-nine.jpg",
+   "desc": "Cile, 1973. Chris e Lee sono due agenti della CIA distaccati in Sud America, costretti ad affrontare un complicato viaggio da Santiago all'Isola di Pasqua che metterà a dura prova la loro fiducia reciproca.",
+   "runtime": 117,
+   "genres": [
+    "act",
+    "cmy",
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 8.1,
    "found": true,
    "added": "2026-12-04"
   },
@@ -3779,6 +4380,16 @@
    "poster": "https://images.justwatch.com/poster/355006336/s718/untitled-alejandro-g-inarritu-film.jpg",
    "release": "2026-09-28",
    "offers": {},
+   "title_it": "Digger",
+   "backdrop": "https://images.justwatch.com/backdrop/350387153/s1920/untitled-alejandro-g-inarritu-film.jpg",
+   "desc": "Su richiesta del presidente degli Stati Uniti, il magnate del petrolio Digger Rockwell deve salvare la Terra da un disastro ambientale causato dalla sua stessa azienda.",
+   "runtime": 129,
+   "genres": [
+    "cmy",
+    "drm",
+    "scf"
+   ],
+   "imdb": 7.5,
    "found": true,
    "added": "2026-12-04"
   },
@@ -3791,6 +4402,16 @@
    "poster": "https://images.justwatch.com/poster/350982227/s718/.jpg",
    "release": "2026-10-22",
    "offers": {},
+   "title_it": "The Only Living Pickpocket in New York",
+   "backdrop": "https://images.justwatch.com/backdrop/340130859/s1920/.jpg",
+   "desc": "When a theft goes awry, a veteran pickpocket is sent on a mission through New York to reclaim it.",
+   "runtime": 88,
+   "genres": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 7.3,
    "found": true,
    "added": "2026-12-04"
   },
@@ -3803,6 +4424,18 @@
    "poster": "https://images.justwatch.com/poster/347840774/s718/coyote-vs-acme.jpg",
    "release": "2026-08-20",
    "offers": {},
+   "title_it": "Coyote vs. Acme",
+   "backdrop": "https://images.justwatch.com/backdrop/350612546/s1920/coyote-vs-acme.jpg",
+   "desc": "La storia è ambientata nel magazzino dell'ACME, il produttore di qualsiasi oggetto utilizzato dai personaggi dei Looney Tunes.\n",
+   "runtime": 103,
+   "genres": [
+    "act",
+    "ani",
+    "cmy",
+    "fnt",
+    "fml"
+   ],
+   "imdb": 7.3,
    "found": true,
    "added": "2026-12-04"
   },
@@ -3815,6 +4448,15 @@
    "poster": "https://images.justwatch.com/poster/346837239/s718/lestranea-2026.jpg",
    "release": "2026-10-08",
    "offers": {},
+   "title_it": "L'estranea",
+   "backdrop": "https://images.justwatch.com/backdrop/354597086/s1920/lestranea-2026.jpg",
+   "desc": "La trama ruota attorno a una donna che si presenta all’improvviso a casa di sua figlia per raccontarle la verità sulla loro famiglia, segnata da un patto stretto molti anni prima con un’estranea. Un segreto custodito troppo a lungo, che ora torna a reclamare il suo prezzo.",
+   "runtime": 115,
+   "genres": [
+    "drm",
+    "trl"
+   ],
+   "imdb": null,
    "found": true,
    "added": "2026-12-04"
   },
@@ -3896,6 +4538,17 @@
      }
     ]
    },
+   "title_it": "The Smashing Machine",
+   "backdrop": "https://images.justwatch.com/backdrop/340283901/s1920/the-smashing-machine.jpg",
+   "desc": "Il lottatore di arti marziali miste Mark Kerr lotta contro la dipendenza, contro la sua ossessione per la vittoria e anche contro l'amore, mentre attraversa il suo periodo di massimo splendore nella promozione più importante e competitiva della sua disciplina, la UFC.",
+   "runtime": 123,
+   "genres": [
+    "act",
+    "drm",
+    "hst",
+    "spt"
+   ],
+   "imdb": 6.3,
    "found": true,
    "added": "2026-12-04"
   },
@@ -3981,6 +4634,17 @@
      }
     ]
    },
+   "title_it": "Orizzonti di gloria",
+   "backdrop": "https://images.justwatch.com/backdrop/127456843/s1920/orizzonti-di-gloria.jpg",
+   "desc": "Durante la Prima Guerra Mondiale, per uno stupido puntiglio, un generale francese ordina un attacco a una postazione tedesca praticamente inespugnabile. Il colonnello Dax, ufficiale coraggioso e onesto, capisce la follia dell'ordine e cerca di evitare la carneficina, ma, di fronte all'ottusità dei suoi superiori, è costretto a eseguire i comandi. L'assalto, naturalmente, fallisce, ma non è tutto: il tronfio generale fa fucilare tre soldati per vigliaccheria.",
+   "runtime": 88,
+   "genres": [
+    "doc",
+    "drm",
+    "msc",
+    "war"
+   ],
+   "imdb": 8.4,
    "found": true,
    "added": "2026-12-04"
   },
@@ -4020,6 +4684,17 @@
      }
     ]
    },
+   "title_it": "Scrooge e gli spiriti del Natale",
+   "backdrop": "https://images.justwatch.com/backdrop/347517103/s1920/scrooge-e-gli-spiriti-del-natale.jpg",
+   "desc": "Un anziano avaro intraprende un viaggio soprannaturale dopo che le visite del fantasma del suo ex socio in affari e degli Spiriti del Natale passato, presente e ancora da venire lo costringono a confrontarsi con il suo passato e a lottare per una seconda possibilità di felicità.",
+   "runtime": 115,
+   "genres": [
+    "cmy",
+    "drm",
+    "fnt",
+    "trl"
+   ],
+   "imdb": 7.2,
    "found": true,
    "added": "2026-12-04"
   },
@@ -4041,6 +4716,16 @@
      }
     ]
    },
+   "title_it": "You Can See Everything",
+   "backdrop": "https://images.justwatch.com/backdrop/354294169/s1920/you-can-see-everything.jpg",
+   "desc": "Trentaquattro giorni prima di entrare in prigione, Elizabeth Holmes, la controversa fondatrice di una società della Silicon Valley, invita una troupe cinematografica scettica a documentare ogni suo passo. Quello che inizia come un ritratto intimo di una figura enigmatica condannata per frode si trasforma in un sorprendente viaggio di tre anni negli abissi di una realtà sempre più inquietante e difficile da decifrare.",
+   "runtime": 175,
+   "genres": [
+    "cmy",
+    "crm",
+    "doc"
+   ],
+   "imdb": 8.7,
    "found": true,
    "added": "2026-12-04"
   },
@@ -4053,6 +4738,17 @@
    "poster": "https://images.justwatch.com/poster/348000671/s718/primetime.jpg",
    "release": "2026-09-23",
    "offers": {},
+   "title_it": "Primetime",
+   "backdrop": "https://images.justwatch.com/backdrop/353478436/s1920/primetime.jpg",
+   "desc": "Nel 2006 il giornalista Chris Hansen si prepara a fare la storia della televisione con To Catch a Predator, il controverso format che, attraverso operazioni sotto copertura e telecamere nascoste, smaschera in diretta tv predatori sessuali colti sul fatto. Mentre il programma diventa un fenomeno nazionale e il suo conduttore un’icona del pubblico, il confine tra informazione, giustizia e spettacolo si fa sempre più ambiguo e il cortocircuito fra cronaca, intrattenimento e voyeurismo televisivo sempre più insostenibile.",
+   "runtime": 110,
+   "genres": [
+    "cmy",
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 6.8,
    "found": true,
    "added": "2026-12-04"
   }
