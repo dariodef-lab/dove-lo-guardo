@@ -91,7 +91,9 @@ def main():
 
     try:
         wl = extract_watchlist(USER)["data"]
-        items = sorted(wl.values(), key=lambda m: m.get("no", 0))
+        # letterboxdpy numera al contrario (l'ultimo aggiunto ha il numero più alto):
+        # ordino dal più recente al più vecchio, come su Letterboxd
+        items = sorted(wl.values(), key=lambda m: -m.get("no", 0))
         if not items:
             errors.append("Letterboxd: la watchlist risulta vuota.")
     except Exception as e:  # Letterboxd non risponde: si riusa l'ultima lista buona
