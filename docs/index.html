@@ -8,8 +8,9 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Dove lo guardo">
 <meta name="theme-color" content="#0f1317">
-<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAACd0lEQVR42u3du3HCUBBA0ceOGoBx4EoogaIpgWKowYETAgLMDPuRz20AeX28khgsDsev7yU9K4xAcAgOwSE4BIfgEByCQ3AIDgkOwSE4BIfgEByCQ3AIDsEhwSE4BIfgEByCQ3AIDsEhOCQ4BIfgEByCQ3AIDsEhOASH4JDgEByCQ3AIDvVqK3zt++XsF/BKp+ut5HUP+V/Gw8QUJUHGoJKnl7c5sBi3QoIMK6QSBxlDp+pWVnU4rI25sw0y+HBaERwagcM5ZfqZxeYQHIJDcAgOwSE4BIfgEByCY/mAnWyOtU7XGyJwWCFwWCFwWCFwWCFwIAKHs8zckv4dss9HBl//3Tf/mGMC4tT/su8w7j/NtKePtN327x7B8MZkJ669qdcc407qTS5U848hXPSNOOaSVw83Bf1XSNWs3Mq6122JY+6UM1dI4ZRsDu+odsWxg+F+9EeonY/NYYXAYQvCYYWsfTzeenlUhs1Bhs2BhQtSY038EWrnY3NYGC03x9zh3i/ntIMvnJILUgujH46JI85cGB1mFWSMOOaSVw8y2i6M8rltWAw64N/jSXuHfsNi3DGnEdmAGHrkjwf5IShuZT3P3zukWMCBhdMKGTYHFjYHGTYHFjYHGXAIDsEhwSE4BIfgEByCQ3AIjuWpe2unD42xOQSHuuFwZhn9ILLwGDUynFbUEoflMXSq4RmdZKwm39TkU3qD/szCY37JaPQdb7bIlL+oShxytyI4BIfgkOAQHIJDcAgOwSE4BIfgEByCQ4JDcAgOwSE4BIfgEByCQ3BIcAgOwSE4BIfgEByCQ3AIDgkOwSE4BIfgEByCQ3AIDsEhOKQn/QAQEsIxfV7R9AAAAABJRU5ErkJggg==">
-<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAACd0lEQVR42u3du3HCUBBA0ceOGoBx4EoogaIpgWKowYETAgLMDPuRz20AeX28khgsDsev7yU9K4xAcAgOwSE4BIfgEByCQ3AIDgkOwSE4BIfgEByCQ3AIDsEhwSE4BIfgEByCQ3AIDsEhOCQ4BIfgEByCQ3AIDsEhOASH4JDgEByCQ3AIDvVqK3zt++XsF/BKp+ut5HUP+V/Gw8QUJUHGoJKnl7c5sBi3QoIMK6QSBxlDp+pWVnU4rI25sw0y+HBaERwagcM5ZfqZxeYQHIJDcAgOwSE4BIfgEByCY/mAnWyOtU7XGyJwWCFwWCFwWCFwWCFwIAKHs8zckv4dss9HBl//3Tf/mGMC4tT/su8w7j/NtKePtN327x7B8MZkJ669qdcc407qTS5U848hXPSNOOaSVw83Bf1XSNWs3Mq6122JY+6UM1dI4ZRsDu+odsWxg+F+9EeonY/NYYXAYQvCYYWsfTzeenlUhs1Bhs2BhQtSY038EWrnY3NYGC03x9zh3i/ntIMvnJILUgujH46JI85cGB1mFWSMOOaSVw8y2i6M8rltWAw64N/jSXuHfsNi3DGnEdmAGHrkjwf5IShuZT3P3zukWMCBhdMKGTYHFjYHGTYHFjYHGXAIDsEhwSE4BIfgEByCQ3AIjuWpe2unD42xOQSHuuFwZhn9ILLwGDUynFbUEoflMXSq4RmdZKwm39TkU3qD/szCY37JaPQdb7bIlL+oShxytyI4BIfgkOAQHIJDcAgOwSE4BIfgEByCQ4JDcAgOwSE4BIfgEByCQ3BIcAgOwSE4BIfgEByCQ3AIDgkOwSE4BIfgEByCQ3AIDsEhOKQn/QAQEsIxfV7R9AAAAABJRU5ErkJggg==">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
 <title>Dove lo guardo</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -29,6 +30,25 @@ img{display:block}
 :focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:6px}
 .wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
 .ell{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* fluidità: immagini in dissolvenza, attese con riflesso, tocchi che rispondono, transizioni tra le viste */
+body{-webkit-tap-highlight-color:transparent;overscroll-behavior-y:none}
+.pst{background:linear-gradient(100deg,var(--s2) 30%,#2b323b 50%,var(--s2) 70%) 0 0/300% 100%;animation:shim 1.5s linear infinite}
+.pst.ok{animation:none;background:var(--s2)}
+@keyframes shim{to{background-position:-150% 0}}
+.pst img.p,.offer img,.chip img,.sv img,.stack img,.prov img{opacity:0;transition:opacity .45s ease}
+.pst img.p.in,.offer img.in,.chip img.in,.sv img.in,.stack img.in,.prov img.in{opacity:1}
+.bd{opacity:0;transition:opacity .7s ease}
+.bd.in{opacity:1}
+.hero .bd{animation:kb 26s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.1) translate(-1.5%,-1%)}}
+.card,.btn,.chip,.offer,.sv,.links a,.back,.seg button,.nav a{transition:transform .2s cubic-bezier(.2,.7,.2,1),background-color .2s,border-color .2s,color .2s}
+.card:active,.chip:active,.btn:active,.offer:active,.sv:active,.links a:active,.back:active,.seg button:active{transform:scale(.96)}
+.novt .view:not([hidden]){animation:viewin .35s cubic-bezier(.2,.7,.2,1)}
+@keyframes viewin{from{opacity:0;transform:translateY(10px)}}
+.dhead>div:last-child,.dbody{animation:up .5s .06s cubic-bezier(.2,.7,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(16px)}}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.3s}
+::view-transition-group(film-poster){animation-duration:.42s;animation-timing-function:cubic-bezier(.2,.8,.2,1)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -40,6 +60,9 @@ img{display:block}
 .top .wrap{display:flex;align-items:center;gap:14px;height:58px}
 .brand{font-size:21px;font-weight:700;letter-spacing:-.02em;color:var(--acc);flex:none}
 .brand span{color:var(--ink)}
+.brand{display:flex;align-items:center;gap:9px}
+.brand b{font-weight:inherit}
+.brand img{border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.45)}
 .nav{display:flex;gap:4px;margin-left:12px}
 .nav a{padding:7px 12px;border-radius:8px;color:var(--mute);font-weight:500;font-size:14px}
 .nav a[aria-current=page]{color:var(--ink);background:rgba(255,255,255,.07)}
@@ -55,13 +78,17 @@ img{display:block}
   .tabbar{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;inset:auto 0 0 0;z-index:20;background:rgba(15,19,23,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
   .tabbar a{display:grid;place-items:center;height:54px;color:var(--mute)}
   .tabbar a[aria-current=page]{color:var(--acc)}
-  .tabbar svg{width:24px;height:24px}
+  .tabbar svg{width:24px;height:24px;transition:transform .2s}
+  .tabbar a{position:relative}
+  .tabbar a::after{content:"";position:absolute;bottom:7px;width:4px;height:4px;border-radius:50%;background:var(--acc);opacity:0;transform:scale(0);transition:opacity .25s,transform .25s}
+  .tabbar a[aria-current=page]::after{opacity:1;transform:none}
+  .tabbar a:active svg{transform:scale(.85)}
   body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 }
 </style>
 <header class="top" id="top">
   <div class="wrap">
-    <a class="brand" href="#">dove<span>loguardo</span></a>
+    <a class="brand" href="#"><img src="icon.svg" alt="" width="28" height="28"><b>dove<span>loguardo</span></b></a>
     <nav class="nav" aria-label="Sezioni">
       <a href="#" data-v="home">Home</a>
       <a href="#tutti" data-v="tutti">Watchlist</a>
@@ -108,7 +135,7 @@ img{display:block}
 .row-h h2 small{font-family:Inter,sans-serif;font-size:13px;color:var(--mute);font-weight:400;margin-left:8px}
 .row-h a{font-size:12px;font-weight:600;color:var(--mute);letter-spacing:.02em;flex:none}
 .row-h a:hover{color:var(--acc2)}
-.strip{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(112px,13.5vw,150px);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:max(4vw,16px);padding:2px max(4vw,16px) 8px;margin:0 calc(-1*max(4vw,16px));scrollbar-width:none}
+.strip{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(112px,13.5vw,150px);gap:12px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-left:max(4vw,16px);padding:2px max(4vw,16px) 8px;margin:0 calc(-1*max(4vw,16px));scrollbar-width:none}
 .strip::-webkit-scrollbar{display:none}
 .strip>*{scroll-snap-align:start}
 @media(min-width:1180px){.strip{margin:0;padding-inline:0;scroll-padding-left:0}}
@@ -254,6 +281,20 @@ let data = null, films = [], bySlug = new Map();
 let kind = 'all', sort = mem.get('sort', 'added'), picked = new Set(), query = '';
 let mine = new Set(mem.get('mine', []));
 const scrollMem = {};
+const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+const preloaded = new Set();
+let lastFilm = null;
+if (!document.startViewTransition) document.documentElement.classList.add('novt');
+// sfondo che entra in dissolvenza solo quando l'immagine è pronta
+function setBd(el, url){
+  if (el.dataset.url === (url || '')) return;
+  el.dataset.url = url || ''; el.classList.remove('in');
+  if (!url){ el.style.backgroundImage = ''; return; }
+  const im = new Image();
+  im.onload = im.onerror = () => { if (el.dataset.url !== url) return; el.style.backgroundImage = `url("${url}")`; el.classList.add('in'); };
+  im.src = url;
+}
+function preload(url){ if (url && !preloaded.has(url)){ preloaded.add(url); new Image().src = url; } }
 
 /* ---------- dati ---------- */
 // toglie i doppioni ("X with Ads", "X Amazon Channel") quando c'è già il servizio principale
@@ -299,7 +340,7 @@ function poster(f, big){
   else if (!inc.length && minPrice(f) != null) tag = `<span class="tag price">da ${esc(euro(minPrice(f)))}</span>`;
   const prov = big || !mineFirst.length ? '' : `<span class="prov">${mineFirst.slice(0, 3).map(o => `<img alt="" loading="lazy" src="${esc(o.icon)}">`).join('')}${mineFirst.length > 3 ? `<span class="more">+${mineFirst.length - 3}</span>` : ''}</span>`;
   const img = f.poster ? `<img class="p" loading="lazy" alt="" src="${esc(f.poster)}">` : `<span class="ph">${esc(f.title)}</span>`;
-  return `<div class="pst">${img}${big ? '' : tag}${prov}</div>`;
+  return `<div class="pst${f.poster ? '' : ' ok'}">${img}${big ? '' : tag}${prov}</div>`;
 }
 const card = f => `<a class="card" href="#f-${esc(f.slug)}">${poster(f)}<div class="t ell">${esc(f.title)}</div><div class="y">${esc(f.year || '')}</div></a>`;
 
@@ -307,7 +348,7 @@ const card = f => `<a class="card" href="#f-${esc(f.slug)}">${poster(f)}<div cla
 function renderHome(){
   const h = films.find(f => f.backdrop) || films[0];
   if (h){
-    $('#heroBd').style.backgroundImage = h.backdrop ? `url("${h.backdrop}")` : '';
+    setBd($('#heroBd'), h.backdrop);
     const inc = included(h);
     const meta = [h.year, h.runtime ? h.runtime + ' min' : '', (h.genres || []).slice(0, 2).map(g => GENRES[g]).filter(Boolean).join(', ')].filter(Boolean).join(' · ');
     $('#heroBody').innerHTML = `<div class="kicker">${h === films[0] ? 'Ultimo aggiunto alla watchlist' : 'Dalla tua watchlist'}</div>
@@ -355,7 +396,7 @@ function renderTutti(){
 function renderFilm(slug){
   const f = bySlug.get(slug);
   if (!f){ location.hash = ''; return; }
-  $('#dBd').style.backgroundImage = f.backdrop ? `url("${f.backdrop}")` : (f.poster ? `url("${f.poster}")` : '');
+  setBd($('#dBd'), f.backdrop || f.poster);
   const facts = [f.year, f.runtime ? `${Math.floor(f.runtime / 60) ? Math.floor(f.runtime / 60) + ' h ' : ''}${f.runtime % 60} min` : '', (f.genres || []).slice(0, 3).map(g => GENRES[g]).filter(Boolean).join(', ')].filter(Boolean).map(x => `<span>${esc(x)}</span>`).join('');
   const imdb = f.imdb ? `<span class="imdb"><b>IMDb</b>${esc(f.imdb.toFixed(1))}</span>` : '';
   const groups = GROUPS.filter(([g]) => has(f, g)).map(([g, label]) => `<div class="grp${g === 'cinema' ? ' cin' : ''}"><h3>${label.toUpperCase()}</h3>${f.offers[g].map(o =>
@@ -371,6 +412,8 @@ function renderFilm(slug){
     <div class="dbody"><div>${f.desc ? `<p>${esc(f.desc)}</p>` : ''}<div class="links"><a href="${esc(f.lb)}" target="_blank" rel="noopener">Apri su Letterboxd</a>${f.jw ? `<a href="${esc(f.jw)}" target="_blank" rel="noopener">Apri su JustWatch</a>` : ''}</div></div>
     <div class="where"><h2>Dove guardarlo</h2>${where}${hint ? `<div class="hint">${esc(hint)}</div>` : ''}</div></div>`;
   document.title = f.title + ' · Dove lo guardo';
+  lastFilm = slug;
+  const dp = $('#dBody .pst'); if (dp && document.startViewTransition) dp.style.viewTransitionName = 'film-poster';
 }
 
 /* ---------- I miei servizi ---------- */
@@ -400,33 +443,63 @@ function route(){
   if (v === 'film') renderFilm(h.slice(2));
   const key = v === 'film' ? h : v;
   scrollTo(0, v === 'film' ? 0 : (scrollMem[key] || 0));
+  if (v !== 'film' && lastFilm && document.startViewTransition){ const c = document.querySelector(`#view-${v} a.card[href="#f-${CSS.escape(lastFilm)}"] .pst`); if (c) c.style.viewTransitionName = 'film-poster'; }
   current = key;
   if (h === 'cerca') setTimeout(() => $('#q2').focus(), 50);
   onScroll();
 }
+// cambio vista con transizione: la locandina si trasforma nella scheda del film
+function nav(){
+  if (!document.startViewTransition || reduced.matches || !data) return route();
+  if (current && current.startsWith('f-')){ const dp = $('#dBody .pst'); if (dp) dp.style.viewTransitionName = 'film-poster'; }
+  const t = document.startViewTransition(route);
+  t.finished.finally(() => document.querySelectorAll('.pst').forEach(e => e.style.viewTransitionName = ''));
+}
+function rerender(){
+  const h = location.hash.slice(1);
+  if (h.startsWith('f-')) renderFilm(h.slice(2));
+  else if (h === 'tutti' || h === 'cerca') renderTutti();
+  else if (h === 'servizi') renderServizi();
+  else renderHome();
+}
 function onScroll(){ $('#top').classList.toggle('solid', scrollY > 40 || current === 'tutti' || current === 'servizi'); }
 
+function apply(d){
+  data = d;
+  films = d.films.map(prep);
+  bySlug = new Map(films.map(f => [f.slug, f]));
+  $('#fUpd').textContent = 'aggiornata ' + ago(d.updated) + ', si aggiorna da sola ogni ora';
+}
+// apre subito con gli ultimi dati salvati, poi aggiorna in silenzio se ce ne sono di nuovi
 async function start(){
+  const cached = mem.get('data', null);
+  if (!data && cached && cached.updated && cached.films && cached.films.length){ apply(cached); route(); }
+  let fresh;
   try {
     const r = await fetch('data.json?t=' + Date.now(), { cache: 'no-store' });
     if (!r.ok) throw new Error(r.status);
-    data = await r.json();
+    fresh = await r.json();
   } catch {
-    $('#heroBody').innerHTML = '<div class="kicker">Non riesco a leggere i dati. Riprova tra poco.</div>';
+    if (!data) $('#heroBody').innerHTML = '<div class="kicker">Non riesco a leggere i dati. Riprova tra poco.</div>';
     return;
   }
-  if (!data.updated || !data.films.length){
-    $('#heroBody').innerHTML = '<div class="kicker">Primo aggiornamento in corso: ricarica tra qualche minuto.</div>';
+  if (!fresh.updated || !fresh.films.length){
+    if (!data) $('#heroBody').innerHTML = '<div class="kicker">Primo aggiornamento in corso: ricarica tra qualche minuto.</div>';
     return;
   }
-  films = data.films.map(prep);
-  bySlug = new Map(films.map(f => [f.slug, f]));
-  $('#fUpd').textContent = 'aggiornata ' + ago(data.updated) + ', si aggiorna da sola ogni ora';
-  route();
+  mem.set('data', fresh);
+  if (!data){ apply(fresh); route(); }
+  else if (fresh.updated !== data.updated){ const y = scrollY; apply(fresh); rerender(); scrollTo(0, y); }
 }
 
 /* ---------- eventi ---------- */
-addEventListener('hashchange', route);
+addEventListener('hashchange', nav);
+document.addEventListener('load', e => { const t = e.target; if (t.tagName !== 'IMG') return; t.classList.add('in'); const p = t.closest('.pst'); if (p) p.classList.add('ok'); }, true);
+document.addEventListener('error', e => { const t = e.target; if (t.tagName !== 'IMG') return; const p = t.closest('.pst'); if (p) p.classList.add('ok'); }, true);
+new MutationObserver(() => document.querySelectorAll('img:not(.in)').forEach(i => { if (i.complete && i.naturalWidth){ i.classList.add('in'); const p = i.closest('.pst'); if (p) p.classList.add('ok'); } })).observe(document.body, { childList: true, subtree: true });
+document.addEventListener('click', e => { const a = e.target.closest('a.card'); if (!a) return; document.querySelectorAll('.pst').forEach(p => p.style.viewTransitionName = ''); const p = a.querySelector('.pst'); if (p && document.startViewTransition) p.style.viewTransitionName = 'film-poster'; }, true);
+addEventListener('pointerover', e => { const a = e.target.closest && e.target.closest('a.card'); if (!a) return; const f = bySlug.get(a.getAttribute('href').slice(3)); if (f) preload(f.backdrop); }, { passive: true });
+addEventListener('touchstart', e => { const a = e.target.closest && e.target.closest('a.card'); if (!a) return; const f = bySlug.get(a.getAttribute('href').slice(3)); if (f) preload(f.backdrop); }, { passive: true });
 addEventListener('scroll', onScroll, { passive: true });
 let depth = 0;
 addEventListener('hashchange', () => depth++);
