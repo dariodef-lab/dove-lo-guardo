@@ -228,7 +228,7 @@ footer a{color:var(--acc2)}
   <div class="svlist" id="svlist"></div>
 </main>
 
-<div class="wrap"><footer>Disponibilità in Italia da <a href="https://www.justwatch.com/it" target="_blank" rel="noopener">JustWatch</a> · watchlist di <a href="https://letterboxd.com/dariodef/watchlist/" target="_blank" rel="noopener">dariodef</a> su Letterboxd · <span id="fUpd">si aggiorna da sola ogni 3 ore</span></footer></div>
+<div class="wrap"><footer>Disponibilità in Italia da <a href="https://www.justwatch.com/it" target="_blank" rel="noopener">JustWatch</a> · watchlist di <a href="https://letterboxd.com/dariodef/watchlist/" target="_blank" rel="noopener">dariodef</a> su Letterboxd · <span id="fUpd">si aggiorna da sola ogni ora</span></footer></div>
 
 <script>
 {
@@ -421,7 +421,7 @@ async function start(){
   }
   films = data.films.map(prep);
   bySlug = new Map(films.map(f => [f.slug, f]));
-  $('#fUpd').textContent = 'aggiornata ' + ago(data.updated) + ', si aggiorna da sola ogni 3 ore';
+  $('#fUpd').textContent = 'aggiornata ' + ago(data.updated) + ', si aggiorna da sola ogni ora';
   route();
 }
 
@@ -440,7 +440,7 @@ $('#svlist').addEventListener('click', e => { const b = e.target.closest('[data-
 function setQuery(v, from){ query = v; if (from !== $('#q')) $('#q').value = v; if (from !== $('#q2')) $('#q2').value = v; if (location.hash !== '#tutti' && location.hash !== '#cerca') location.hash = 'tutti'; else renderTutti(); }
 $('#q').addEventListener('input', e => setQuery(e.target.value, e.target));
 $('#q2').addEventListener('input', e => setQuery(e.target.value, e.target));
-document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && data && Date.now() - new Date(data.updated) > 3 * 36e5) start(); });
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && data && Date.now() - new Date(data.updated) > 36e5) start(); });
 
 start();
 }
