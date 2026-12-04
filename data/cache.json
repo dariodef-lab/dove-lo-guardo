@@ -1,1 +1,565 @@
-{}
+{
+ "1408": {
+  "first_seen": "2026-12-04",
+  "jw": "tm70179",
+  "jw_checked": "2026-12-04",
+  "title": "1408",
+  "tmdb": "3021",
+  "year": 2007
+ },
+ "_meta": {
+  "first_run": "2026-12-04"
+ },
+ "aftersun": {
+  "first_seen": "2026-12-04",
+  "jw": "tm1268039",
+  "jw_checked": "2026-12-04",
+  "title": "Aftersun",
+  "tmdb": "965150",
+  "year": 2022
+ },
+ "apocalypse-now": {
+  "first_seen": "2026-12-04",
+  "jw": "tm67754",
+  "jw_checked": "2026-12-04",
+  "title": "Apocalypse Now",
+  "tmdb": "28",
+  "year": 1979
+ },
+ "blow": {
+  "first_seen": "2026-12-04",
+  "jw": "tm35463",
+  "jw_checked": "2026-12-04",
+  "title": "Blow",
+  "tmdb": "4133",
+  "year": 2001
+ },
+ "blow-up": {
+  "first_seen": "2026-12-04",
+  "jw": "tm69495",
+  "jw_checked": "2026-12-04",
+  "title": "Blow-Up",
+  "tmdb": "1052",
+  "year": 1966
+ },
+ "brothers-2009": {
+  "first_seen": "2026-12-04",
+  "jw": "tm134019",
+  "jw_checked": "2026-12-04",
+  "title": "Brothers",
+  "tmdb": "7445",
+  "year": 2009
+ },
+ "call-me-by-your-name": {
+  "first_seen": "2026-12-04",
+  "jw": "tm244234",
+  "jw_checked": "2026-12-04",
+  "title": "Call Me by Your Name",
+  "tmdb": "398818",
+  "year": 2017
+ },
+ "coyote-vs-acme": {
+  "first_seen": "2026-12-04",
+  "jw": "tm985864",
+  "jw_checked": "2026-12-04",
+  "title": "Coyote vs. Acme",
+  "tmdb": "1204680",
+  "year": 2026
+ },
+ "digger-2026": {
+  "first_seen": "2026-12-04",
+  "jw": "tm1932601",
+  "jw_checked": "2026-12-04",
+  "title": "Digger",
+  "tmdb": "1248832",
+  "year": 2026
+ },
+ "do-the-right-thing": {
+  "first_seen": "2026-12-04",
+  "jw": "tm140279",
+  "jw_checked": "2026-12-04",
+  "title": "Do the Right Thing",
+  "tmdb": "925",
+  "year": 1989
+ },
+ "ebenezer-2026": {
+  "first_seen": "2026-12-04",
+  "jw": "tm1899201",
+  "jw_checked": "2026-12-04",
+  "title": "Ebenezer",
+  "tmdb": "1567605",
+  "year": 2026
+ },
+ "enemy": {
+  "first_seen": "2026-12-04",
+  "jw": "tm175820",
+  "jw_checked": "2026-12-04",
+  "title": "Enemy",
+  "tmdb": "181886",
+  "year": 2013
+ },
+ "eternal-sunshine-of-the-spotless-mind": {
+  "first_seen": "2026-12-04",
+  "jw": "tm94058",
+  "jw_checked": "2026-12-04",
+  "title": "Eternal Sunshine of the Spotless Mind",
+  "tmdb": "38",
+  "year": 2004
+ },
+ "good-luck-have-fun-dont-die": {
+  "first_seen": "2026-12-04",
+  "jw": "tm1602729",
+  "jw_checked": "2026-12-04",
+  "title": "Good Luck, Have Fun, Don't Die",
+  "tmdb": "1119449",
+  "year": 2025
+ },
+ "good-will-hunting": {
+  "first_seen": "2026-12-04",
+  "jw": "tm191716",
+  "jw_checked": "2026-12-04",
+  "title": "Good Will Hunting",
+  "tmdb": "489",
+  "year": 1997
+ },
+ "hamnet": {
+  "first_seen": "2026-12-04",
+  "jw": "tm1240009",
+  "jw_checked": "2026-12-04",
+  "title": "Hamnet",
+  "tmdb": "858024",
+  "year": 2025
+ },
+ "high-and-low": {
+  "first_seen": "2026-12-04",
+  "jw": "tm32149",
+  "jw_checked": "2026-12-04",
+  "title": "High and Low",
+  "tmdb": "12493",
+  "year": 1963
+ },
+ "hiroshima-mon-amour": {
+  "first_seen": "2026-12-04",
+  "jw": "tm48922",
+  "jw_checked": "2026-12-04",
+  "title": "Hiroshima Mon Amour",
+  "tmdb": "5544",
+  "year": 1959
+ },
+ "i-saw-the-devil": {
+  "first_seen": "2026-12-04",
+  "jw": "tm104347",
+  "jw_checked": "2026-12-04",
+  "title": "I Saw the Devil",
+  "tmdb": "49797",
+  "year": 2010
+ },
+ "in-the-mood-for-love": {
+  "first_seen": "2026-12-04",
+  "jw": "tm18499",
+  "jw_checked": "2026-12-04",
+  "title": "In the Mood for Love",
+  "tmdb": "843",
+  "year": 2000
+ },
+ "kingsman-the-golden-circle": {
+  "first_seen": "2026-12-04",
+  "jw": "tm232801",
+  "jw_checked": "2026-12-04",
+  "title": "Kingsman: The Golden Circle",
+  "tmdb": "343668",
+  "year": 2017
+ },
+ "lost-highway": {
+  "first_seen": "2026-12-04",
+  "jw": "tm192346",
+  "jw_checked": "2026-12-04",
+  "title": "Lost Highway",
+  "tmdb": "638",
+  "year": 1997
+ },
+ "m": {
+  "first_seen": "2026-12-04",
+  "jw": "tm47834",
+  "jw_checked": "2026-12-04",
+  "title": "M",
+  "tmdb": "832",
+  "year": 1931
+ },
+ "metropolis": {
+  "first_seen": "2026-12-04",
+  "jw": "tm20203",
+  "jw_checked": "2026-12-04",
+  "title": "Metropolis",
+  "tmdb": "19",
+  "year": 1927
+ },
+ "millers-crossing": {
+  "first_seen": "2026-12-04",
+  "jw": "tm153756",
+  "jw_checked": "2026-12-04",
+  "title": "Miller's Crossing",
+  "tmdb": "379",
+  "year": 1990
+ },
+ "nobody-2": {
+  "first_seen": "2026-12-04",
+  "jw": "tm1504086",
+  "jw_checked": "2026-12-04",
+  "title": "Nobody 2",
+  "tmdb": "1007734",
+  "year": 2025
+ },
+ "normal-2025": {
+  "first_seen": "2026-12-04",
+  "jw": "tm1674486",
+  "jw_checked": "2026-12-04",
+  "title": "Normal",
+  "tmdb": "1242332",
+  "year": 2025
+ },
+ "north-by-northwest": {
+  "first_seen": "2026-12-04",
+  "jw": "tm40187",
+  "jw_checked": "2026-12-04",
+  "title": "North by Northwest",
+  "tmdb": "213",
+  "year": 1959
+ },
+ "paranormal-activity": {
+  "first_seen": "2026-12-04",
+  "jw": "tm156213",
+  "jw_checked": "2026-12-04",
+  "title": "Paranormal Activity",
+  "tmdb": "23827",
+  "year": 2007
+ },
+ "paths-of-glory": {
+  "first_seen": "2026-12-04",
+  "jw": "tm122436",
+  "jw_checked": "2026-12-04",
+  "title": "Paths of Glory",
+  "tmdb": "975",
+  "year": 1957
+ },
+ "persona": {
+  "first_seen": "2026-12-04",
+  "jw": "tm68506",
+  "jw_checked": "2026-12-04",
+  "title": "Persona",
+  "tmdb": "797",
+  "year": 1966
+ },
+ "primetime-2026": {
+  "first_seen": "2026-12-04",
+  "jw": "tm2887285",
+  "jw_checked": "2026-12-04",
+  "title": "Primetime",
+  "tmdb": "1375441",
+  "year": 2026
+ },
+ "psycho": {
+  "first_seen": "2026-12-04",
+  "jw": "tm47802",
+  "jw_checked": "2026-12-04",
+  "title": "Psycho",
+  "tmdb": "539",
+  "year": 1960
+ },
+ "raising-arizona": {
+  "first_seen": "2026-12-04",
+  "jw": "tm27677",
+  "jw_checked": "2026-12-04",
+  "title": "Raising Arizona",
+  "tmdb": "378",
+  "year": 1987
+ },
+ "saving-private-ryan": {
+  "first_seen": "2026-12-04",
+  "jw": "tm57554",
+  "jw_checked": "2026-12-04",
+  "title": "Saving Private Ryan",
+  "tmdb": "857",
+  "year": 1998
+ },
+ "seven-samurai": {
+  "first_seen": "2026-12-04",
+  "jw": "tm18043",
+  "jw_checked": "2026-12-04",
+  "title": "Seven Samurai",
+  "tmdb": "346",
+  "year": 1954
+ },
+ "stalker": {
+  "first_seen": "2026-12-04",
+  "jw": "tm76285",
+  "jw_checked": "2026-12-04",
+  "title": "Stalker",
+  "tmdb": "1398",
+  "year": 1979
+ },
+ "tetris": {
+  "first_seen": "2026-12-04",
+  "jw": "tm965195",
+  "jw_checked": "2026-12-04",
+  "title": "Tetris",
+  "tmdb": "726759",
+  "year": 2023
+ },
+ "the-apprentice-2024": {
+  "first_seen": "2026-12-04",
+  "jw": "tm1471602",
+  "jw_checked": "2026-12-04",
+  "title": "The Apprentice",
+  "tmdb": "1182047",
+  "year": 2024
+ },
+ "the-birds": {
+  "first_seen": "2026-12-04",
+  "jw": "tm25479",
+  "jw_checked": "2026-12-04",
+  "title": "The Birds",
+  "tmdb": "571",
+  "year": 1963
+ },
+ "the-dark-knight-rises": {
+  "first_seen": "2026-12-04",
+  "jw": "tm39888",
+  "jw_checked": "2026-12-04",
+  "title": "The Dark Knight Rises",
+  "tmdb": "49026",
+  "year": 2012
+ },
+ "the-end-of-oak-street": {
+  "first_seen": "2026-12-04",
+  "jw": "tm1465819",
+  "jw_checked": "2026-12-04",
+  "title": "The End of Oak Street",
+  "tmdb": "1101383",
+  "year": 2026
+ },
+ "the-face-of-another": {
+  "first_seen": "2026-12-04",
+  "jw": "tm70707",
+  "jw_checked": "2026-12-04",
+  "title": "The Face of Another",
+  "tmdb": "29452",
+  "year": 1966
+ },
+ "the-game": {
+  "first_seen": "2026-12-04",
+  "jw": "tm193015",
+  "jw_checked": "2026-12-04",
+  "title": "The Game",
+  "tmdb": "2649",
+  "year": 1997
+ },
+ "the-graduate": {
+  "first_seen": "2026-12-04",
+  "jw": "tm119810",
+  "jw_checked": "2026-12-04",
+  "title": "The Graduate",
+  "tmdb": "37247",
+  "year": 1967
+ },
+ "the-great-beauty": {
+  "first_seen": "2026-12-04",
+  "jw": "tm172949",
+  "jw_checked": "2026-12-04",
+  "title": "The Great Beauty",
+  "tmdb": "179144",
+  "year": 2013
+ },
+ "the-hunt-2012": {
+  "first_seen": "2026-12-04",
+  "jw": "tm54023",
+  "jw_checked": "2026-12-04",
+  "title": "The Hunt",
+  "tmdb": "103663",
+  "year": 2012
+ },
+ "the-imitation-game": {
+  "first_seen": "2026-12-04",
+  "jw": "tm140877",
+  "jw_checked": "2026-12-04",
+  "title": "The Imitation Game",
+  "tmdb": "205596",
+  "year": 2014
+ },
+ "the-invite-2026": {
+  "first_seen": "2026-12-04",
+  "jw": "tm1928868",
+  "jw_checked": "2026-12-04",
+  "title": "The Invite",
+  "tmdb": "950028",
+  "year": 2026
+ },
+ "the-irishman-2019": {
+  "first_seen": "2026-12-04",
+  "jw": "tm244149",
+  "jw_checked": "2026-12-04",
+  "title": "The Irishman",
+  "tmdb": "398978",
+  "year": 2019
+ },
+ "the-ladykillers-2004-6": {
+  "first_seen": "2026-12-04",
+  "jw": "tm96982",
+  "jw_checked": "2026-12-04",
+  "title": "The Ladykillers",
+  "tmdb": "5516",
+  "year": 2004
+ },
+ "the-machinist": {
+  "first_seen": "2026-12-04",
+  "jw": "tm85617",
+  "jw_checked": "2026-12-04",
+  "title": "The Machinist",
+  "tmdb": "4553",
+  "year": 2004
+ },
+ "the-matrix": {
+  "first_seen": "2026-12-04",
+  "jw": "tm10",
+  "jw_checked": "2026-12-04",
+  "title": "The Matrix",
+  "tmdb": "603",
+  "year": 1999
+ },
+ "the-only-living-pickpocket-in-new-york": {
+  "first_seen": "2026-12-04",
+  "jw": "tm1930667",
+  "jw_checked": "2026-12-04",
+  "title": "The Only Living Pickpocket in New York",
+  "tmdb": "1458099",
+  "year": 2026
+ },
+ "the-seventh-seal": {
+  "first_seen": "2026-12-04",
+  "jw": "tm120889",
+  "jw_checked": "2026-12-04",
+  "title": "The Seventh Seal",
+  "tmdb": "490",
+  "year": 1957
+ },
+ "the-sisters-brothers": {
+  "first_seen": "2026-12-04",
+  "jw": "tm306050",
+  "jw_checked": "2026-12-04",
+  "title": "The Sisters Brothers",
+  "tmdb": "440161",
+  "year": 2018
+ },
+ "the-skin-i-live-in": {
+  "first_seen": "2026-12-04",
+  "jw": "tm166023",
+  "jw_checked": "2026-12-04",
+  "title": "The Skin I Live In",
+  "tmdb": "63311",
+  "year": 2011
+ },
+ "the-smashing-machine-2025": {
+  "first_seen": "2026-12-04",
+  "jw": "tm1584967",
+  "jw_checked": "2026-12-04",
+  "title": "The Smashing Machine",
+  "tmdb": "760329",
+  "year": 2025
+ },
+ "the-spiral-2026": {
+  "first_seen": "2026-12-04",
+  "jw": "tm2926114",
+  "jw_checked": "2026-12-04",
+  "title": "The Spiral",
+  "tmdb": "1412795",
+  "year": 2026
+ },
+ "the-texas-chainsaw-massacre-2": {
+  "first_seen": "2026-12-04",
+  "jw": "tm119080",
+  "jw_checked": "2026-12-04",
+  "title": "The Texas Chainsaw Massacre 2",
+  "tmdb": "16337",
+  "year": 1986
+ },
+ "the-wrong-man": {
+  "first_seen": "2026-12-04",
+  "jw": "tm92001",
+  "jw_checked": "2026-12-04",
+  "title": "The Wrong Man",
+  "tmdb": "22527",
+  "year": 1956
+ },
+ "this-is-england": {
+  "first_seen": "2026-12-04",
+  "jw": "tm80821",
+  "jw_checked": "2026-12-04",
+  "title": "This Is England",
+  "tmdb": "11798",
+  "year": 2006
+ },
+ "trainspotting": {
+  "first_seen": "2026-12-04",
+  "jw": "tm113248",
+  "jw_checked": "2026-12-04",
+  "title": "Trainspotting",
+  "tmdb": "627",
+  "year": 1996
+ },
+ "under-the-skin-2013": {
+  "first_seen": "2026-12-04",
+  "jw": "tm159220",
+  "jw_checked": "2026-12-04",
+  "title": "Under the Skin",
+  "tmdb": "97370",
+  "year": 2013
+ },
+ "whats-eating-gilbert-grape": {
+  "first_seen": "2026-12-04",
+  "jw": "tm186631",
+  "jw_checked": "2026-12-04",
+  "title": "What's Eating Gilbert Grape",
+  "tmdb": "1587",
+  "year": 1993
+ },
+ "wild-horse-nine": {
+  "first_seen": "2026-12-04",
+  "jw": "tm1961078",
+  "jw_checked": "2026-12-04",
+  "title": "Wild Horse Nine",
+  "tmdb": "891621",
+  "year": 2026
+ },
+ "wings-of-desire": {
+  "first_seen": "2026-12-04",
+  "jw": "tm19116",
+  "jw_checked": "2026-12-04",
+  "title": "Wings of Desire",
+  "tmdb": "144",
+  "year": 1987
+ },
+ "wuthering-heights-2026": {
+  "first_seen": "2026-12-04",
+  "jw": "tm1572650",
+  "jw_checked": "2026-12-04",
+  "title": "Wuthering Heights",
+  "tmdb": "1316092",
+  "year": 2026
+ },
+ "yi-yi": {
+  "first_seen": "2026-12-04",
+  "jw": "tm22847",
+  "jw_checked": "2026-12-04",
+  "title": "Yi Yi",
+  "tmdb": "25538",
+  "year": 2000
+ },
+ "you-can-see-everything": {
+  "first_seen": "2026-12-04",
+  "jw": "tm2982496",
+  "jw_checked": "2026-12-04",
+  "title": "You Can See Everything",
+  "tmdb": "1765072",
+  "year": 2026
+ }
+}

@@ -1,1 +1,4060 @@
-{"films": [], "updated": null}
+{
+ "user": "dariodef",
+ "country": "IT",
+ "updated": "2026-12-04T12:32:26+00:00",
+ "letterboxd_ok": true,
+ "first_run": "2026-12-04",
+ "errors": [],
+ "films": [
+  {
+   "slug": "nobody-2",
+   "title": "Nobody 2",
+   "year": 2025,
+   "lb": "https://letterboxd.com/film/nobody-2/",
+   "jw": "https://justwatch.com/it/film/nobody-2",
+   "poster": "https://images.justwatch.com/poster/338813136/s718/nobody-2.jpg",
+   "release": "2025-08-13",
+   "offers": {
+    "stream": [
+     {
+      "name": "Now TV",
+      "icon": "https://images.justwatch.com/icon/243753092/s100/nowtv.png",
+      "url": "https://www.nowtv.it/watch/asset/io-sono-nessuno-2/R_609384_HD",
+      "price": null
+     },
+     {
+      "name": "Sky Go",
+      "icon": "https://images.justwatch.com/icon/346742420/s100/skygo.png",
+      "url": "https://skygo.sky.it/",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/io-sono-nessuno-2-2025/0d306d14-f0e1-4f0c-bb0d-24b574918f2d",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/io-sono-nessuno-2",
+      "price": "4,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/io-sono-nessuno-2/umc.cmc.70ynjs10thb3tk5tg78g9rnp6?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1830086250",
+      "price": "5,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b0ffcfa0-e07a-475f-acce-0f66a15eae02",
+      "price": "7,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/io-sono-nessuno-2/umc.cmc.70ynjs10thb3tk5tg78g9rnp6?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1830086250",
+      "price": "7,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/io-sono-nessuno-2",
+      "price": "7,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/io-sono-nessuno-2-2025/0d306d14-f0e1-4f0c-bb0d-24b574918f2d",
+      "price": "8,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "paranormal-activity",
+   "title": "Paranormal Activity",
+   "year": 2007,
+   "lb": "https://letterboxd.com/film/paranormal-activity/",
+   "jw": "https://justwatch.com/it/film/paranormal-activity",
+   "poster": "https://images.justwatch.com/poster/355001597/s718/paranormal-activity.jpg",
+   "release": "2009-09-25",
+   "offers": {
+    "rent": [
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/paranormal-activity-2007/5d16a965-c3f0-4e25-98f0-ffca19c915bf",
+      "price": "2,99€"
+     },
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a1ca56e0-f91a-4b48-a942-06759d878c0c",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/paranormal-activity",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/paranormal-activity/umc.cmc.516qjbqc4i0dj8x297fy5rit6?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A634118302",
+      "price": "5,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/paranormal-activity-2007/5d16a965-c3f0-4e25-98f0-ffca19c915bf",
+      "price": "5,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/paranormal-activity",
+      "price": "5,99€"
+     },
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a1ca56e0-f91a-4b48-a942-06759d878c0c",
+      "price": "6,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "blow",
+   "title": "Blow",
+   "year": 2001,
+   "lb": "https://letterboxd.com/film/blow/",
+   "jw": "https://justwatch.com/it/film/blow",
+   "poster": "https://images.justwatch.com/poster/311745636/s718/blow.jpg",
+   "release": "2001-04-04",
+   "offers": {
+    "stream": [
+     {
+      "name": "HBO Max",
+      "icon": "https://images.justwatch.com/icon/332884837/s100/max.png",
+      "url": "https://www.hbomax.com/it/en/movie/5832119c-3e0f-4041-bfa6-db74dc99ea64",
+      "price": null
+     },
+     {
+      "name": "HBO Max Amazon Channel",
+      "icon": "https://images.justwatch.com/icon/343788557/s100/amazonhbomax.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.26a9f7b2-b437-f814-5317-1b79d2d7944c",
+      "price": null
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/pSVOD263275_92900018?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.26a9f7b2-b437-f814-5317-1b79d2d7944c",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/blow/umc.cmc.23bqhavqzs2gh3zfwxc67lfbc?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A555721628",
+      "price": "3,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/blow-2001/68a8a039-baec-48e2-ad84-c14a3defe33b",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/blow",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.26a9f7b2-b437-f814-5317-1b79d2d7944c",
+      "price": "7,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/blow/umc.cmc.23bqhavqzs2gh3zfwxc67lfbc?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A555721628",
+      "price": "7,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/blow",
+      "price": "7,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/blow-2001/68a8a039-baec-48e2-ad84-c14a3defe33b",
+      "price": "8,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "the-irishman-2019",
+   "title": "The Irishman",
+   "year": 2019,
+   "lb": "https://letterboxd.com/film/the-irishman-2019/",
+   "jw": "https://justwatch.com/it/film/the-irishman",
+   "poster": "https://images.justwatch.com/poster/164446348/s718/the-irishman.jpg",
+   "release": "2019-11-01",
+   "offers": {
+    "stream": [
+     {
+      "name": "Netflix",
+      "icon": "https://images.justwatch.com/icon/207360008/s100/netflix.png",
+      "url": "https://www.netflix.com/title/80175798",
+      "price": null
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "the-matrix",
+   "title": "The Matrix",
+   "year": 1999,
+   "lb": "https://letterboxd.com/film/the-matrix/",
+   "jw": "https://justwatch.com/it/film/the-matrix",
+   "poster": "https://images.justwatch.com/poster/355553699/s718/the-matrix.jpg",
+   "release": "1999-03-31",
+   "offers": {
+    "stream": [
+     {
+      "name": "Amazon Prime Video",
+      "icon": "https://images.justwatch.com/icon/322992749/s100/amazonprimevideo.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dea9f6b7-e0a0-38c9-7467-d6079c6fb4f0",
+      "price": null
+     },
+     {
+      "name": "Amazon Prime Video with Ads",
+      "icon": "https://images.justwatch.com/icon/322992746/s100/amazonprimevideowithads.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dea9f6b7-e0a0-38c9-7467-d6079c6fb4f0",
+      "price": null
+     },
+     {
+      "name": "HBO Max",
+      "icon": "https://images.justwatch.com/icon/332884837/s100/max.png",
+      "url": "https://www.hbomax.com/it/en/movie/012cacbd-5893-4379-b7a6-d3737c61d4b5",
+      "price": null
+     },
+     {
+      "name": "HBO Max Amazon Channel",
+      "icon": "https://images.justwatch.com/icon/343788557/s100/amazonhbomax.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dea9f6b7-e0a0-38c9-7467-d6079c6fb4f0",
+      "price": null
+     },
+     {
+      "name": "Now TV",
+      "icon": "https://images.justwatch.com/icon/243753092/s100/nowtv.png",
+      "url": "https://www.nowtv.it/watch/asset/matrix/R_185930_HD",
+      "price": null
+     },
+     {
+      "name": "Sky Go",
+      "icon": "https://images.justwatch.com/icon/346742420/s100/skygo.png",
+      "url": "https://skygo.sky.it/",
+      "price": null
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/9050312592_92900001?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dea9f6b7-e0a0-38c9-7467-d6079c6fb4f0",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/matrix/umc.cmc.af8k9kcq9r1s1qmmdxpq4itn?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A271469518",
+      "price": "3,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/matrix-1999/c40a5514-a5b5-482d-ba1b-d8f3fd740175",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/matrix",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dea9f6b7-e0a0-38c9-7467-d6079c6fb4f0",
+      "price": "7,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/matrix/umc.cmc.af8k9kcq9r1s1qmmdxpq4itn?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A271469518",
+      "price": "7,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/matrix",
+      "price": "7,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/matrix-1999/c40a5514-a5b5-482d-ba1b-d8f3fd740175",
+      "price": "8,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "seven-samurai",
+   "title": "Seven Samurai",
+   "year": 1954,
+   "lb": "https://letterboxd.com/film/seven-samurai/",
+   "jw": "https://justwatch.com/it/film/i-sette-samurai",
+   "poster": "https://images.justwatch.com/poster/240766785/s718/i-sette-samurai.jpg",
+   "release": "1954-04-26",
+   "offers": {
+    "stream": [
+     {
+      "name": "Amazon Prime Video",
+      "icon": "https://images.justwatch.com/icon/322992749/s100/amazonprimevideo.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bb5a88c1-4454-4faf-92ec-3e27853e96ea",
+      "price": null
+     },
+     {
+      "name": "Amazon Prime Video with Ads",
+      "icon": "https://images.justwatch.com/icon/322992746/s100/amazonprimevideowithads.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bb5a88c1-4454-4faf-92ec-3e27853e96ea",
+      "price": null
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/pSVOD8526_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": null
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "psycho",
+   "title": "Psycho",
+   "year": 1960,
+   "lb": "https://letterboxd.com/film/psycho/",
+   "jw": "https://justwatch.com/it/film/psycho-1960",
+   "poster": "https://images.justwatch.com/poster/224956997/s718/psycho-1960.jpg",
+   "release": "1960-06-22",
+   "offers": {
+    "stream": [
+     {
+      "name": "Now TV",
+      "icon": "https://images.justwatch.com/icon/243753092/s100/nowtv.png",
+      "url": "https://www.nowtv.it/watch/asset/psyco/R_203782_HD",
+      "price": null
+     },
+     {
+      "name": "Sky Go",
+      "icon": "https://images.justwatch.com/icon/346742420/s100/skygo.png",
+      "url": "https://skygo.sky.it/",
+      "price": null
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/9050549705_92900001?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/psyco-1960/32bd91f8-5df2-4922-a690-3f293aa3d9f3",
+      "price": "2,99€"
+     },
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.76a9f7b3-cdc0-bdd0-6a22-e27e4197ddfd",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/psyco/umc.cmc.4v3c9578iqv2wvizz23izdkx3?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A681345565",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/psyco-1960",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.76a9f7b3-cdc0-bdd0-6a22-e27e4197ddfd",
+      "price": "7,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/psyco/umc.cmc.4v3c9578iqv2wvizz23izdkx3?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A681345565",
+      "price": "7,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/psyco-1960/32bd91f8-5df2-4922-a690-3f293aa3d9f3",
+      "price": "7,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/psyco-1960",
+      "price": "7,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "lost-highway",
+   "title": "Lost Highway",
+   "year": 1997,
+   "lb": "https://letterboxd.com/film/lost-highway/",
+   "jw": "https://justwatch.com/it/film/lost-highway",
+   "poster": "https://images.justwatch.com/poster/311753613/s718/lost-highway.jpg",
+   "release": "1997-01-15",
+   "offers": {
+    "rent": [
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/strade-perdute/umc.cmc.6zynwe748xrdhxo64pydu6486?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A886667088",
+      "price": "1,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/strade-perdute-1997/7a7f931e-f483-4fbb-bcd3-8c567985b785",
+      "price": "2,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/lost-highway-strade-perdute",
+      "price": "2,99€"
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD50483313_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "2,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/strade-perdute/umc.cmc.6zynwe748xrdhxo64pydu6486?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A886667088",
+      "price": "4,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/strade-perdute-1997/7a7f931e-f483-4fbb-bcd3-8c567985b785",
+      "price": "5,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/lost-highway-strade-perdute",
+      "price": "5,99€"
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD50483313_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "6,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "the-face-of-another",
+   "title": "The Face of Another",
+   "year": 1966,
+   "lb": "https://letterboxd.com/film/the-face-of-another/",
+   "jw": "",
+   "poster": "https://images.justwatch.com/poster/312390699/s718/.jpg",
+   "release": "1966-07-15",
+   "offers": {},
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "high-and-low",
+   "title": "High and Low",
+   "year": 1963,
+   "lb": "https://letterboxd.com/film/high-and-low/",
+   "jw": "https://justwatch.com/it/film/anatomia-di-un-rapimento",
+   "poster": "https://images.justwatch.com/poster/258661484/s718/anatomia-di-un-rapimento.jpg",
+   "release": "1963-03-01",
+   "offers": {
+    "stream": [
+     {
+      "name": "Amazon Prime Video",
+      "icon": "https://images.justwatch.com/icon/322992749/s100/amazonprimevideo.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.62cf8913-85b6-4d59-8852-85e2e6c2728d",
+      "price": null
+     },
+     {
+      "name": "Amazon Prime Video with Ads",
+      "icon": "https://images.justwatch.com/icon/322992746/s100/amazonprimevideowithads.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.62cf8913-85b6-4d59-8852-85e2e6c2728d",
+      "price": null
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/pSVOD52191_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": null
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "wings-of-desire",
+   "title": "Wings of Desire",
+   "year": 1987,
+   "lb": "https://letterboxd.com/film/wings-of-desire/",
+   "jw": "https://justwatch.com/it/film/il-cielo-sopra-berlino",
+   "poster": "https://images.justwatch.com/poster/61076433/s718/il-cielo-sopra-berlino.jpg",
+   "release": "1987-09-23",
+   "offers": {
+    "stream": [
+     {
+      "name": "CG TV STREAMING",
+      "icon": "https://images.justwatch.com/icon/337928364/s100/cgtv.png",
+      "url": "https://streaming.cgtv.it/tracking/jwtrack.php?sku=60177&tk=il-cielo-sopra-berlino&type=1",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/il-cielo-sopra-berlino-1987/68843f06-a905-47fc-a553-f7bc82da0a7c",
+      "price": "2,99€"
+     },
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b4d45679-78ac-402b-812c-73c4b5911a94",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/il-cielo-sopra-berlino/umc.cmc.5gbf979hprqpwjav1gclkmbc1?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1733655259",
+      "price": "3,99€"
+     },
+     {
+      "name": "CG TV STREAMING",
+      "icon": "https://images.justwatch.com/icon/337928364/s100/cgtv.png",
+      "url": "https://streaming.cgtv.it/tracking/jwtrack.php?sku=60177&tk=il-cielo-sopra-berlino&type=0",
+      "price": "4,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/il-cielo-sopra-berlino-1987/68843f06-a905-47fc-a553-f7bc82da0a7c",
+      "price": "6,99€"
+     },
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b4d45679-78ac-402b-812c-73c4b5911a94",
+      "price": "7,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/il-cielo-sopra-berlino/umc.cmc.5gbf979hprqpwjav1gclkmbc1?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1733655259",
+      "price": "7,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "enemy",
+   "title": "Enemy",
+   "year": 2013,
+   "lb": "https://letterboxd.com/film/enemy/",
+   "jw": "https://justwatch.com/it/film/enemy",
+   "poster": "https://images.justwatch.com/poster/253148524/s718/enemy.jpg",
+   "release": "2014-03-14",
+   "offers": {
+    "stream": [
+     {
+      "name": "The Film Club Amazon Channel",
+      "icon": "https://images.justwatch.com/icon/347474163/s100/amazonthefilmclub.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.16b8cc9c-9dba-2d91-b178-0354ca285793",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.16b8cc9c-9dba-2d91-b178-0354ca285793",
+      "price": "1,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/enemy-2013/f2105a16-3503-4d8a-abdf-739e942b0d28",
+      "price": "2,99€"
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD60162130_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "2,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/enemy/umc.cmc.4mwcqdlueqd8cyepsudiiiqto?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1781286241",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/enemy",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.16b8cc9c-9dba-2d91-b178-0354ca285793",
+      "price": "4,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/enemy/umc.cmc.4mwcqdlueqd8cyepsudiiiqto?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1781286241",
+      "price": "4,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/enemy-2013/f2105a16-3503-4d8a-abdf-739e942b0d28",
+      "price": "5,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/enemy",
+      "price": "5,99€"
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD60162130_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "6,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "this-is-england",
+   "title": "This Is England",
+   "year": 2006,
+   "lb": "https://letterboxd.com/film/this-is-england/",
+   "jw": "https://justwatch.com/it/film/this-is-england",
+   "poster": "https://images.justwatch.com/poster/193705068/s718/this-is-england.jpg",
+   "release": "2007-04-27",
+   "offers": {
+    "rent": [
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/this-is-england-2006/1828d629-a9aa-4299-abe2-9f210b0b1970",
+      "price": "2,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/this-is-england-2006/1828d629-a9aa-4299-abe2-9f210b0b1970",
+      "price": "6,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "the-great-beauty",
+   "title": "The Great Beauty",
+   "year": 2013,
+   "lb": "https://letterboxd.com/film/the-great-beauty/",
+   "jw": "https://justwatch.com/it/film/the-great-beauty",
+   "poster": "https://images.justwatch.com/poster/355003951/s718/the-great-beauty.jpg",
+   "release": "2013-05-21",
+   "offers": {
+    "stream": [
+     {
+      "name": "CineAutore Amazon Channel",
+      "icon": "https://images.justwatch.com/icon/304873570/s100/amazoncineautore.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.70b99ae4-bbfb-2e40-e7d1-7a5c08e65ea3",
+      "price": null
+     },
+     {
+      "name": "Infinity Selection Amazon Channel",
+      "icon": "https://images.justwatch.com/icon/292990286/s100/amazoninfinity.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.70b99ae4-bbfb-2e40-e7d1-7a5c08e65ea3",
+      "price": null
+     },
+     {
+      "name": "Mediaset Infinity",
+      "icon": "https://images.justwatch.com/icon/312083440/s100/mediasetplay.png",
+      "url": "https://mediasetinfinity.mediaset.it/movie/lagrandebellezza/la-grande-bellezza_F304876801000101",
+      "price": null
+     },
+     {
+      "name": "Now TV",
+      "icon": "https://images.justwatch.com/icon/243753092/s100/nowtv.png",
+      "url": "https://www.nowtv.it/watch/asset/la-grande-bellezza/R_593321_HD",
+      "price": null
+     },
+     {
+      "name": "Sky Go",
+      "icon": "https://images.justwatch.com/icon/346742420/s100/skygo.png",
+      "url": "https://skygo.sky.it/",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.70b99ae4-bbfb-2e40-e7d1-7a5c08e65ea3",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/la-grande-bellezza/umc.cmc.4iwwbrb2tskddpq9953tlgln1?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1540655358",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/la-grande-bellezza",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.70b99ae4-bbfb-2e40-e7d1-7a5c08e65ea3",
+      "price": "4,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/la-grande-bellezza/umc.cmc.4iwwbrb2tskddpq9953tlgln1?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1540655358",
+      "price": "4,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/la-grande-bellezza",
+      "price": "6,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "aftersun",
+   "title": "Aftersun",
+   "year": 2022,
+   "lb": "https://letterboxd.com/film/aftersun/",
+   "jw": "https://justwatch.com/it/film/aftersun",
+   "poster": "https://images.justwatch.com/poster/307271307/s718/aftersun.jpg",
+   "release": "2022-10-21",
+   "offers": {
+    "stream": [
+     {
+      "name": "MUBI",
+      "icon": "https://images.justwatch.com/icon/164970114/s100/mubi.png",
+      "url": "https://mubi.com/films/aftersun",
+      "price": null
+     },
+     {
+      "name": "MUBI Amazon Channel",
+      "icon": "https://images.justwatch.com/icon/241732473/s100/amazonmubi.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3c20fe85-a7ed-4243-ace1-79641d2be8f3",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/aftersun",
+      "price": "2,99€"
+     },
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3c20fe85-a7ed-4243-ace1-79641d2be8f3",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/aftersun/umc.cmc.5y4yb2dmuaubbfamqzja4pjry?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1654606016",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/aftersun",
+      "price": "7,99€"
+     },
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3c20fe85-a7ed-4243-ace1-79641d2be8f3",
+      "price": "11,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/aftersun/umc.cmc.5y4yb2dmuaubbfamqzja4pjry?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1654606016",
+      "price": "11,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "whats-eating-gilbert-grape",
+   "title": "What's Eating Gilbert Grape",
+   "year": 1993,
+   "lb": "https://letterboxd.com/film/whats-eating-gilbert-grape/",
+   "jw": "https://justwatch.com/it/film/buon-compleanno-mr-grape",
+   "poster": "https://images.justwatch.com/poster/328914674/s718/buon-compleanno-mr-grape.jpg",
+   "release": "1993-12-17",
+   "offers": {
+    "stream": [
+     {
+      "name": "Amazon Prime Video",
+      "icon": "https://images.justwatch.com/icon/322992749/s100/amazonprimevideo.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.beb18628-7830-c4eb-0972-c847f70bd5c1",
+      "price": null
+     },
+     {
+      "name": "Amazon Prime Video with Ads",
+      "icon": "https://images.justwatch.com/icon/322992746/s100/amazonprimevideowithads.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.beb18628-7830-c4eb-0972-c847f70bd5c1",
+      "price": null
+     },
+     {
+      "name": "LaF Feltrinelli Media Collection",
+      "icon": "https://images.justwatch.com/icon/357920145/s100/amazonlaf.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.beb18628-7830-c4eb-0972-c847f70bd5c1",
+      "price": null
+     },
+     {
+      "name": "The Film Club Amazon Channel",
+      "icon": "https://images.justwatch.com/icon/347474163/s100/amazonthefilmclub.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.beb18628-7830-c4eb-0972-c847f70bd5c1",
+      "price": null
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/pSVOD8579_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.beb18628-7830-c4eb-0972-c847f70bd5c1",
+      "price": "1,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/buon-compleanno-mr-grape/umc.cmc.3uhhfqlxys7bq542ugiscjl8u?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A920454128",
+      "price": "2,99€"
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD60240819_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "2,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.beb18628-7830-c4eb-0972-c847f70bd5c1",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/buon-compleanno-mr-grape/umc.cmc.3uhhfqlxys7bq542ugiscjl8u?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A920454128",
+      "price": "6,99€"
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD60240819_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "6,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "hiroshima-mon-amour",
+   "title": "Hiroshima Mon Amour",
+   "year": 1959,
+   "lb": "https://letterboxd.com/film/hiroshima-mon-amour/",
+   "jw": "https://justwatch.com/it/film/hiroshima-mon-amour",
+   "poster": "https://images.justwatch.com/poster/8679487/s718/hiroshima-mon-amour.jpg",
+   "release": "1959-06-10",
+   "offers": {
+    "stream": [
+     {
+      "name": "CG TV STREAMING",
+      "icon": "https://images.justwatch.com/icon/337928364/s100/cgtv.png",
+      "url": "https://streaming.cgtv.it/tracking/jwtrack.php?sku=60608&tk=hiroshima-mon-amour&type=1",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.492e8a83-3d72-412f-bbc3-8d07f4965775",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/hiroshima-mon-amour/umc.cmc.4x2yzcuzp93vjy0iuxcr60bkh?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1766511331",
+      "price": "3,99€"
+     },
+     {
+      "name": "CG TV STREAMING",
+      "icon": "https://images.justwatch.com/icon/337928364/s100/cgtv.png",
+      "url": "https://streaming.cgtv.it/tracking/jwtrack.php?sku=60608&tk=hiroshima-mon-amour&type=0",
+      "price": "4,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.492e8a83-3d72-412f-bbc3-8d07f4965775",
+      "price": "7,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/hiroshima-mon-amour/umc.cmc.4x2yzcuzp93vjy0iuxcr60bkh?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1766511331",
+      "price": "7,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "blow-up",
+   "title": "Blow-Up",
+   "year": 1966,
+   "lb": "https://letterboxd.com/film/blow-up/",
+   "jw": "https://justwatch.com/it/film/blow-up",
+   "poster": "https://images.justwatch.com/poster/318276322/s718/blow-up.jpg",
+   "release": "1966-12-18",
+   "offers": {
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6c81d50d-8eec-4142-8bb4-9e10272860fa",
+      "price": "0,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/blow-up/umc.cmc.6jmno4toih5j4pf6j50k6vbto?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A545140542",
+      "price": "3,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/blow-up-1966/d6a234d3-3406-4b6d-b639-1c1748bae4de",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/blow-up",
+      "price": "3,99€"
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD50394634_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD50394634_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "7,90€"
+     },
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6c81d50d-8eec-4142-8bb4-9e10272860fa",
+      "price": "7,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/blow-up/umc.cmc.6jmno4toih5j4pf6j50k6vbto?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A545140542",
+      "price": "7,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/blow-up",
+      "price": "7,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/blow-up-1966/d6a234d3-3406-4b6d-b639-1c1748bae4de",
+      "price": "8,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "the-texas-chainsaw-massacre-2",
+   "title": "The Texas Chainsaw Massacre 2",
+   "year": 1986,
+   "lb": "https://letterboxd.com/film/the-texas-chainsaw-massacre-2/",
+   "jw": "https://justwatch.com/it/film/non-aprite-quella-porta-parte-2",
+   "poster": "https://images.justwatch.com/poster/355209004/s718/non-aprite-quella-porta-parte-2.jpg",
+   "release": "1986-08-22",
+   "offers": {
+    "stream": [
+     {
+      "name": "Amazon Prime Video",
+      "icon": "https://images.justwatch.com/icon/322992749/s100/amazonprimevideo.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0988f304-f9da-479b-850c-ebd6154d97ce",
+      "price": null
+     },
+     {
+      "name": "Amazon Prime Video with Ads",
+      "icon": "https://images.justwatch.com/icon/322992746/s100/amazonprimevideowithads.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0988f304-f9da-479b-850c-ebd6154d97ce",
+      "price": null
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/pSVOD168445_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": null
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "hamnet",
+   "title": "Hamnet",
+   "year": 2025,
+   "lb": "https://letterboxd.com/film/hamnet/",
+   "jw": "https://justwatch.com/it/film/hamnet",
+   "poster": "https://images.justwatch.com/poster/344289748/s718/hamnet.jpg",
+   "release": "2025-11-26",
+   "offers": {
+    "stream": [
+     {
+      "name": "Now TV",
+      "icon": "https://images.justwatch.com/icon/243753092/s100/nowtv.png",
+      "url": "https://www.nowtv.it/watch/asset/hamnet-nel-nome-del-figlio/R_625197_HD",
+      "price": null
+     },
+     {
+      "name": "Sky Go",
+      "icon": "https://images.justwatch.com/icon/346742420/s100/skygo.png",
+      "url": "https://skygo.sky.it/",
+      "price": null
+     }
+    ],
+    "cinema": [
+     {
+      "name": "Webtic",
+      "icon": "https://images.justwatch.com/icon/315269692/s100/webtic.png",
+      "url": "https://www.webtic.it/#/titles?id=10079857",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/hamnet-nel-nome-del-figlio-2025/1e0fb84b-d8f6-4af5-a5ec-235edd6831a0",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/hamnet-nel-nome-del-figlio",
+      "price": "4,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/hamnet---nel-nome-del-figlio/umc.cmc.p2exlu4b39urhhyqwam13q4r?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1864070947",
+      "price": "5,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.10635317-c01d-45b8-8386-6ee3add2f932",
+      "price": "7,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/hamnet---nel-nome-del-figlio/umc.cmc.p2exlu4b39urhhyqwam13q4r?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1864070947",
+      "price": "7,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/hamnet-nel-nome-del-figlio-2025/1e0fb84b-d8f6-4af5-a5ec-235edd6831a0",
+      "price": "9,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/hamnet-nel-nome-del-figlio",
+      "price": "9,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "metropolis",
+   "title": "Metropolis",
+   "year": 1927,
+   "lb": "https://letterboxd.com/film/metropolis/",
+   "jw": "https://justwatch.com/it/film/metropolis-1927",
+   "poster": "https://images.justwatch.com/poster/304912402/s718/metropolis-1927.jpg",
+   "release": "1927-01-10",
+   "offers": {
+    "stream": [
+     {
+      "name": "Amazon Prime Video",
+      "icon": "https://images.justwatch.com/icon/322992749/s100/amazonprimevideo.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3ab85932-30f3-24b8-13aa-b2039fe3230e",
+      "price": null
+     },
+     {
+      "name": "Amazon Prime Video with Ads",
+      "icon": "https://images.justwatch.com/icon/322992746/s100/amazonprimevideowithads.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3ab85932-30f3-24b8-13aa-b2039fe3230e",
+      "price": null
+     },
+     {
+      "name": "Artiflix",
+      "icon": "https://images.justwatch.com/icon/339924825/s100/artflix.png",
+      "url": "https://www.td3j0sk.com/2KJ22T61/KF6NB2N",
+      "price": null
+     },
+     {
+      "name": "MUBI",
+      "icon": "https://images.justwatch.com/icon/164970114/s100/mubi.png",
+      "url": "https://mubi.com/films/metropolis",
+      "price": null
+     },
+     {
+      "name": "MUBI Amazon Channel",
+      "icon": "https://images.justwatch.com/icon/241732473/s100/amazonmubi.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1542531d-ca90-4db4-9e1b-086770f1e0cb",
+      "price": null
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/pSVOD42411_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": null
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "wuthering-heights-2026",
+   "title": "Wuthering Heights",
+   "year": 2026,
+   "lb": "https://letterboxd.com/film/wuthering-heights-2026/",
+   "jw": "https://justwatch.com/it/film/wuthering-heights",
+   "poster": "https://images.justwatch.com/poster/340426685/s718/wuthering-heights.jpg",
+   "release": "2026-02-11",
+   "offers": {
+    "stream": [
+     {
+      "name": "HBO Max",
+      "icon": "https://images.justwatch.com/icon/332884837/s100/max.png",
+      "url": "https://www.hbomax.com/it/en/movie/40dfd8d2-a8eb-42a4-aca1-7d44a9abf83f",
+      "price": null
+     },
+     {
+      "name": "HBO Max Amazon Channel",
+      "icon": "https://images.justwatch.com/icon/343788557/s100/amazonhbomax.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2bcfdcd0-0738-465a-a24d-94f7af946b13",
+      "price": null
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/pSVOD216170_92900018?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": null
+     }
+    ],
+    "cinema": [
+     {
+      "name": "Webtic",
+      "icon": "https://images.justwatch.com/icon/315269692/s100/webtic.png",
+      "url": "https://www.webtic.it/#/titles?id=10080521",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2bcfdcd0-0738-465a-a24d-94f7af946b13",
+      "price": "1,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/cime-tempestose/umc.cmc.1oyq4d498nwaixjpt8g5hnoeg?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1871345950",
+      "price": "3,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/cime-tempestose-2026/8207b03f-20d7-4300-a1c8-553ef75d00ff",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/cime-tempestose",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2bcfdcd0-0738-465a-a24d-94f7af946b13",
+      "price": "9,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/cime-tempestose/umc.cmc.1oyq4d498nwaixjpt8g5hnoeg?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1871345950",
+      "price": "9,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/cime-tempestose-2026/8207b03f-20d7-4300-a1c8-553ef75d00ff",
+      "price": "9,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/cime-tempestose",
+      "price": "10,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "the-imitation-game",
+   "title": "The Imitation Game",
+   "year": 2014,
+   "lb": "https://letterboxd.com/film/the-imitation-game/",
+   "jw": "https://justwatch.com/it/film/the-imitation-game",
+   "poster": "https://images.justwatch.com/poster/165647902/s718/the-imitation-game.jpg",
+   "release": "2014-11-14",
+   "offers": {
+    "stream": [
+     {
+      "name": "Amazon Prime Video",
+      "icon": "https://images.justwatch.com/icon/322992749/s100/amazonprimevideo.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.55dc9062-f3e7-4949-8c7b-3892098a4c6e",
+      "price": null
+     },
+     {
+      "name": "Amazon Prime Video with Ads",
+      "icon": "https://images.justwatch.com/icon/322992746/s100/amazonprimevideowithads.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.55dc9062-f3e7-4949-8c7b-3892098a4c6e",
+      "price": null
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/pSVOD6692_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": null
+     }
+    ],
+    "free": [
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/the-imitation-game",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.55dc9062-f3e7-4949-8c7b-3892098a4c6e",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/the-imitation-game",
+      "price": "3,99€"
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD50481543_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/the-imitation-game",
+      "price": "5,99€"
+     },
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.55dc9062-f3e7-4949-8c7b-3892098a4c6e",
+      "price": "7,99€"
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD50481543_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "7,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "the-apprentice-2024",
+   "title": "The Apprentice",
+   "year": 2024,
+   "lb": "https://letterboxd.com/film/the-apprentice-2024/",
+   "jw": "https://justwatch.com/it/film/the-apprentice-2024",
+   "poster": "https://images.justwatch.com/poster/324505094/s718/the-apprentice-2024.jpg",
+   "release": "2024-10-09",
+   "offers": {
+    "stream": [
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/9060163262_92900001?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ed56a9d4-d2b0-4d61-bf0d-031e63927bca",
+      "price": "2,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/the-apprentice-2024/cf734d05-9ff2-4658-bb71-4351956768a6",
+      "price": "2,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/the-apprentice-alle-origini-di-trump/umc.cmc.gqlgc62ubabtnfsr31nhr5v2?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1779295189",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/the-apprentice-alle-origini-di-trump",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/the-apprentice-2024/cf734d05-9ff2-4658-bb71-4351956768a6",
+      "price": "6,99€"
+     },
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ed56a9d4-d2b0-4d61-bf0d-031e63927bca",
+      "price": "7,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/the-apprentice-alle-origini-di-trump/umc.cmc.gqlgc62ubabtnfsr31nhr5v2?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1779295189",
+      "price": "9,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/the-apprentice-alle-origini-di-trump",
+      "price": "11,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "the-wrong-man",
+   "title": "The Wrong Man",
+   "year": 1956,
+   "lb": "https://letterboxd.com/film/the-wrong-man/",
+   "jw": "https://justwatch.com/it/film/il-ladro",
+   "poster": "https://images.justwatch.com/poster/249144033/s718/il-ladro.jpg",
+   "release": "1956-12-22",
+   "offers": {
+    "stream": [
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/9060203615_92900001?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3ca9f70a-d438-eece-660e-db9fd419306a",
+      "price": "3,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/il-ladro-1956/099850e3-6152-4e67-916b-7a3cdb5e057a",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3ca9f70a-d438-eece-660e-db9fd419306a",
+      "price": "7,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/il-ladro-1956/099850e3-6152-4e67-916b-7a3cdb5e057a",
+      "price": "8,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "the-birds",
+   "title": "The Birds",
+   "year": 1963,
+   "lb": "https://letterboxd.com/film/the-birds/",
+   "jw": "https://justwatch.com/it/film/the-birds",
+   "poster": "https://images.justwatch.com/poster/347373297/s718/the-birds.jpg",
+   "release": "1963-03-28",
+   "offers": {
+    "stream": [
+     {
+      "name": "Now TV",
+      "icon": "https://images.justwatch.com/icon/243753092/s100/nowtv.png",
+      "url": "https://www.nowtv.it/watch/asset/gli-uccelli/R_203791_HD",
+      "price": null
+     },
+     {
+      "name": "Sky Go",
+      "icon": "https://images.justwatch.com/icon/346742420/s100/skygo.png",
+      "url": "https://skygo.sky.it/",
+      "price": null
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/9050549454_92900001?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/gli-uccelli-1963/62926b0d-3eb6-4771-90af-36e1499b0b1f",
+      "price": "2,99€"
+     },
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7aa9f6fa-8d1b-f815-7413-9d916f063e73",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/gli-uccelli/umc.cmc.1e8uz5uqtuioqav6hocb44lm?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A644937371",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/gli-uccelli-1963/62926b0d-3eb6-4771-90af-36e1499b0b1f",
+      "price": "6,99€"
+     },
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7aa9f6fa-8d1b-f815-7413-9d916f063e73",
+      "price": "7,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/gli-uccelli/umc.cmc.1e8uz5uqtuioqav6hocb44lm?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A644937371",
+      "price": "7,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "north-by-northwest",
+   "title": "North by Northwest",
+   "year": 1959,
+   "lb": "https://letterboxd.com/film/north-by-northwest/",
+   "jw": "https://justwatch.com/it/film/north-by-northwest",
+   "poster": "https://images.justwatch.com/poster/250595408/s718/north-by-northwest.jpg",
+   "release": "1959-08-06",
+   "offers": {
+    "stream": [
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/9050706282_92900001?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7ea9f686-f3eb-a6ac-3cd2-6c3d6716be77",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/intrigo-internazionale/umc.cmc.1devtykmj8p9grkv02h7cvbk5?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A328530108",
+      "price": "3,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/intrigo-internazionale-1959/7af974fb-89b8-4016-b46f-9db44ae78ffd",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/intrigo-internazionale",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7ea9f686-f3eb-a6ac-3cd2-6c3d6716be77",
+      "price": "7,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/intrigo-internazionale/umc.cmc.1devtykmj8p9grkv02h7cvbk5?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A328530108",
+      "price": "7,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/intrigo-internazionale",
+      "price": "7,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/intrigo-internazionale-1959/7af974fb-89b8-4016-b46f-9db44ae78ffd",
+      "price": "8,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "call-me-by-your-name",
+   "title": "Call Me by Your Name",
+   "year": 2017,
+   "lb": "https://letterboxd.com/film/call-me-by-your-name/",
+   "jw": "https://justwatch.com/it/film/chiamami-col-tuo-nome",
+   "poster": "https://images.justwatch.com/poster/48084952/s718/chiamami-col-tuo-nome.jpg",
+   "release": "2017-10-01",
+   "offers": {
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.825fe455-5a7f-4f29-9505-fd634b3edc09",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/chiamami-col-tuo-nome/umc.cmc.4qs91ldaqauuwed1v8i1dz1c7?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1346989388",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/chiamami-col-tuo-nome",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.825fe455-5a7f-4f29-9505-fd634b3edc09",
+      "price": "7,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/chiamami-col-tuo-nome/umc.cmc.4qs91ldaqauuwed1v8i1dz1c7?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1346989388",
+      "price": "7,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/chiamami-col-tuo-nome",
+      "price": "8,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "eternal-sunshine-of-the-spotless-mind",
+   "title": "Eternal Sunshine of the Spotless Mind",
+   "year": 2004,
+   "lb": "https://letterboxd.com/film/eternal-sunshine-of-the-spotless-mind/",
+   "jw": "https://justwatch.com/it/film/eternal-sunshine-of-the-spotless-mind",
+   "poster": "https://images.justwatch.com/poster/321616176/s718/eternal-sunshine-of-the-spotless-mind.jpg",
+   "release": "2004-03-19",
+   "offers": {
+    "stream": [
+     {
+      "name": "MOVIEDOME+ Amazon Channel",
+      "icon": "https://images.justwatch.com/icon/357858338/s100/amazonmoviedomeplus.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9b667d55-b166-458a-b1d8-8e30051e154c",
+      "price": null
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6ea9f799-61a1-0498-97e6-0aecca75d7e8",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/se-mi-lasci-ti-cancello/umc.cmc.4sao10xsyfeqf1t185lhrvo65?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A856341024",
+      "price": "3,99€"
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD50312135_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "7,99€"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6ea9f799-61a1-0498-97e6-0aecca75d7e8",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/se-mi-lasci-ti-cancello/umc.cmc.4sao10xsyfeqf1t185lhrvo65?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A856341024",
+      "price": "3,99€"
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD50312135_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "3,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "m",
+   "title": "M",
+   "year": 1931,
+   "lb": "https://letterboxd.com/film/m/",
+   "jw": "https://justwatch.com/it/film/m-il-mostro-di-dusseldorf",
+   "poster": "https://images.justwatch.com/poster/354998246/s718/m-il-mostro-di-dusseldorf.jpg",
+   "release": "1931-05-11",
+   "offers": {
+    "stream": [
+     {
+      "name": "Amazon Prime Video",
+      "icon": "https://images.justwatch.com/icon/322992749/s100/amazonprimevideo.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d5eb5c53-a4bb-4a9d-82f8-e5b0fac6625f",
+      "price": null
+     },
+     {
+      "name": "Amazon Prime Video with Ads",
+      "icon": "https://images.justwatch.com/icon/322992746/s100/amazonprimevideowithads.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d5eb5c53-a4bb-4a9d-82f8-e5b0fac6625f",
+      "price": null
+     },
+     {
+      "name": "MYmovies One",
+      "icon": "https://images.justwatch.com/icon/330715955/s100/mymoviesone.png",
+      "url": "https://www.mymovies.it/one/movie/15064-m-il-mostro-di-d-sseldorf/",
+      "price": null
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/pSVOD53016_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": null
+     }
+    ],
+    "free": [
+     {
+      "name": "Plex",
+      "icon": "https://images.justwatch.com/icon/301832745/s100/plex.png",
+      "url": "https://watch.plex.tv/movie/m-1931?catalog=1&utm_content=5d7768273c3c2a001fbcb519&utm_medium=deeplink&utm_source=justWatch-v2-catalog&autoplay=1",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d5eb5c53-a4bb-4a9d-82f8-e5b0fac6625f",
+      "price": "1,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/m-il-mostro-di-dusseldorf-1931/c3a37a41-6c7a-4139-8e0a-84bc775f11fc",
+      "price": "2,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/m-il-mostro-di-dusseldorf-1931/c3a37a41-6c7a-4139-8e0a-84bc775f11fc",
+      "price": "5,99€"
+     },
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d5eb5c53-a4bb-4a9d-82f8-e5b0fac6625f",
+      "price": "7,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "the-graduate",
+   "title": "The Graduate",
+   "year": 1967,
+   "lb": "https://letterboxd.com/film/the-graduate/",
+   "jw": "https://justwatch.com/it/film/the-graduate",
+   "poster": "https://images.justwatch.com/poster/350651134/s718/the-graduate.jpg",
+   "release": "1967-12-21",
+   "offers": {
+    "stream": [
+     {
+      "name": "Amazon Prime Video",
+      "icon": "https://images.justwatch.com/icon/322992749/s100/amazonprimevideo.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1d46b95b-94ee-4a42-a7ff-284359753c99",
+      "price": null
+     },
+     {
+      "name": "Amazon Prime Video with Ads",
+      "icon": "https://images.justwatch.com/icon/322992746/s100/amazonprimevideowithads.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1d46b95b-94ee-4a42-a7ff-284359753c99",
+      "price": null
+     },
+     {
+      "name": "The Film Club Amazon Channel",
+      "icon": "https://images.justwatch.com/icon/347474163/s100/amazonthefilmclub.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1d46b95b-94ee-4a42-a7ff-284359753c99",
+      "price": null
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/pSVOD254554_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1d46b95b-94ee-4a42-a7ff-284359753c99",
+      "price": "2,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/il-laureato/umc.cmc.5g8s7z8pmnigdyo5wtzp0ed05?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1895053573",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/il-laureato",
+      "price": "3,99€"
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD60021547_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD60021547_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "5,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/il-laureato",
+      "price": "6,99€"
+     },
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1d46b95b-94ee-4a42-a7ff-284359753c99",
+      "price": "7,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/il-laureato/umc.cmc.5g8s7z8pmnigdyo5wtzp0ed05?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1895053573",
+      "price": "7,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "saving-private-ryan",
+   "title": "Saving Private Ryan",
+   "year": 1998,
+   "lb": "https://letterboxd.com/film/saving-private-ryan/",
+   "jw": "https://justwatch.com/it/film/saving-private-ryan",
+   "poster": "https://images.justwatch.com/poster/321581293/s718/saving-private-ryan.jpg",
+   "release": "1998-07-24",
+   "offers": {
+    "stream": [
+     {
+      "name": "Infinity Selection Amazon Channel",
+      "icon": "https://images.justwatch.com/icon/292990286/s100/amazoninfinity.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9b56b999-8e52-4354-9915-03d43db4ffd5",
+      "price": null
+     },
+     {
+      "name": "Now TV",
+      "icon": "https://images.justwatch.com/icon/243753092/s100/nowtv.png",
+      "url": "https://www.nowtv.it/watch/asset/salvate-il-soldato-ryan/R_622305_HD",
+      "price": null
+     },
+     {
+      "name": "Paramount Plus",
+      "icon": "https://images.justwatch.com/icon/242706661/s100/paramountplus.png",
+      "url": "https://www.paramountplus.com/movies/saving-private-ryan/cA6RHYSln7H018wfcs_dtX0iOKatacNr?searchReferral=",
+      "price": null
+     },
+     {
+      "name": "Paramount+ Amazon Channel",
+      "icon": "https://images.justwatch.com/icon/246478651/s100/amazonparamountplus.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9b56b999-8e52-4354-9915-03d43db4ffd5",
+      "price": null
+     },
+     {
+      "name": "Sky Go",
+      "icon": "https://images.justwatch.com/icon/346742420/s100/skygo.png",
+      "url": "https://skygo.sky.it/",
+      "price": null
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/pSVOD184700_92900017?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD50297272_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "2,99€"
+     },
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9b56b999-8e52-4354-9915-03d43db4ffd5",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/salvate-il-soldato-ryan/umc.cmc.42f75umn5z16fkpofphe4re85?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A661279226",
+      "price": "3,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/salvate-il-soldato-ryan-1998/de8c0aa7-0a32-4dff-9921-2eda0060c026",
+      "price": "3,99€"
+     },
+     {
+      "name": "JustWatch TV Store",
+      "icon": "https://images.justwatch.com/icon/355690110/s100/justwatchtvstore.png",
+      "url": "https://tv.justwatch.com/view/film/225024",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/salvate-il-soldato-ryan",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD50297272_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "7,90€"
+     },
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9b56b999-8e52-4354-9915-03d43db4ffd5",
+      "price": "9,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/salvate-il-soldato-ryan/umc.cmc.42f75umn5z16fkpofphe4re85?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A661279226",
+      "price": "9,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/salvate-il-soldato-ryan-1998/de8c0aa7-0a32-4dff-9921-2eda0060c026",
+      "price": "9,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/salvate-il-soldato-ryan",
+      "price": "9,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "raising-arizona",
+   "title": "Raising Arizona",
+   "year": 1987,
+   "lb": "https://letterboxd.com/film/raising-arizona/",
+   "jw": "https://justwatch.com/it/film/raising-arizona",
+   "poster": "https://images.justwatch.com/poster/188491230/s718/raising-arizona.jpg",
+   "release": "1987-03-13",
+   "offers": {
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.70b77719-bc7f-50ae-f6c4-a52537b20927",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/arizona-junior/umc.cmc.69uyz8qeolyklkb8y095ue9yj?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A427073878",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/arizona-junior/umc.cmc.69uyz8qeolyklkb8y095ue9yj?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A427073878",
+      "price": "7,99€"
+     },
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.70b77719-bc7f-50ae-f6c4-a52537b20927",
+      "price": "8,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "i-saw-the-devil",
+   "title": "I Saw the Devil",
+   "year": 2010,
+   "lb": "https://letterboxd.com/film/i-saw-the-devil/",
+   "jw": "https://justwatch.com/it/film/i-saw-the-devil",
+   "poster": "https://images.justwatch.com/poster/344288632/s718/i-saw-the-devil.jpg",
+   "release": "2010-08-12",
+   "offers": {
+    "stream": [
+     {
+      "name": "CG Collection Amazon channel",
+      "icon": "https://images.justwatch.com/icon/292990600/s100/amazoncgent.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.87ab22c7-4136-4c03-bd3b-0d4f94ba1d1d",
+      "price": null
+     },
+     {
+      "name": "CG TV STREAMING",
+      "icon": "https://images.justwatch.com/icon/337928364/s100/cgtv.png",
+      "url": "https://streaming.cgtv.it/tracking/jwtrack.php?sku=22541&tk=i-saw-the-devil&type=1",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "CG TV STREAMING",
+      "icon": "https://images.justwatch.com/icon/337928364/s100/cgtv.png",
+      "url": "https://streaming.cgtv.it/tracking/jwtrack.php?sku=22541&tk=i-saw-the-devil&type=0",
+      "price": "2,99€"
+     },
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.87ab22c7-4136-4c03-bd3b-0d4f94ba1d1d",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/i-saw-the-devil/umc.cmc.721257m3f1s0n938imme0cfor?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1710389982",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.87ab22c7-4136-4c03-bd3b-0d4f94ba1d1d",
+      "price": "7,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/i-saw-the-devil/umc.cmc.721257m3f1s0n938imme0cfor?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1710389982",
+      "price": "7,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "the-ladykillers-2004-6",
+   "title": "The Ladykillers",
+   "year": 2004,
+   "lb": "https://letterboxd.com/film/the-ladykillers-2004-6/",
+   "jw": "https://justwatch.com/it/film/the-ladykillers",
+   "poster": "https://images.justwatch.com/poster/259026412/s718/the-ladykillers.jpg",
+   "release": "2004-03-25",
+   "offers": {
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.40a9f797-4984-f919-2daa-4220acade57d",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/ladykillers/umc.cmc.2v30kusif7tqgidnaaen7bdbr?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A465878762",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.40a9f797-4984-f919-2daa-4220acade57d",
+      "price": "7,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/ladykillers/umc.cmc.2v30kusif7tqgidnaaen7bdbr?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A465878762",
+      "price": "7,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "1408",
+   "title": "1408",
+   "year": 2007,
+   "lb": "https://letterboxd.com/film/1408/",
+   "jw": "https://justwatch.com/it/film/1408",
+   "poster": "https://images.justwatch.com/poster/314704583/s718/1408.jpg",
+   "release": "2007-06-22",
+   "offers": {
+    "free": [
+     {
+      "name": "Plex",
+      "icon": "https://images.justwatch.com/icon/301832745/s100/plex.png",
+      "url": "https://watch.plex.tv/movie/1408-2007?catalog=1&utm_content=5d77682c8718ba001e312aee&utm_medium=deeplink&utm_source=justWatch-v2-catalog&autoplay=1",
+      "price": null
+     }
+    ],
+    "stream": [
+     {
+      "name": "Lionsgate+ Amazon Channel",
+      "icon": "https://images.justwatch.com/icon/348547396/s100/amazonlionsgateplus.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b4841ee8-a862-4300-a4d1-bd2ab532beab",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b4841ee8-a862-4300-a4d1-bd2ab532beab",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/1408/umc.cmc.71oqze7xsuse2evalb5mrpid0?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1558244346",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b4841ee8-a862-4300-a4d1-bd2ab532beab",
+      "price": "7,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/1408/umc.cmc.71oqze7xsuse2evalb5mrpid0?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1558244346",
+      "price": "7,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "stalker",
+   "title": "Stalker",
+   "year": 1979,
+   "lb": "https://letterboxd.com/film/stalker/",
+   "jw": "https://justwatch.com/it/film/stalker",
+   "poster": "https://images.justwatch.com/poster/181742750/s718/stalker.jpg",
+   "release": "1979-05-25",
+   "offers": {
+    "stream": [
+     {
+      "name": "CG TV STREAMING",
+      "icon": "https://images.justwatch.com/icon/337928364/s100/cgtv.png",
+      "url": "https://streaming.cgtv.it/tracking/jwtrack.php?sku=31056&tk=stalker&type=1",
+      "price": null
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "do-the-right-thing",
+   "title": "Do the Right Thing",
+   "year": 1989,
+   "lb": "https://letterboxd.com/film/do-the-right-thing/",
+   "jw": "https://justwatch.com/it/film/do-the-right-thing",
+   "poster": "https://images.justwatch.com/poster/176295954/s718/do-the-right-thing.jpg",
+   "release": "1989-06-14",
+   "offers": {
+    "stream": [
+     {
+      "name": "Now TV",
+      "icon": "https://images.justwatch.com/icon/243753092/s100/nowtv.png",
+      "url": "https://www.nowtv.it/watch/asset/fa-la-cosa-giusta/R_622267_HD",
+      "price": null
+     },
+     {
+      "name": "Sky Go",
+      "icon": "https://images.justwatch.com/icon/346742420/s100/skygo.png",
+      "url": "https://skygo.sky.it/",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cebb1452-ee60-4809-432b-57019ae34bf0",
+      "price": "2,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/fa-la-cosa-giusta-1989/7c3265ca-eb5f-4227-9a0c-d211d636f687",
+      "price": "2,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/fa-la-cosa-giusta/umc.cmc.lcpoq9lw7napkt74kemrkeha?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A937027912",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cebb1452-ee60-4809-432b-57019ae34bf0",
+      "price": "7,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/fa-la-cosa-giusta/umc.cmc.lcpoq9lw7napkt74kemrkeha?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A937027912",
+      "price": "7,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/fa-la-cosa-giusta-1989/7c3265ca-eb5f-4227-9a0c-d211d636f687",
+      "price": "7,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "the-skin-i-live-in",
+   "title": "The Skin I Live In",
+   "year": 2011,
+   "lb": "https://letterboxd.com/film/the-skin-i-live-in/",
+   "jw": "https://justwatch.com/it/film/the-skin-i-live-in",
+   "poster": "https://images.justwatch.com/poster/162013867/s718/the-skin-i-live-in.jpg",
+   "release": "2011-08-17",
+   "offers": {
+    "rent": [
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/la-pelle-che-abito-2011/2d0d99dd-a1b7-4bca-9f12-d179016e0c0f",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/la-pelle-che-abito",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/la-pelle-che-abito",
+      "price": "7,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/la-pelle-che-abito-2011/2d0d99dd-a1b7-4bca-9f12-d179016e0c0f",
+      "price": "8,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "persona",
+   "title": "Persona",
+   "year": 1966,
+   "lb": "https://letterboxd.com/film/persona/",
+   "jw": "https://justwatch.com/it/film/persona",
+   "poster": "https://images.justwatch.com/poster/333722245/s718/persona.jpg",
+   "release": "1966-10-18",
+   "offers": {
+    "stream": [
+     {
+      "name": "Artiflix",
+      "icon": "https://images.justwatch.com/icon/339924825/s100/artflix.png",
+      "url": "https://www.td3j0sk.com/2KJ22T61/KF6NB2N",
+      "price": null
+     },
+     {
+      "name": "MYmovies One",
+      "icon": "https://images.justwatch.com/icon/330715955/s100/mymoviesone.png",
+      "url": "https://www.mymovies.it/one/movie/14407-persona/",
+      "price": null
+     },
+     {
+      "name": "Novecento Amazon Channel",
+      "icon": "https://images.justwatch.com/icon/339010845/s100/amazonnovecento.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2eba90ac-934d-259d-f556-755bc6051f45",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2eba90ac-934d-259d-f556-755bc6051f45",
+      "price": "2,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/persona-1966/3ca1afb3-4b85-4f0c-b08d-e4e65242991f",
+      "price": "2,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/persona",
+      "price": "2,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/persona/umc.cmc.75cc4hugsyzg204nw5htn7hki?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1221982945",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2eba90ac-934d-259d-f556-755bc6051f45",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/persona/umc.cmc.75cc4hugsyzg204nw5htn7hki?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1221982945",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/persona",
+      "price": "3,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/persona-1966/3ca1afb3-4b85-4f0c-b08d-e4e65242991f",
+      "price": "6,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "in-the-mood-for-love",
+   "title": "In the Mood for Love",
+   "year": 2000,
+   "lb": "https://letterboxd.com/film/in-the-mood-for-love/",
+   "jw": "https://justwatch.com/it/film/in-the-mood-for-love",
+   "poster": "https://images.justwatch.com/poster/245217881/s718/in-the-mood-for-love.jpg",
+   "release": "2000-09-29",
+   "offers": {
+    "stream": [
+     {
+      "name": "CG TV STREAMING",
+      "icon": "https://images.justwatch.com/icon/337928364/s100/cgtv.png",
+      "url": "https://streaming.cgtv.it/tracking/jwtrack.php?sku=60386&tk=in-the-mood-for-love&type=1",
+      "price": null
+     },
+     {
+      "name": "Far East Amazon Channel ",
+      "icon": "https://images.justwatch.com/icon/314773254/s100/amazonfareast.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.20b2d871-a576-4521-9950-a4d779b20ad8",
+      "price": null
+     },
+     {
+      "name": "MYmovies One",
+      "icon": "https://images.justwatch.com/icon/330715955/s100/mymoviesone.png",
+      "url": "https://www.mymovies.it/one/movie/16056-in-the-mood-for-love/",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "CG TV STREAMING",
+      "icon": "https://images.justwatch.com/icon/337928364/s100/cgtv.png",
+      "url": "https://streaming.cgtv.it/tracking/jwtrack.php?sku=60386&tk=in-the-mood-for-love&type=0",
+      "price": "2,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/in-the-mood-for-love-2000/9271b86e-2adf-41ef-b6b6-3db5d6612a9e",
+      "price": "2,99€"
+     },
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.20b2d871-a576-4521-9950-a4d779b20ad8",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/in-the-mood-for-love/umc.cmc.85nrk9pyw9t3yvl95oo5440?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1690546901",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/in-the-mood-for-love-2000/9271b86e-2adf-41ef-b6b6-3db5d6612a9e",
+      "price": "6,99€"
+     },
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.20b2d871-a576-4521-9950-a4d779b20ad8",
+      "price": "7,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/in-the-mood-for-love/umc.cmc.85nrk9pyw9t3yvl95oo5440?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1690546901",
+      "price": "7,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "the-hunt-2012",
+   "title": "The Hunt",
+   "year": 2012,
+   "lb": "https://letterboxd.com/film/the-hunt-2012/",
+   "jw": "https://justwatch.com/it/film/the-hunt",
+   "poster": "https://images.justwatch.com/poster/227983335/s718/the-hunt.jpg",
+   "release": "2012-10-25",
+   "offers": {
+    "stream": [
+     {
+      "name": "Anni Duemila Amazon Channel",
+      "icon": "https://images.justwatch.com/icon/342889352/s100/amazonanniduemila.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.96ba90ac-9e45-e54c-864e-ef227f4c6358",
+      "price": null
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "good-will-hunting",
+   "title": "Good Will Hunting",
+   "year": 1997,
+   "lb": "https://letterboxd.com/film/good-will-hunting/",
+   "jw": "https://justwatch.com/it/film/good-will-hunting",
+   "poster": "https://images.justwatch.com/poster/268508472/s718/good-will-hunting.jpg",
+   "release": "1997-12-05",
+   "offers": {
+    "stream": [
+     {
+      "name": "Netflix",
+      "icon": "https://images.justwatch.com/icon/207360008/s100/netflix.png",
+      "url": "https://www.netflix.com/title/17405997",
+      "price": null
+     },
+     {
+      "name": "Now TV",
+      "icon": "https://images.justwatch.com/icon/243753092/s100/nowtv.png",
+      "url": "https://www.nowtv.it/watch/asset/will-hunting-genio-ribelle/R_587934_HD",
+      "price": null
+     },
+     {
+      "name": "Paramount Plus",
+      "icon": "https://images.justwatch.com/icon/242706661/s100/paramountplus.png",
+      "url": "https://www.paramountplus.com/movies/good-will-hunting/TJVP4hMKvPO3rGPArWlM1IC_53Vu21D_?searchReferral=",
+      "price": null
+     },
+     {
+      "name": "Paramount+ Amazon Channel",
+      "icon": "https://images.justwatch.com/icon/246478651/s100/amazonparamountplus.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.412fa607-dde3-4bd7-91c2-c3fe10af9de4",
+      "price": null
+     },
+     {
+      "name": "Sky Go",
+      "icon": "https://images.justwatch.com/icon/346742420/s100/skygo.png",
+      "url": "https://skygo.sky.it/",
+      "price": null
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/pSVOD184590_92900017?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.412fa607-dde3-4bd7-91c2-c3fe10af9de4",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/will-hunting---genio-ribelle/umc.cmc.ljmzio5szpnhca4ydns8f99q?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1531231841",
+      "price": "3,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/will-hunting-genio-ribelle-1997/f3fd66d2-b8d8-4ee5-8ebe-5a7e64e4890b",
+      "price": "3,99€"
+     },
+     {
+      "name": "JustWatch TV Store",
+      "icon": "https://images.justwatch.com/icon/355690110/s100/justwatchtvstore.png",
+      "url": "https://tv.justwatch.com/view/film/225018",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/will-hunting-genio-ribelle",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.412fa607-dde3-4bd7-91c2-c3fe10af9de4",
+      "price": "9,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/will-hunting---genio-ribelle/umc.cmc.ljmzio5szpnhca4ydns8f99q?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1531231841",
+      "price": "9,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/will-hunting-genio-ribelle-1997/f3fd66d2-b8d8-4ee5-8ebe-5a7e64e4890b",
+      "price": "9,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/will-hunting-genio-ribelle",
+      "price": "9,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "apocalypse-now",
+   "title": "Apocalypse Now",
+   "year": 1979,
+   "lb": "https://letterboxd.com/film/apocalypse-now/",
+   "jw": "https://justwatch.com/it/film/apocalypse-now",
+   "poster": "https://images.justwatch.com/poster/302457725/s718/apocalypse-now.jpg",
+   "release": "1979-05-19",
+   "offers": {
+    "stream": [
+     {
+      "name": "Amazon Prime Video",
+      "icon": "https://images.justwatch.com/icon/322992749/s100/amazonprimevideo.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.11a4b8d8-1668-4e0b-b9cf-92084aa5ebe6",
+      "price": null
+     },
+     {
+      "name": "Amazon Prime Video with Ads",
+      "icon": "https://images.justwatch.com/icon/322992746/s100/amazonprimevideowithads.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.11a4b8d8-1668-4e0b-b9cf-92084aa5ebe6",
+      "price": null
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/pSVOD256299_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a0b45a88-922d-a37e-239b-9d2a4d8d1737",
+      "price": "2,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/apocalypse-now/umc.cmc.34p6g8esi62ncametagl3s7ao?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1490653525",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/apocalypse-now",
+      "price": "3,99€"
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD60020088_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD60020088_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "5,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/apocalypse-now",
+      "price": "6,99€"
+     },
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a0b45a88-922d-a37e-239b-9d2a4d8d1737",
+      "price": "7,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/apocalypse-now/umc.cmc.34p6g8esi62ncametagl3s7ao?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1490653525",
+      "price": "9,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "yi-yi",
+   "title": "Yi Yi",
+   "year": 2000,
+   "lb": "https://letterboxd.com/film/yi-yi/",
+   "jw": "https://justwatch.com/it/film/yi-yi-e-uno-e-due",
+   "poster": "https://images.justwatch.com/poster/311770616/s718/yi-yi-e-uno-e-due.jpg",
+   "release": "2000-09-20",
+   "offers": {},
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "the-game",
+   "title": "The Game",
+   "year": 1997,
+   "lb": "https://letterboxd.com/film/the-game/",
+   "jw": "https://justwatch.com/it/film/the-game",
+   "poster": "https://images.justwatch.com/poster/8861171/s718/the-game.jpg",
+   "release": "1997-09-12",
+   "offers": {
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5aa9f7b0-8c98-6039-4790-74b4e9fbcfbf",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/il-gioco---nessuna-regola/umc.cmc.4qsoncn3e1vwwz692g01rqw5d?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A697723425",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5aa9f7b0-8c98-6039-4790-74b4e9fbcfbf",
+      "price": "7,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/il-gioco---nessuna-regola/umc.cmc.4qsoncn3e1vwwz692g01rqw5d?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A697723425",
+      "price": "7,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "the-machinist",
+   "title": "The Machinist",
+   "year": 2004,
+   "lb": "https://letterboxd.com/film/the-machinist/",
+   "jw": "https://justwatch.com/it/film/luomo-senza-sonno",
+   "poster": "https://images.justwatch.com/poster/240282296/s718/luomo-senza-sonno.jpg",
+   "release": "2004-09-24",
+   "offers": {
+    "stream": [
+     {
+      "name": "Amazon Prime Video",
+      "icon": "https://images.justwatch.com/icon/322992749/s100/amazonprimevideo.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c0bb2960-18fd-b74f-4fc5-120867b69945",
+      "price": null
+     },
+     {
+      "name": "Amazon Prime Video with Ads",
+      "icon": "https://images.justwatch.com/icon/322992746/s100/amazonprimevideowithads.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c0bb2960-18fd-b74f-4fc5-120867b69945",
+      "price": null
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/pSVOD8647_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c0bb2960-18fd-b74f-4fc5-120867b69945",
+      "price": "2,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/luomo-senza-sonno/umc.cmc.7byx1lwo8c73cr03quoonifkx?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1539180565",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/l-uomo-senza-sonno",
+      "price": "3,99€"
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD60038371_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c0bb2960-18fd-b74f-4fc5-120867b69945",
+      "price": "5,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/luomo-senza-sonno/umc.cmc.7byx1lwo8c73cr03quoonifkx?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1539180565",
+      "price": "7,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/l-uomo-senza-sonno",
+      "price": "7,99€"
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD60038371_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "7,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "under-the-skin-2013",
+   "title": "Under the Skin",
+   "year": 2013,
+   "lb": "https://letterboxd.com/film/under-the-skin-2013/",
+   "jw": "https://justwatch.com/it/film/under-the-skin",
+   "poster": "https://images.justwatch.com/poster/312125399/s718/under-the-skin.jpg",
+   "release": "2014-03-14",
+   "offers": {
+    "stream": [
+     {
+      "name": "Anni Duemila Amazon Channel",
+      "icon": "https://images.justwatch.com/icon/342889352/s100/amazonanniduemila.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ebb8bb5-6852-3660-5646-8e366c7072bf",
+      "price": null
+     },
+     {
+      "name": "MYmovies One",
+      "icon": "https://images.justwatch.com/icon/330715955/s100/mymoviesone.png",
+      "url": "https://www.mymovies.it/one/movie/16119-under-the-skin/",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/under-the-skin-2014/b31a36b6-29ad-426c-9a0a-16f174481c86",
+      "price": "2,99€"
+     },
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ebb8bb5-6852-3660-5646-8e366c7072bf",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/under-the-skin/umc.cmc.1zykdmts3zoih21i9apfdwjp7?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A962168170",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/under-the-skin",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ebb8bb5-6852-3660-5646-8e366c7072bf",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/under-the-skin/umc.cmc.1zykdmts3zoih21i9apfdwjp7?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A962168170",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/under-the-skin",
+      "price": "3,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "the-sisters-brothers",
+   "title": "The Sisters Brothers",
+   "year": 2018,
+   "lb": "https://letterboxd.com/film/the-sisters-brothers/",
+   "jw": "https://justwatch.com/it/film/i-fratelli-sisters",
+   "poster": "https://images.justwatch.com/poster/265999721/s718/i-fratelli-sisters.jpg",
+   "release": "2018-09-19",
+   "offers": {
+    "rent": [
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/i-fratelli-sisters-2019/0fc1316d-e727-4070-a28c-67246ad01f12",
+      "price": "2,99€"
+     },
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ccb8bace-0f84-6fb9-1c79-624d0f6bb443",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/i-fratelli-sisters/umc.cmc.3uln5ekqm7aaq1b30kmrmwilh?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1454471475",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/i-fratelli-sisters",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ccb8bace-0f84-6fb9-1c79-624d0f6bb443",
+      "price": "7,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/i-fratelli-sisters/umc.cmc.3uln5ekqm7aaq1b30kmrmwilh?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1454471475",
+      "price": "7,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/i-fratelli-sisters-2019/0fc1316d-e727-4070-a28c-67246ad01f12",
+      "price": "7,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/i-fratelli-sisters",
+      "price": "7,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "kingsman-the-golden-circle",
+   "title": "Kingsman: The Golden Circle",
+   "year": 2017,
+   "lb": "https://letterboxd.com/film/kingsman-the-golden-circle/",
+   "jw": "https://justwatch.com/it/film/kingsman-il-cerchio-doro",
+   "poster": "https://images.justwatch.com/poster/21545026/s718/kingsman-il-cerchio-doro.jpg",
+   "release": "2017-09-20",
+   "offers": {
+    "stream": [
+     {
+      "name": "Disney Plus",
+      "icon": "https://images.justwatch.com/icon/313118777/s100/disneyplus.png",
+      "url": "https://www.disneyplus.com/browse/entity-700222c7-c792-4c8c-ab1d-fee98de7aaad",
+      "price": null
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/pSVOD90928_92900010?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f2af4c2f-8bf6-e4ce-7374-78b5e4fdb44b",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/kingsman-il-cerchio-doro/umc.cmc.6d887zespi7y13po0hvimmiqx?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1281213141",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/kingsman-il-cerchio-d-oro",
+      "price": "3,99€"
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD50715081_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f2af4c2f-8bf6-e4ce-7374-78b5e4fdb44b",
+      "price": "4,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/kingsman-il-cerchio-doro/umc.cmc.6d887zespi7y13po0hvimmiqx?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1281213141",
+      "price": "4,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/kingsman-il-cerchio-d-oro",
+      "price": "8,99€"
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD50715081_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "8,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "the-dark-knight-rises",
+   "title": "The Dark Knight Rises",
+   "year": 2012,
+   "lb": "https://letterboxd.com/film/the-dark-knight-rises/",
+   "jw": "https://justwatch.com/it/film/the-dark-knight-rises",
+   "poster": "https://images.justwatch.com/poster/134240371/s718/the-dark-knight-rises.jpg",
+   "release": "2012-07-17",
+   "offers": {
+    "stream": [
+     {
+      "name": "Amazon Prime Video",
+      "icon": "https://images.justwatch.com/icon/322992749/s100/amazonprimevideo.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1ea9f6f7-7781-df4e-60bf-d24b8365b375",
+      "price": null
+     },
+     {
+      "name": "Amazon Prime Video with Ads",
+      "icon": "https://images.justwatch.com/icon/322992746/s100/amazonprimevideowithads.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1ea9f6f7-7781-df4e-60bf-d24b8365b375",
+      "price": null
+     },
+     {
+      "name": "HBO Max",
+      "icon": "https://images.justwatch.com/icon/332884837/s100/max.png",
+      "url": "https://www.hbomax.com/it/en/movie/6ce5965d-cdb2-4f9c-b22b-ae7a091d95a8",
+      "price": null
+     },
+     {
+      "name": "HBO Max Amazon Channel",
+      "icon": "https://images.justwatch.com/icon/343788557/s100/amazonhbomax.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1ea9f6f7-7781-df4e-60bf-d24b8365b375",
+      "price": null
+     },
+     {
+      "name": "Now TV",
+      "icon": "https://images.justwatch.com/icon/243753092/s100/nowtv.png",
+      "url": "https://www.nowtv.it/watch/asset/il-cavaliere-oscuro-il-ritorno/R_179066_HD",
+      "price": null
+     },
+     {
+      "name": "Sky Go",
+      "icon": "https://images.justwatch.com/icon/346742420/s100/skygo.png",
+      "url": "https://skygo.sky.it/",
+      "price": null
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/9050296700_92900001?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1ea9f6f7-7781-df4e-60bf-d24b8365b375",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/il-cavaliere-oscuro---il-ritorno/umc.cmc.4chkhft26y3bhfxrtfjemtp2c?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A571256196",
+      "price": "3,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/il-cavaliere-oscuro-il-ritorno-2012/8827c79d-e140-4650-817c-688a9007ee86",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/il-cavaliere-oscuro-il-ritorno",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1ea9f6f7-7781-df4e-60bf-d24b8365b375",
+      "price": "7,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/il-cavaliere-oscuro---il-ritorno/umc.cmc.4chkhft26y3bhfxrtfjemtp2c?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A571256196",
+      "price": "7,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/il-cavaliere-oscuro-il-ritorno",
+      "price": "7,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/il-cavaliere-oscuro-il-ritorno-2012/8827c79d-e140-4650-817c-688a9007ee86",
+      "price": "8,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "good-luck-have-fun-dont-die",
+   "title": "Good Luck, Have Fun, Don't Die",
+   "year": 2025,
+   "lb": "https://letterboxd.com/film/good-luck-have-fun-dont-die/",
+   "jw": "https://justwatch.com/it/film/good-luck-have-fun-dont-die",
+   "poster": "https://images.justwatch.com/poster/358310052/s718/good-luck-have-fun-dont-die.jpg",
+   "release": "2026-02-13",
+   "offers": {},
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "trainspotting",
+   "title": "Trainspotting",
+   "year": 1996,
+   "lb": "https://letterboxd.com/film/trainspotting/",
+   "jw": "https://justwatch.com/it/film/trainspotting",
+   "poster": "https://images.justwatch.com/poster/227986499/s718/trainspotting.jpg",
+   "release": "1996-02-23",
+   "offers": {
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2bda638a-f1c1-4041-b5c0-bd0e2981467a",
+      "price": "2,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/trainspotting/umc.cmc.7h6dams52clx8k350g3qhw1et?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1837884534",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/trainspotting",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2bda638a-f1c1-4041-b5c0-bd0e2981467a",
+      "price": "7,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/trainspotting/umc.cmc.7h6dams52clx8k350g3qhw1et?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1837884534",
+      "price": "7,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/trainspotting",
+      "price": "8,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "millers-crossing",
+   "title": "Miller's Crossing",
+   "year": 1990,
+   "lb": "https://letterboxd.com/film/millers-crossing/",
+   "jw": "https://justwatch.com/it/film/millers-crossing",
+   "poster": "https://images.justwatch.com/poster/124231603/s718/millers-crossing.jpg",
+   "release": "1990-09-21",
+   "offers": {
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.66b6e82f-63c8-326c-ca54-bf964a55d28c",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/crocevia-della-morte",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.66b6e82f-63c8-326c-ca54-bf964a55d28c",
+      "price": "7,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/crocevia-della-morte/umc.cmc.52d0q37lo1ezwaa5gsiwlp9wp?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A547081894",
+      "price": "7,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/crocevia-della-morte",
+      "price": "8,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "the-end-of-oak-street",
+   "title": "The End of Oak Street",
+   "year": 2026,
+   "lb": "https://letterboxd.com/film/the-end-of-oak-street/",
+   "jw": "https://justwatch.com/it/film/flowervale-street",
+   "poster": "https://images.justwatch.com/poster/355193472/s718/flowervale-street.jpg",
+   "release": "2026-08-12",
+   "offers": {
+    "stream": [
+     {
+      "name": "HBO Max",
+      "icon": "https://images.justwatch.com/icon/332884837/s100/max.png",
+      "url": "https://www.hbomax.com/it/en/movie/710798da-f811-40be-9ed9-3a7443e36278",
+      "price": null
+     },
+     {
+      "name": "HBO Max Amazon Channel",
+      "icon": "https://images.justwatch.com/icon/343788557/s100/amazonhbomax.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.44c05f67-8490-458a-9ce6-ddc17528574f",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.44c05f67-8490-458a-9ce6-ddc17528574f",
+      "price": "4,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/la-fine-di-oak-street-2026/e37c3e3d-ee97-48ba-94db-5a3ff4d0f290",
+      "price": "4,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/la-fine-di-oak-street",
+      "price": "4,99€"
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD60234004_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "4,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/the-end-of-oak-street/umc.cmc.zgc43vpna42wfgfi645em0sm?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6788867495",
+      "price": "5,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.44c05f67-8490-458a-9ce6-ddc17528574f",
+      "price": "11,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/the-end-of-oak-street/umc.cmc.zgc43vpna42wfgfi645em0sm?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6788867495",
+      "price": "11,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/la-fine-di-oak-street-2026/e37c3e3d-ee97-48ba-94db-5a3ff4d0f290",
+      "price": "11,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/la-fine-di-oak-street",
+      "price": "11,99€"
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD60234004_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "13,90€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "the-invite-2026",
+   "title": "The Invite",
+   "year": 2026,
+   "lb": "https://letterboxd.com/film/the-invite-2026/",
+   "jw": "https://justwatch.com/it/film/the-invite-il-piacere-e-tutto-nostro",
+   "poster": "https://images.justwatch.com/poster/347187366/s718/the-invite-il-piacere-e-tutto-nostro.jpg",
+   "release": "2026-06-25",
+   "offers": {},
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "the-seventh-seal",
+   "title": "The Seventh Seal",
+   "year": 1957,
+   "lb": "https://letterboxd.com/film/the-seventh-seal/",
+   "jw": "https://justwatch.com/it/film/the-seventh-seal",
+   "poster": "https://images.justwatch.com/poster/51579899/s718/the-seventh-seal.jpg",
+   "release": "1957-02-16",
+   "offers": {
+    "stream": [
+     {
+      "name": "MYmovies One",
+      "icon": "https://images.justwatch.com/icon/330715955/s100/mymoviesone.png",
+      "url": "https://www.mymovies.it/one/movie/14399-il-settimo-sigillo/",
+      "price": null
+     },
+     {
+      "name": "Novecento Amazon Channel",
+      "icon": "https://images.justwatch.com/icon/339010845/s100/amazonnovecento.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4eb8d50b-5a0b-578e-7128-75bcb0d4d471",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/il-settimo-sigillo-1957/5fb77051-bda8-448d-9cca-6f3bb328f836",
+      "price": "2,99€"
+     },
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4eb8d50b-5a0b-578e-7128-75bcb0d4d471",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/il-settimo-sigillo/umc.cmc.1rovx26v5irut9bpkvqac83uj?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1236982157",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/il-settimo-sigillo",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4eb8d50b-5a0b-578e-7128-75bcb0d4d471",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/il-settimo-sigillo/umc.cmc.1rovx26v5irut9bpkvqac83uj?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1236982157",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/il-settimo-sigillo",
+      "price": "3,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/il-settimo-sigillo-1957/5fb77051-bda8-448d-9cca-6f3bb328f836",
+      "price": "6,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "tetris",
+   "title": "Tetris",
+   "year": 2023,
+   "lb": "https://letterboxd.com/film/tetris/",
+   "jw": "https://justwatch.com/it/film/tetris",
+   "poster": "https://images.justwatch.com/poster/304360454/s718/tetris.jpg",
+   "release": "2023-03-31",
+   "offers": {
+    "stream": [
+     {
+      "name": "Apple TV",
+      "icon": "https://images.justwatch.com/icon/357333613/s100/appletvplus.png",
+      "url": "https://tv.apple.com/it/movie/tetris/umc.cmc.4evmgcam356pzgxs2l7a18d7b?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv",
+      "price": null
+     },
+     {
+      "name": "Apple TV Amazon Channel",
+      "icon": "https://images.justwatch.com/icon/357346019/s100/amazonappletvplus.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3af8ed2f-4fbc-4a03-8248-7ccfb0665c12",
+      "price": null
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/pSVOD95188_92900016?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3af8ed2f-4fbc-4a03-8248-7ccfb0665c12",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/tetris/umc.cmc.4evmgcam356pzgxs2l7a18d7b?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1806257873",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/tetris",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3af8ed2f-4fbc-4a03-8248-7ccfb0665c12",
+      "price": "9,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/tetris/umc.cmc.4evmgcam356pzgxs2l7a18d7b?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1806257873",
+      "price": "9,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/tetris",
+      "price": "9,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "brothers-2009",
+   "title": "Brothers",
+   "year": 2009,
+   "lb": "https://letterboxd.com/film/brothers-2009/",
+   "jw": "https://justwatch.com/it/film/brothers",
+   "poster": "https://images.justwatch.com/poster/10096053/s718/brothers.jpg",
+   "release": "2009-12-02",
+   "offers": {
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.40b6ead7-1f41-f6a1-c86f-7f320b97076d",
+      "price": "2,99€"
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD50342925_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "2,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/brothers/umc.cmc.5qifhqdk12xhm8phpuzxbf0yn?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A549824184",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.40b6ead7-1f41-f6a1-c86f-7f320b97076d",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/brothers/umc.cmc.5qifhqdk12xhm8phpuzxbf0yn?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A549824184",
+      "price": "3,99€"
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD50342925_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "3,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "normal-2025",
+   "title": "Normal",
+   "year": 2025,
+   "lb": "https://letterboxd.com/film/normal-2025/",
+   "jw": "https://justwatch.com/it/film/normal-2026",
+   "poster": "https://images.justwatch.com/poster/344392652/s718/normal-2026.jpg",
+   "release": "2026-04-16",
+   "offers": {},
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "wild-horse-nine",
+   "title": "Wild Horse Nine",
+   "year": 2026,
+   "lb": "https://letterboxd.com/film/wild-horse-nine/",
+   "jw": "https://justwatch.com/it/film/wild-horse-nine",
+   "poster": "https://images.justwatch.com/poster/355724781/s718/wild-horse-nine.jpg",
+   "release": "2026-10-30",
+   "offers": {
+    "cinema": [
+     {
+      "name": "Cinelandia",
+      "icon": "https://images.justwatch.com/icon/314582947/s100/cinelandia.png",
+      "url": "https://www.cinelandia.it/wild-horse-nine/",
+      "price": null
+     },
+     {
+      "name": "The Space Cinema",
+      "icon": "https://images.justwatch.com/icon/314533789/s100/thespacecinema.png",
+      "url": "https://www.thespacecinema.it/film/wild-horse-nine",
+      "price": null
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "digger-2026",
+   "title": "Digger",
+   "year": 2026,
+   "lb": "https://letterboxd.com/film/digger-2026/",
+   "jw": "https://justwatch.com/it/film/untitled-alejandro-g-inarritu-film",
+   "poster": "https://images.justwatch.com/poster/355006336/s718/untitled-alejandro-g-inarritu-film.jpg",
+   "release": "2026-09-28",
+   "offers": {},
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "the-only-living-pickpocket-in-new-york",
+   "title": "The Only Living Pickpocket in New York",
+   "year": 2026,
+   "lb": "https://letterboxd.com/film/the-only-living-pickpocket-in-new-york/",
+   "jw": "",
+   "poster": "https://images.justwatch.com/poster/350982227/s718/.jpg",
+   "release": "2026-10-22",
+   "offers": {},
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "coyote-vs-acme",
+   "title": "Coyote vs. Acme",
+   "year": 2026,
+   "lb": "https://letterboxd.com/film/coyote-vs-acme/",
+   "jw": "https://justwatch.com/it/film/coyote-vs-acme",
+   "poster": "https://images.justwatch.com/poster/347840774/s718/coyote-vs-acme.jpg",
+   "release": "2026-08-20",
+   "offers": {},
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "the-spiral-2026",
+   "title": "The Spiral",
+   "year": 2026,
+   "lb": "https://letterboxd.com/film/the-spiral-2026/",
+   "jw": "https://justwatch.com/it/film/lestranea-2026",
+   "poster": "https://images.justwatch.com/poster/346837239/s718/lestranea-2026.jpg",
+   "release": "2026-10-08",
+   "offers": {},
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "the-smashing-machine-2025",
+   "title": "The Smashing Machine",
+   "year": 2025,
+   "lb": "https://letterboxd.com/film/the-smashing-machine-2025/",
+   "jw": "https://justwatch.com/it/film/the-smashing-machine",
+   "poster": "https://images.justwatch.com/poster/342781589/s718/the-smashing-machine.jpg",
+   "release": "2025-10-01",
+   "offers": {
+    "cinema": [
+     {
+      "name": "Webtic",
+      "icon": "https://images.justwatch.com/icon/315269692/s100/webtic.png",
+      "url": "https://www.webtic.it/#/titles?id=13392",
+      "price": null
+     }
+    ],
+    "stream": [
+     {
+      "name": "HBO Max",
+      "icon": "https://images.justwatch.com/icon/332884837/s100/max.png",
+      "url": "https://www.hbomax.com/it/en/movie/bdf72d38-d39b-477a-b366-3c873bd31aa5",
+      "price": null
+     },
+     {
+      "name": "HBO Max Amazon Channel",
+      "icon": "https://images.justwatch.com/icon/343788557/s100/amazonhbomax.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3c768706-d144-46bf-896e-2eab8d6861e7",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3c768706-d144-46bf-896e-2eab8d6861e7",
+      "price": "6,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/the-smashing-machine-2025/9d52255d-cdf4-4d86-897e-763bb99322dd",
+      "price": "7,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/the-smashing-machine",
+      "price": "7,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3c768706-d144-46bf-896e-2eab8d6861e7",
+      "price": "10,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/the-smashing-machine/umc.cmc.71wzerdj91fo8ep11rcbu3tei?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1878346071",
+      "price": "10,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/the-smashing-machine-2025/9d52255d-cdf4-4d86-897e-763bb99322dd",
+      "price": "13,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/the-smashing-machine",
+      "price": "14,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "paths-of-glory",
+   "title": "Paths of Glory",
+   "year": 1957,
+   "lb": "https://letterboxd.com/film/paths-of-glory/",
+   "jw": "https://justwatch.com/it/film/orizzonti-di-gloria",
+   "poster": "https://images.justwatch.com/poster/225984950/s718/orizzonti-di-gloria.jpg",
+   "release": "1957-10-25",
+   "offers": {
+    "stream": [
+     {
+      "name": "Amazon Prime Video",
+      "icon": "https://images.justwatch.com/icon/322992749/s100/amazonprimevideo.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.81d508bc-dfe0-4313-a1a2-b7ae97f5c202",
+      "price": null
+     },
+     {
+      "name": "Amazon Prime Video with Ads",
+      "icon": "https://images.justwatch.com/icon/322992746/s100/amazonprimevideowithads.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.81d508bc-dfe0-4313-a1a2-b7ae97f5c202",
+      "price": null
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/pSVOD269734_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.81d508bc-dfe0-4313-a1a2-b7ae97f5c202",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/orizzonti-di-gloria/umc.cmc.6r57bqpaox2n1mpx2sc9uk174?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A280272328",
+      "price": "3,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/orizzonti-di-gloria-1957/3a613319-53b8-48e2-b0a1-d98d876691a2",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/orizzonti-di-gloria",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.81d508bc-dfe0-4313-a1a2-b7ae97f5c202",
+      "price": "6,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/orizzonti-di-gloria/umc.cmc.6r57bqpaox2n1mpx2sc9uk174?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A280272328",
+      "price": "6,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/orizzonti-di-gloria-1957/3a613319-53b8-48e2-b0a1-d98d876691a2",
+      "price": "8,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/orizzonti-di-gloria",
+      "price": "9,99€"
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "ebenezer-2026",
+   "title": "Ebenezer",
+   "year": 2026,
+   "lb": "https://letterboxd.com/film/ebenezer-2026/",
+   "jw": "https://justwatch.com/it/film/scrooge-e-gli-spiriti-del-natale",
+   "poster": "https://images.justwatch.com/poster/357718798/s718/scrooge-e-gli-spiriti-del-natale.jpg",
+   "release": "2026-11-11",
+   "offers": {
+    "cinema": [
+     {
+      "name": "Cinelandia",
+      "icon": "https://images.justwatch.com/icon/314582947/s100/cinelandia.png",
+      "url": "https://www.cinelandia.it/atmos-scrooge-e-gli-spiriti-del-natale/",
+      "price": null
+     },
+     {
+      "name": "Notorious Cinemas",
+      "icon": "https://images.justwatch.com/icon/314799186/s100/notoriouscinemas.png",
+      "url": "https://www.notoriouscinemas.it/generic/scheda.php?id=48651",
+      "price": null
+     },
+     {
+      "name": "Starplex",
+      "icon": "https://images.justwatch.com/icon/315269427/s100/starplex.png",
+      "url": "http://www.curtatone.starplex.it/curtatone/programmazione-sk?idfilm=6128",
+      "price": null
+     },
+     {
+      "name": "The Space Cinema",
+      "icon": "https://images.justwatch.com/icon/314533789/s100/thespacecinema.png",
+      "url": "https://www.thespacecinema.it/film/scrooge-e-gli-spiriti-del-natale",
+      "price": null
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "you-can-see-everything",
+   "title": "You Can See Everything",
+   "year": 2026,
+   "lb": "https://letterboxd.com/film/you-can-see-everything/",
+   "jw": "https://justwatch.com/it/film/you-can-see-everything",
+   "poster": "https://images.justwatch.com/poster/357560466/s718/you-can-see-everything.jpg",
+   "release": "2026-10-16",
+   "offers": {
+    "cinema": [
+     {
+      "name": "The Space Cinema",
+      "icon": "https://images.justwatch.com/icon/314533789/s100/thespacecinema.png",
+      "url": "https://www.thespacecinema.it/film/you-can-see-everything-lingua-originale",
+      "price": null
+     }
+    ]
+   },
+   "found": true,
+   "added": "2026-12-04"
+  },
+  {
+   "slug": "primetime-2026",
+   "title": "Primetime",
+   "year": 2026,
+   "lb": "https://letterboxd.com/film/primetime-2026/",
+   "jw": "https://justwatch.com/it/film/primetime",
+   "poster": "https://images.justwatch.com/poster/348000671/s718/primetime.jpg",
+   "release": "2026-09-23",
+   "offers": {},
+   "found": true,
+   "added": "2026-12-04"
+  }
+ ]
+}
