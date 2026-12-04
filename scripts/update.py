@@ -134,6 +134,12 @@ def main():
             "poster": entry.poster if entry else old.get("poster"),
             "release": entry.release_date if entry else old.get("release"),
             "offers": pack(entry) if entry else old.get("offers", {}),
+            "title_it": entry.title if entry else old.get("title_it"),
+            "backdrop": (entry.backdrops[0] if entry.backdrops else None) if entry else old.get("backdrop"),
+            "desc": entry.short_description if entry else old.get("desc"),
+            "runtime": entry.runtime_minutes if entry else old.get("runtime"),
+            "genres": (entry.genres or []) if entry else old.get("genres", []),
+            "imdb": (entry.scoring.imdb_score if entry.scoring else None) if entry else old.get("imdb"),
             "found": bool(c.get("jw")),
             "added": c["first_seen"],
         })
