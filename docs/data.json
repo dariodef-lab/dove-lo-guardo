@@ -1,11 +1,100 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-05T12:10:28+00:00",
+ "updated": "2026-12-05T19:51:30+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
  "films": [
+  {
+   "slug": "shoplifters",
+   "title": "Shoplifters",
+   "year": 2018,
+   "lb": "https://letterboxd.com/film/shoplifters/",
+   "jw": "https://justwatch.com/it/film/un-affare-di-famiglia",
+   "poster": "https://images.justwatch.com/poster/358101088/s718/un-affare-di-famiglia.jpg",
+   "release": "2018-06-02",
+   "offers": {
+    "stream": [
+     {
+      "name": "Far East Amazon Channel ",
+      "icon": "https://images.justwatch.com/icon/314773254/s100/amazonfareast.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6fa5a5c6-f7f9-465d-bb83-0590cbbf73bf",
+      "price": null
+     },
+     {
+      "name": "MYmovies One",
+      "icon": "https://images.justwatch.com/icon/330715955/s100/mymoviesone.png",
+      "url": "https://www.mymovies.it/one/movie/19027-un-affare-di-famiglia/",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.441550d0-20a3-414c-9177-93c81b494a82",
+      "price": "2,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/un-affare-di-famiglia-2018/ae018169-6935-4d4f-9f2f-25dd101de4de",
+      "price": "2,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/un-affare-di-famiglia/umc.cmc.3a10g7qwaeclpe5aac406iutq?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1423713942",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/un-affare-di-famiglia",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/un-affare-di-famiglia/umc.cmc.3a10g7qwaeclpe5aac406iutq?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1423713942",
+      "price": "5,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/un-affare-di-famiglia",
+      "price": "5,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/un-affare-di-famiglia-2018/ae018169-6935-4d4f-9f2f-25dd101de4de",
+      "price": "6,99€"
+     },
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.441550d0-20a3-414c-9177-93c81b494a82",
+      "price": "7,99€"
+     }
+    ]
+   },
+   "title_it": "Un affare di famiglia",
+   "backdrop": "https://images.justwatch.com/backdrop/90648766/s1920/un-affare-di-famiglia.jpg",
+   "desc": "Dopo uno dei loro furti, Osamu e suo figlio si imbattono in una ragazzina in mezzo ad un freddo glaciale. Dapprima riluttante ad accoglierla, la moglie di Osamu acconsente ad occuparsi di lei dopo aver appreso le difficoltà che la aspettano. Benché la famiglia sia così povera da riuscire a malapena a sopravvivere commettendo piccoli reati, sembrano vivere felici insieme finché un incidente imprevisto porta alla luce segreti nascosti che mettono alla prova i legami che li uniscono.",
+   "runtime": 120,
+   "genres": [
+    "crm",
+    "drm",
+    "trl"
+   ],
+   "imdb": 7.9,
+   "found": true,
+   "added": "2026-12-05"
+  },
   {
    "slug": "the-house-that-jack-built-2018",
    "title": "The House That Jack Built",
@@ -237,7 +326,7 @@
    "title_it": "Primetime",
    "backdrop": "https://images.justwatch.com/backdrop/353478436/s1920/primetime.jpg",
    "desc": "Nel 2006 il giornalista Chris Hansen si prepara a fare la storia della televisione con To Catch a Predator, il controverso format che, attraverso operazioni sotto copertura e telecamere nascoste, smaschera in diretta tv predatori sessuali colti sul fatto. Mentre il programma diventa un fenomeno nazionale e il suo conduttore un’icona del pubblico, il confine tra informazione, giustizia e spettacolo si fa sempre più ambiguo e il cortocircuito fra cronaca, intrattenimento e voyeurismo televisivo sempre più insostenibile.",
-   "runtime": 110,
+   "runtime": 111,
    "genres": [
     "cmy",
     "crm",
@@ -254,7 +343,7 @@
    "year": 2026,
    "lb": "https://letterboxd.com/film/you-can-see-everything/",
    "jw": "https://justwatch.com/it/film/you-can-see-everything",
-   "poster": "https://images.justwatch.com/poster/357560466/s718/you-can-see-everything.jpg",
+   "poster": "https://images.justwatch.com/poster/358561373/s718/you-can-see-everything.jpg",
    "release": "2026-10-16",
    "offers": {
     "cinema": [
@@ -620,12 +709,6 @@
       "name": "Cinelandia",
       "icon": "https://images.justwatch.com/icon/314582947/s100/cinelandia.png",
       "url": "https://www.cinelandia.it/wild-horse-nine/",
-      "price": null
-     },
-     {
-      "name": "The Space Cinema",
-      "icon": "https://images.justwatch.com/icon/314533789/s100/thespacecinema.png",
-      "url": "https://www.thespacecinema.it/film/wild-horse-nine",
       "price": null
      }
     ]
@@ -1276,8 +1359,9 @@
    "title_it": "Il cavaliere oscuro - Il ritorno",
    "backdrop": "https://images.justwatch.com/backdrop/682187/s1920/the-dark-knight-rises.jpg",
    "desc": "Sono passati otto anni da quando Batman è svanito nella notte, trasformandosi in un istante da eroe a fuggitivo. Prendendosi la colpa della morte del procuratore Harvey Dent, il Cavaliere oscuro ha sacrificato tutto per ciò che lui e il Commissario Gordon speravano fosse un bene superiore. Per un po’ di tempo la bugia ha funzionato e l’attività criminale di Gotham City è stata schiacciata dal peso della legge anti-criminale Dent Act. Ma tutto cambierà con l’arrivo di un’astuta ladra con un misterioso piano. Ma molto più pericoloso è l’arrivo di Bane, un terrorista mascherato i cui spietati piani per Gotham costringono Bruce a uscire dal suo esilio auto imposto. Ma anche se indossa di nuovo il mantello e il cappuccio, Batman potrebbe non essere così forte da fermare Bane.",
-   "runtime": 165,
+   "runtime": 164,
    "genres": [
+    "act",
     "crm",
     "trl"
    ],
@@ -1524,7 +1608,7 @@
    "title_it": "Under the Skin",
    "backdrop": "https://images.justwatch.com/backdrop/302450018/s1920/under-the-skin.jpg",
    "desc": "Salvata in extremis dalla morte da un enigmatico Bad Man, una giovane aliena viene mandata sulla Terra con il compito di annientare l'umanità. Assunte sembianze da donna e il nome di Laura Flynn (Scarlett Johansson), comincia a seminare vittime per le colline scozzesi ricorrendo al sesso, unica arma a sua disposizione. Con il passare del tempo, però, Laura comincia ad assaporare i benefici apportati dall'essere umano e inaspettatamente mostra i primi segni di un tenero sentimento quando è attratta  da un uomo di mezza età, andando contro agli scopi per cui era stata mandata sulla Terra.",
-   "runtime": 107,
+   "runtime": 108,
    "genres": [
     "drm",
     "hrr",
