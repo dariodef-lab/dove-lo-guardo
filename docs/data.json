@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-04T19:43:05+00:00",
+ "updated": "2026-12-05T02:30:54+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -85,7 +85,7 @@
      {
       "name": "Starplex",
       "icon": "https://images.justwatch.com/icon/315269427/s100/starplex.png",
-      "url": "http://www.curtatone.starplex.it/curtatone/programmazione-sk?idfilm=6128",
+      "url": "http://www.romanodilombardia.starplex.it/romanodilombardia/programmazione-sk?idfilm=6128",
       "price": null
      },
      {
@@ -501,7 +501,7 @@
    "title_it": "Brothers",
    "backdrop": "https://images.justwatch.com/backdrop/242301600/s1920/brothers.jpg",
    "desc": "Quando il marine pluridecorato, Capitano Sam Cahill, viene dato per disperso in Afghanistan, a casa, suo fratello minore Tommy, considerato da sempre la pecora nera della famiglia, inizia a occuparsi di sua moglie e delle sue due figlie. Sam e Tommy sono estremamente diversi: il primo è un affidabile padre di famiglia sposato con la fiamma del liceo, Grace, con cui ha avuto due bimbe, Tommy è invece uno sbandato appena uscito di prigione, che ha sempre puntato sul suo fascino e sulla sua carica di simpatia. Inviato in Afghanistan, Sam viene considerato morto quando il suo elicottero Black Hawk viene abbattuto sulle montagne. A casa, la famiglia Cahill deve improvvisamente affrontare un vuoto scioccante che Tommy cercherà di colmare.",
-   "runtime": 105,
+   "runtime": 104,
    "genres": [
     "drm",
     "trl",
