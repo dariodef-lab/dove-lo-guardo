@@ -1,11 +1,230 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-05T02:30:54+00:00",
+ "updated": "2026-12-05T12:10:28+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
  "films": [
+  {
+   "slug": "the-house-that-jack-built-2018",
+   "title": "The House That Jack Built",
+   "year": 2018,
+   "lb": "https://letterboxd.com/film/the-house-that-jack-built-2018/",
+   "jw": "https://justwatch.com/it/film/la-casa-di-jack",
+   "poster": "https://images.justwatch.com/poster/111339540/s718/la-casa-di-jack.jpg",
+   "release": "2018-10-04",
+   "offers": {
+    "stream": [
+     {
+      "name": "Nexo+ Amazon Channel",
+      "icon": "https://images.justwatch.com/icon/356554375/s100/amazonnexo.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fa143b5b-1e77-4d38-9f41-2ce297c31d17",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/the-house-that-jack-built-2018/eaa4367c-4b23-4b21-8301-2f21f5c250f6",
+      "price": "2,99€"
+     },
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fa143b5b-1e77-4d38-9f41-2ce297c31d17",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/la-casa-di-jack/umc.cmc.2e4dle8l17ktwz57hjxnqg25s?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1453161866",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/la-casa-di-jack",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fa143b5b-1e77-4d38-9f41-2ce297c31d17",
+      "price": "7,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/la-casa-di-jack/umc.cmc.2e4dle8l17ktwz57hjxnqg25s?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1453161866",
+      "price": "7,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/the-house-that-jack-built-2018/eaa4367c-4b23-4b21-8301-2f21f5c250f6",
+      "price": "8,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/la-casa-di-jack",
+      "price": "8,99€"
+     }
+    ]
+   },
+   "title_it": "La casa di Jack",
+   "backdrop": "https://images.justwatch.com/backdrop/75061175/s1920/la-casa-di-jack.jpg",
+   "desc": "Stati Uniti d'America, 1970. Jack è un ingegnere psicopatico con tendenze ossessivo-compulsive. Dopo aver ammazzato una donna che gli aveva chiesto soccorso per strada, si convince di dover continuare ad uccidere per raggiungere la perfezione. Ogni suo omicidio deve essere un'opera d'arte: sempre più complessa e ingegnosa. Inizia così una partita a scacchi contro la polizia, lunga dodici anni, condotta dal più astuto e spietato omicida seriale.",
+   "runtime": 152,
+   "genres": [
+    "crm",
+    "drm",
+    "hrr",
+    "trl",
+    "eur"
+   ],
+   "imdb": 6.8,
+   "found": true,
+   "added": "2026-12-05"
+  },
+  {
+   "slug": "the-lobster",
+   "title": "The Lobster",
+   "year": 2015,
+   "lb": "https://letterboxd.com/film/the-lobster/",
+   "jw": "https://justwatch.com/it/film/the-lobster",
+   "poster": "https://images.justwatch.com/poster/319932850/s718/the-lobster.jpg",
+   "release": "2015-10-15",
+   "offers": {
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a6bbf7d9-e433-1442-b2a6-d4ff2d4d84c9",
+      "price": "2,99€"
+     },
+     {
+      "name": "CG TV STREAMING",
+      "icon": "https://images.justwatch.com/icon/337928364/s100/cgtv.png",
+      "url": "https://streaming.cgtv.it/tracking/jwtrack.php?sku=21361&tk=the-lobster&type=0",
+      "price": "2,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/the-lobster/umc.cmc.53sd1btc65tto9igfxy3gorya?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1077187705",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a6bbf7d9-e433-1442-b2a6-d4ff2d4d84c9",
+      "price": "5,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/the-lobster/umc.cmc.53sd1btc65tto9igfxy3gorya?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1077187705",
+      "price": "5,99€"
+     }
+    ]
+   },
+   "title_it": "The Lobster",
+   "backdrop": "https://images.justwatch.com/backdrop/71952252/s1920/the-lobster.jpg",
+   "desc": "Una surreale commedia romantica a tinte sci-fi che ci porta in un prossimo futuro dispotico, dove il solo fatto di essere \"single\" diventa motivo di fermo da parte delle autorità con tanto di trasferimento in una apposita struttura \"riabilitativa\" e la potenziale conseguenza di essere trasformati in animali se non si ottempererà all'obbligo di avere un partner.",
+   "runtime": 119,
+   "genres": [
+    "cmy",
+    "drm",
+    "trl",
+    "rma",
+    "scf",
+    "eur"
+   ],
+   "imdb": 7.1,
+   "found": true,
+   "added": "2026-12-05"
+  },
+  {
+   "slug": "babylon-2022",
+   "title": "Babylon",
+   "year": 2022,
+   "lb": "https://letterboxd.com/film/babylon-2022/",
+   "jw": "https://justwatch.com/it/film/babylon-2022",
+   "poster": "https://images.justwatch.com/poster/319219258/s718/babylon-2022.jpg",
+   "release": "2022-12-22",
+   "offers": {
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9657c3d2-8c21-44b7-a6d3-fa3351c80928",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/babylon/umc.cmc.7kk8f30mb8n6pilf1evoeys7g?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1658502468",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/babylon",
+      "price": "3,99€"
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD60121413_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9657c3d2-8c21-44b7-a6d3-fa3351c80928",
+      "price": "9,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/babylon/umc.cmc.7kk8f30mb8n6pilf1evoeys7g?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1658502468",
+      "price": "9,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/babylon",
+      "price": "9,99€"
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD60121413_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "13,90€"
+     }
+    ]
+   },
+   "title_it": "Babylon",
+   "backdrop": "https://images.justwatch.com/backdrop/304041700/s1920/babylon-2022.jpg",
+   "desc": "Un racconto memorabile ambientato nella Los Angeles degli anni ’20, una storia di ambizioni smisurate e di eccessi oltraggiosi, che ripercorre l'ascesa e la caduta di molteplici personaggi in un'epoca di sfrenata decadenza e depravazione nella sfavillante Hollywood.",
+   "runtime": 189,
+   "genres": [
+    "cmy",
+    "drm"
+   ],
+   "imdb": 7.1,
+   "found": true,
+   "added": "2026-12-05"
+  },
   {
    "slug": "primetime-2026",
    "title": "Primetime",
@@ -85,7 +304,7 @@
      {
       "name": "Starplex",
       "icon": "https://images.justwatch.com/icon/315269427/s100/starplex.png",
-      "url": "http://www.romanodilombardia.starplex.it/romanodilombardia/programmazione-sk?idfilm=6128",
+      "url": "http://www.sondrio.starplex.it/sondrio/programmazione-sk?idfilm=6128",
       "price": null
      },
      {
@@ -1265,7 +1484,7 @@
      {
       "name": "Amazon Video",
       "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ebb8bb5-6852-3660-5646-8e366c7072bf",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bca9f6b5-d269-b8a8-e881-508b3d6aa535",
       "price": "3,99€"
      },
      {
@@ -1285,7 +1504,7 @@
      {
       "name": "Amazon Video",
       "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ebb8bb5-6852-3660-5646-8e366c7072bf",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bca9f6b5-d269-b8a8-e881-508b3d6aa535",
       "price": "3,99€"
      },
      {

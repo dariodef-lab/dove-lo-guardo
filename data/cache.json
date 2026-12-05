@@ -26,6 +26,14 @@
   "tmdb": "28",
   "year": 1979
  },
+ "babylon-2022": {
+  "first_seen": "2026-12-05",
+  "jw": "tm1253698",
+  "jw_checked": "2026-12-05",
+  "title": "Babylon",
+  "tmdb": "615777",
+  "year": 2022
+ },
  "blow": {
   "first_seen": "2026-12-04",
   "jw": "tm35463",
@@ -370,6 +378,14 @@
   "tmdb": "179144",
   "year": 2013
  },
+ "the-house-that-jack-built-2018": {
+  "first_seen": "2026-12-05",
+  "jw": "tm240629",
+  "jw_checked": "2026-12-05",
+  "title": "The House That Jack Built",
+  "tmdb": "398173",
+  "year": 2018
+ },
  "the-hunt-2012": {
   "first_seen": "2026-12-04",
   "jw": "tm54023",
@@ -409,6 +425,14 @@
   "title": "The Ladykillers",
   "tmdb": "5516",
   "year": 2004
+ },
+ "the-lobster": {
+  "first_seen": "2026-12-05",
+  "jw": "tm143928",
+  "jw_checked": "2026-12-05",
+  "title": "The Lobster",
+  "tmdb": "254320",
+  "year": 2015
  },
  "the-machinist": {
   "first_seen": "2026-12-04",
