@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-05T20:16:20+00:00",
+ "updated": "2026-12-05T20:31:34+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -2917,10 +2917,9 @@
    "title_it": "M - Il mostro di Düsseldorf",
    "backdrop": "https://images.justwatch.com/backdrop/176242564/s1920/m-il-mostro-di-dusseldorf.jpg",
    "desc": "Nel 1931 Fritz Lang gira M - Il mostro di Düsseldorf (suo primo film sonoro), in cui un ignoto assassino violenta e uccide numerose bambine senza lasciare alcuna traccia. Nella città viene organizzata una fitta rete di ricerche a cui partecipano anche i mendicanti e i criminali. Così si scopre il primo indizio: l'assassino quando avvicina le vittime fischietta un macabro motivo, tratto dal Peer Gynt di Grieg. Presto il mostro viene individuato da un venditore di palloncini che riesce con un gesso a segnargli sulle spalle una grande M (che sta per Morder, assassino).",
-   "runtime": 110,
+   "runtime": 117,
    "genres": [
     "crm",
-    "drm",
     "trl",
     "eur"
    ],
