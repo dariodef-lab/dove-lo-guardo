@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-06T13:31:34+00:00",
+ "updated": "2026-12-06T13:46:17+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -4561,7 +4561,7 @@
    "title_it": "I sette samurai",
    "backdrop": "https://images.justwatch.com/backdrop/8671176/s1920/i-sette-samurai.jpg",
    "desc": "Nel Giappone del XVI secolo in cui orde di soldati sbandati e dediti al brigantaggio saccheggiano le campagne, la popolazione di un povero villaggio decide di ricorrere ai samurai, nobile casta di soldati di ventura, nella speranza di trovare qualcuno disposto a impegnarsi in un'impresa così umile e così poco remunerata. Li trovano.",
-   "runtime": 203,
+   "runtime": 207,
    "genres": [
     "act",
     "drm"
