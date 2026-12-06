@@ -1,100 +1,11 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-06T10:31:35+00:00",
+ "updated": "2026-12-06T10:46:17+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
  "films": [
-  {
-   "slug": "shoplifters",
-   "title": "Shoplifters",
-   "year": 2018,
-   "lb": "https://letterboxd.com/film/shoplifters/",
-   "jw": "https://justwatch.com/it/film/un-affare-di-famiglia",
-   "poster": "https://images.justwatch.com/poster/358101088/s718/un-affare-di-famiglia.jpg",
-   "release": "2018-06-02",
-   "offers": {
-    "stream": [
-     {
-      "name": "Far East Amazon Channel ",
-      "icon": "https://images.justwatch.com/icon/314773254/s100/amazonfareast.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6fa5a5c6-f7f9-465d-bb83-0590cbbf73bf",
-      "price": null
-     },
-     {
-      "name": "MYmovies One",
-      "icon": "https://images.justwatch.com/icon/330715955/s100/mymoviesone.png",
-      "url": "https://www.mymovies.it/one/movie/19027-un-affare-di-famiglia/",
-      "price": null
-     }
-    ],
-    "rent": [
-     {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.441550d0-20a3-414c-9177-93c81b494a82",
-      "price": "2,99€"
-     },
-     {
-      "name": "CHILI",
-      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
-      "url": "https://it.chili.com/content/un-affare-di-famiglia-2018/ae018169-6935-4d4f-9f2f-25dd101de4de",
-      "price": "2,99€"
-     },
-     {
-      "name": "Apple TV Store",
-      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
-      "url": "https://tv.apple.com/it/movie/un-affare-di-famiglia/umc.cmc.3a10g7qwaeclpe5aac406iutq?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1423713942",
-      "price": "3,99€"
-     },
-     {
-      "name": "Rakuten TV",
-      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
-      "url": "https://www.rakuten.tv/it/movies/un-affare-di-famiglia",
-      "price": "3,99€"
-     }
-    ],
-    "buy": [
-     {
-      "name": "Apple TV Store",
-      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
-      "url": "https://tv.apple.com/it/movie/un-affare-di-famiglia/umc.cmc.3a10g7qwaeclpe5aac406iutq?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1423713942",
-      "price": "5,99€"
-     },
-     {
-      "name": "Rakuten TV",
-      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
-      "url": "https://www.rakuten.tv/it/movies/un-affare-di-famiglia",
-      "price": "5,99€"
-     },
-     {
-      "name": "CHILI",
-      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
-      "url": "https://it.chili.com/content/un-affare-di-famiglia-2018/ae018169-6935-4d4f-9f2f-25dd101de4de",
-      "price": "6,99€"
-     },
-     {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.441550d0-20a3-414c-9177-93c81b494a82",
-      "price": "7,99€"
-     }
-    ]
-   },
-   "title_it": "Un affare di famiglia",
-   "backdrop": "https://images.justwatch.com/backdrop/90648766/s1920/un-affare-di-famiglia.jpg",
-   "desc": "Dopo uno dei loro furti, Osamu e suo figlio si imbattono in una ragazzina in mezzo ad un freddo glaciale. Dapprima riluttante ad accoglierla, la moglie di Osamu acconsente ad occuparsi di lei dopo aver appreso le difficoltà che la aspettano. Benché la famiglia sia così povera da riuscire a malapena a sopravvivere commettendo piccoli reati, sembrano vivere felici insieme finché un incidente imprevisto porta alla luce segreti nascosti che mettono alla prova i legami che li uniscono.",
-   "runtime": 120,
-   "genres": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "imdb": 7.9,
-   "found": true,
-   "added": "2026-12-05"
-  },
   {
    "slug": "the-house-that-jack-built-2018",
    "title": "The House That Jack Built",
@@ -381,7 +292,7 @@
      {
       "name": "Cinelandia",
       "icon": "https://images.justwatch.com/icon/314582947/s100/cinelandia.png",
-      "url": "https://www.cinelandia.it/scrooge-e-gli-spiriti-del-natale/",
+      "url": "https://www.cinelandia.it/atmos-scrooge-e-gli-spiriti-del-natale/",
       "price": null
      },
      {
