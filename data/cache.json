@@ -90,6 +90,14 @@
   "tmdb": "925",
   "year": 1989
  },
+ "dune-part-three": {
+  "first_seen": "2026-12-06",
+  "jw": "tm1482645",
+  "jw_checked": "2026-12-06",
+  "title": "Dune: Part Three",
+  "tmdb": "1170608",
+  "year": 2026
+ },
  "ebenezer-2026": {
   "first_seen": "2026-12-04",
   "jw": "tm1899201",
@@ -465,6 +473,14 @@
   "title": "The Only Living Pickpocket in New York",
   "tmdb": "1458099",
   "year": 2026
+ },
+ "the-secret-life-of-walter-mitty-2013": {
+  "first_seen": "2026-12-06",
+  "jw": "tm171462",
+  "jw_checked": "2026-12-06",
+  "title": "The Secret Life of Walter Mitty",
+  "tmdb": "116745",
+  "year": 2013
  },
  "the-seventh-seal": {
   "first_seen": "2026-12-04",

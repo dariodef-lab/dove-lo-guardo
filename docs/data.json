@@ -1,11 +1,126 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-06T22:46:19+00:00",
+ "updated": "2026-12-06T23:01:48+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
  "films": [
+  {
+   "slug": "dune-part-three",
+   "title": "Dune: Part Three",
+   "year": 2026,
+   "lb": "https://letterboxd.com/film/dune-part-three/",
+   "jw": "https://justwatch.com/it/film/dune-part-three",
+   "poster": "https://images.justwatch.com/poster/347190028/s718/dune-part-three.jpg",
+   "release": "2026-12-15",
+   "offers": {
+    "cinema": [
+     {
+      "name": "Notorious Cinemas",
+      "icon": "https://images.justwatch.com/icon/314799186/s100/notoriouscinemas.png",
+      "url": "https://www.notoriouscinemas.it/generic/scheda.php?id=48640",
+      "price": null
+     },
+     {
+      "name": "Starplex",
+      "icon": "https://images.justwatch.com/icon/315269427/s100/starplex.png",
+      "url": "http://www.curtatone.starplex.it/curtatone/programmazione-sk?idfilm=6028",
+      "price": null
+     }
+    ]
+   },
+   "title_it": "Dune - Parte tre",
+   "backdrop": "https://images.justwatch.com/backdrop/358564615/s1920/dune-part-three.jpg",
+   "desc": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
+   "runtime": 151,
+   "genres": [
+    "act",
+    "drm",
+    "trl",
+    "scf"
+   ],
+   "imdb": null,
+   "found": true,
+   "added": "2026-12-06"
+  },
+  {
+   "slug": "the-secret-life-of-walter-mitty-2013",
+   "title": "The Secret Life of Walter Mitty",
+   "year": 2013,
+   "lb": "https://letterboxd.com/film/the-secret-life-of-walter-mitty-2013/",
+   "jw": "https://justwatch.com/it/film/the-secret-life-of-walter-mitty",
+   "poster": "https://images.justwatch.com/poster/312336813/s718/the-secret-life-of-walter-mitty.jpg",
+   "release": "2013-12-18",
+   "offers": {
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2aa9f6e2-743d-d31e-3ce2-c9ba508cec40",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/i-sogni-segreti-di-walter-mitty/umc.cmc.pw6qkwfo6ppbm0q2zkp07a3f?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A780971541",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/i-sogni-segreti-di-walter-mitty",
+      "price": "3,99€"
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD50402832_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD50402832_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "7,90€"
+     },
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2aa9f6e2-743d-d31e-3ce2-c9ba508cec40",
+      "price": "8,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/i-sogni-segreti-di-walter-mitty/umc.cmc.pw6qkwfo6ppbm0q2zkp07a3f?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A780971541",
+      "price": "8,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/i-sogni-segreti-di-walter-mitty",
+      "price": "8,99€"
+     }
+    ]
+   },
+   "title_it": "I sogni segreti di Walter Mitty",
+   "backdrop": "https://images.justwatch.com/backdrop/257628274/s1920/the-secret-life-of-walter-mitty.jpg",
+   "desc": "Walter Mitty è un editor fotografico alla rivista Life, e moderno sognatore che compie regolarmente dei viaggi immaginari, lontano dalla sua regolare esistenza, entrando in un mondo di fantasie caratterizzate da grande eroismo, appassionate relazioni amorose e costanti trionfi contro il pericolo. Quando Walter e la sua collega, della quale è innamorato, rischiano di perdere il lavoro, lui compirà il viaggio più straordinario di quanto avrebbe potuto mai sognare.",
+   "runtime": 114,
+   "genres": [
+    "act",
+    "cmy",
+    "drm",
+    "fnt",
+    "rma"
+   ],
+   "imdb": 7.3,
+   "found": true,
+   "added": "2026-12-06"
+  },
   {
    "slug": "the-house-that-jack-built-2018",
    "title": "The House That Jack Built",
