@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-06T18:31:32+00:00",
+ "updated": "2026-12-06T18:46:18+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -2273,7 +2273,7 @@
    "title_it": "Stalker",
    "backdrop": "https://images.justwatch.com/backdrop/244731622/s1920/stalker.jpg",
    "desc": "Un metorite caduto sulla terra ha prodotto strani fenomeni in una zona, prontamente protetta e recintata dall'esercito. Per entrarci esistono però delle guide clandestine, chiamate \"Stalker\", capaci di condurre chiunque lo richieda fino alla \"camera dei desideri\". Uno scrittore, uno scienziato e uno stalker partono verso la misteriosa zona. Ne torneranno profondamente cambiati.",
-   "runtime": 163,
+   "runtime": 162,
    "genres": [
     "drm",
     "scf",
