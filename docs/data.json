@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-07T14:01:53+00:00",
+ "updated": "2026-12-07T14:16:25+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -2575,6 +2575,7 @@
    "runtime": 144,
    "genres": [
     "act",
+    "hrr",
     "trl"
    ],
    "imdb": 7.8,
