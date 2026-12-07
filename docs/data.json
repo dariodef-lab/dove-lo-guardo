@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-07T07:31:36+00:00",
+ "updated": "2026-12-07T07:46:20+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -880,12 +880,6 @@
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
       "url": "https://tv.apple.com/it/movie/tetris/umc.cmc.4evmgcam356pzgxs2l7a18d7b?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1806257873",
-      "price": "3,99€"
-     },
-     {
-      "name": "Rakuten TV",
-      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
-      "url": "https://www.rakuten.tv/it/movies/tetris",
       "price": "3,99€"
      }
     ],
