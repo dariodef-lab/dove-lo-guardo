@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-08T09:01:51+00:00",
+ "updated": "2026-12-08T09:16:23+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -703,9 +703,9 @@
    "poster": "https://images.justwatch.com/poster/350982227/s718/.jpg",
    "release": "2026-10-22",
    "offers": {},
-   "title_it": "The Only Living Pickpocket in New York",
+   "title_it": "L'unico borseggiatore rimasto a New York",
    "backdrop": "https://images.justwatch.com/backdrop/340130859/s1920/.jpg",
-   "desc": "When a theft goes awry, a veteran pickpocket is sent on a mission through New York to reclaim it.",
+   "desc": "Quando un furto va storto, un borseggiatore esperto attraversa New York per recuperare la refurtiva.",
    "runtime": 88,
    "genres": [
     "crm",
@@ -2982,26 +2982,6 @@
       "price": null
      }
     ],
-    "rent": [
-     {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6ea9f799-61a1-0498-97e6-0aecca75d7e8",
-      "price": "3,99€"
-     },
-     {
-      "name": "Apple TV Store",
-      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
-      "url": "https://tv.apple.com/it/movie/se-mi-lasci-ti-cancello/umc.cmc.4sao10xsyfeqf1t185lhrvo65?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A856341024",
-      "price": "3,99€"
-     },
-     {
-      "name": "Timvision",
-      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
-      "url": "https://www.timvision.it/h/TVOD50312135_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
-      "price": "3,99€"
-     }
-    ],
     "buy": [
      {
       "name": "Amazon Video",
@@ -3020,6 +3000,26 @@
       "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
       "url": "https://www.timvision.it/h/TVOD50312135_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
       "price": "7,99€"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6ea9f799-61a1-0498-97e6-0aecca75d7e8",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/se-mi-lasci-ti-cancello/umc.cmc.4sao10xsyfeqf1t185lhrvo65?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A856341024",
+      "price": "3,99€"
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD50312135_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "3,99€"
      }
     ]
    },
