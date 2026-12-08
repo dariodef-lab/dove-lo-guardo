@@ -1,11 +1,86 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-08T10:31:34+00:00",
+ "updated": "2026-12-08T10:46:22+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
  "films": [
+  {
+   "slug": "krampus",
+   "title": "Krampus",
+   "year": 2015,
+   "lb": "https://letterboxd.com/film/krampus/",
+   "jw": "https://justwatch.com/it/film/krampus",
+   "poster": "https://images.justwatch.com/poster/158869845/s718/krampus.jpg",
+   "release": "2015-11-26",
+   "offers": {
+    "rent": [
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/krampus-natale-non-e-sempre-natale-2015/4db1eea5-8538-49b3-93dd-83c4702f4aac",
+      "price": "2,99€"
+     },
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.deaa6a35-0e84-6b8a-aa9f-4f9745912943",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/krampus-natale-non-e-sempre-natale/umc.cmc.1581dctnu9e7p2710675hcis4?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1056393442",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/krampus",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.deaa6a35-0e84-6b8a-aa9f-4f9745912943",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/krampus-natale-non-e-sempre-natale/umc.cmc.1581dctnu9e7p2710675hcis4?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1056393442",
+      "price": "3,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/krampus-natale-non-e-sempre-natale-2015/4db1eea5-8538-49b3-93dd-83c4702f4aac",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/krampus",
+      "price": "7,99€"
+     }
+    ]
+   },
+   "title_it": "Krampus - Natale non è sempre Natale",
+   "backdrop": "https://images.justwatch.com/backdrop/8642694/s1920/krampus.jpg",
+   "desc": "Quando la sua problematica famiglia vive un momento di forte scontro durante le vacanze, il giovane Max decide di voltare definitivamente le spalle al Natale. Non sa che questa mancanza di spirito festivo scatenerà l'ira del Krampus: un'antica forza demoniaca intenzionata a punire i non credenti. Si scatena così l'inferno e le amate icone delle festività assumono una mostruosa vita propria, assediando la casa di questa famiglia divisa i cui membri saranno costretti a lottare l'uno per l'altro nella speranza di riuscire a sopravvivere.",
+   "runtime": 98,
+   "genres": [
+    "cmy",
+    "fnt",
+    "hrr"
+   ],
+   "imdb": 6.2,
+   "found": true,
+   "added": "2026-12-08"
+  },
   {
    "slug": "dune-part-three",
    "title": "Dune: Part Three",
