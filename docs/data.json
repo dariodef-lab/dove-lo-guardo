@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-08T23:01:53+00:00",
+ "updated": "2026-12-08T23:16:20+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -17,16 +17,16 @@
    "offers": {
     "rent": [
      {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.deaa6a35-0e84-6b8a-aa9f-4f9745912943",
+      "price": "2,99€"
+     },
+     {
       "name": "CHILI",
       "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
       "url": "https://it.chili.com/content/krampus-natale-non-e-sempre-natale-2015/4db1eea5-8538-49b3-93dd-83c4702f4aac",
       "price": "2,99€"
-     },
-     {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.deaa6a35-0e84-6b8a-aa9f-4f9745912943",
-      "price": "3,99€"
      },
      {
       "name": "Apple TV Store",
@@ -215,16 +215,16 @@
     ],
     "rent": [
      {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fa143b5b-1e77-4d38-9f41-2ce297c31d17",
+      "price": "2,99€"
+     },
+     {
       "name": "CHILI",
       "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
       "url": "https://it.chili.com/content/the-house-that-jack-built-2018/eaa4367c-4b23-4b21-8301-2f21f5c250f6",
       "price": "2,99€"
-     },
-     {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fa143b5b-1e77-4d38-9f41-2ce297c31d17",
-      "price": "3,99€"
      },
      {
       "name": "Apple TV Store",
@@ -553,7 +553,7 @@
       "name": "Amazon Video",
       "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
       "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.81d508bc-dfe0-4313-a1a2-b7ae97f5c202",
-      "price": "3,99€"
+      "price": "2,99€"
      },
      {
       "name": "Apple TV Store",
@@ -2412,14 +2412,6 @@
       "price": null
      }
     ],
-    "stream": [
-     {
-      "name": "Lionsgate+ Amazon Channel",
-      "icon": "https://images.justwatch.com/icon/348547396/s100/amazonlionsgateplus.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b4841ee8-a862-4300-a4d1-bd2ab532beab",
-      "price": null
-     }
-    ],
     "rent": [
      {
       "name": "Amazon Video",
@@ -2684,16 +2676,16 @@
     ],
     "rent": [
      {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9b56b999-8e52-4354-9915-03d43db4ffd5",
+      "price": "2,99€"
+     },
+     {
       "name": "Timvision",
       "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
       "url": "https://www.timvision.it/h/TVOD50297272_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
       "price": "2,99€"
-     },
-     {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9b56b999-8e52-4354-9915-03d43db4ffd5",
-      "price": "3,99€"
      },
      {
       "name": "Apple TV Store",
@@ -2973,7 +2965,7 @@
       "name": "Amazon Video",
       "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
       "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6ea9f799-61a1-0498-97e6-0aecca75d7e8",
-      "price": "3,99€"
+      "price": "2,99€"
      },
      {
       "name": "Apple TV Store",
@@ -4577,16 +4569,16 @@
     ],
     "rent": [
      {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.76a9f7b3-cdc0-bdd0-6a22-e27e4197ddfd",
+      "price": "2,99€"
+     },
+     {
       "name": "CHILI",
       "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
       "url": "https://it.chili.com/content/psyco-1960/32bd91f8-5df2-4922-a690-3f293aa3d9f3",
       "price": "2,99€"
-     },
-     {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.76a9f7b3-cdc0-bdd0-6a22-e27e4197ddfd",
-      "price": "3,99€"
      },
      {
       "name": "Apple TV Store",
@@ -4732,7 +4724,7 @@
      {
       "name": "Timvision",
       "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
-      "url": "https://www.timvision.it/h/pSVOD171845_92900018?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "url": "https://www.timvision.it/h/9050312592_92900001?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
       "price": null
      }
     ],
@@ -4741,7 +4733,7 @@
       "name": "Amazon Video",
       "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
       "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dea9f6b7-e0a0-38c9-7467-d6079c6fb4f0",
-      "price": "3,99€"
+      "price": "2,99€"
      },
      {
       "name": "Apple TV Store",
