@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-08T11:31:39+00:00",
+ "updated": "2026-12-08T11:46:24+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -1006,95 +1006,6 @@
     "trl"
    ],
    "imdb": 7.4,
-   "found": true,
-   "added": "2026-12-04"
-  },
-  {
-   "slug": "the-seventh-seal",
-   "title": "The Seventh Seal",
-   "year": 1957,
-   "lb": "https://letterboxd.com/film/the-seventh-seal/",
-   "jw": "https://justwatch.com/it/film/the-seventh-seal",
-   "poster": "https://images.justwatch.com/poster/51579899/s718/the-seventh-seal.jpg",
-   "release": "1957-02-16",
-   "offers": {
-    "stream": [
-     {
-      "name": "MYmovies One",
-      "icon": "https://images.justwatch.com/icon/330715955/s100/mymoviesone.png",
-      "url": "https://www.mymovies.it/one/movie/14399-il-settimo-sigillo/",
-      "price": null
-     },
-     {
-      "name": "Novecento Amazon Channel",
-      "icon": "https://images.justwatch.com/icon/339010845/s100/amazonnovecento.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4eb8d50b-5a0b-578e-7128-75bcb0d4d471",
-      "price": null
-     }
-    ],
-    "rent": [
-     {
-      "name": "CHILI",
-      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
-      "url": "https://it.chili.com/content/il-settimo-sigillo-1957/5fb77051-bda8-448d-9cca-6f3bb328f836",
-      "price": "2,99€"
-     },
-     {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4eb8d50b-5a0b-578e-7128-75bcb0d4d471",
-      "price": "3,99€"
-     },
-     {
-      "name": "Apple TV Store",
-      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
-      "url": "https://tv.apple.com/it/movie/il-settimo-sigillo/umc.cmc.1rovx26v5irut9bpkvqac83uj?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1236982157",
-      "price": "3,99€"
-     },
-     {
-      "name": "Rakuten TV",
-      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
-      "url": "https://www.rakuten.tv/it/movies/il-settimo-sigillo",
-      "price": "3,99€"
-     }
-    ],
-    "buy": [
-     {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4eb8d50b-5a0b-578e-7128-75bcb0d4d471",
-      "price": "3,99€"
-     },
-     {
-      "name": "Apple TV Store",
-      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
-      "url": "https://tv.apple.com/it/movie/il-settimo-sigillo/umc.cmc.1rovx26v5irut9bpkvqac83uj?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1236982157",
-      "price": "3,99€"
-     },
-     {
-      "name": "Rakuten TV",
-      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
-      "url": "https://www.rakuten.tv/it/movies/il-settimo-sigillo",
-      "price": "3,99€"
-     },
-     {
-      "name": "CHILI",
-      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
-      "url": "https://it.chili.com/content/il-settimo-sigillo-1957/5fb77051-bda8-448d-9cca-6f3bb328f836",
-      "price": "6,99€"
-     }
-    ]
-   },
-   "title_it": "Il settimo sigillo",
-   "backdrop": "https://images.justwatch.com/backdrop/277493986/s1920/the-seventh-seal.jpg",
-   "desc": "La morte appare ad un cavaliere al suo ritorno dalla battaglia e cerca di portarlo via. Il cavaliere sfida la morte ad una partita a scacchi.",
-   "runtime": 96,
-   "genres": [
-    "drm",
-    "fnt",
-    "eur"
-   ],
-   "imdb": 8.1,
    "found": true,
    "added": "2026-12-04"
   },
