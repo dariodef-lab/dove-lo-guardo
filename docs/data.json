@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-08T05:01:58+00:00",
+ "updated": "2026-12-08T05:16:29+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -661,7 +661,24 @@
    "jw": "https://justwatch.com/it/film/coyote-vs-acme",
    "poster": "https://images.justwatch.com/poster/347840774/s718/coyote-vs-acme.jpg",
    "release": "2026-08-20",
-   "offers": {},
+   "offers": {
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f39c6f6e-d0ac-4918-a172-f92f96207587",
+      "price": "1,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f39c6f6e-d0ac-4918-a172-f92f96207587",
+      "price": "7,99€"
+     }
+    ]
+   },
    "title_it": "Coyote vs. Acme",
    "backdrop": "https://images.justwatch.com/backdrop/350612546/s1920/coyote-vs-acme.jpg",
    "desc": "La storia è ambientata nel magazzino dell'ACME, il produttore di qualsiasi oggetto utilizzato dai personaggi dei Looney Tunes.\n",
