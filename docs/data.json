@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-08T23:16:20+00:00",
+ "updated": "2026-12-08T23:31:45+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -1322,7 +1322,7 @@
      {
       "name": "Timvision",
       "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
-      "url": "https://www.timvision.it/h/pSVOD171917_92900018?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "url": "https://www.timvision.it/h/9050296700_92900001?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
       "price": null
      }
     ],
@@ -1331,7 +1331,7 @@
       "name": "Amazon Video",
       "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
       "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1ea9f6f7-7781-df4e-60bf-d24b8365b375",
-      "price": "3,99€"
+      "price": "2,99€"
      },
      {
       "name": "Apple TV Store",
@@ -1493,16 +1493,16 @@
    "offers": {
     "rent": [
      {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ccb8bace-0f84-6fb9-1c79-624d0f6bb443",
+      "price": "2,99€"
+     },
+     {
       "name": "CHILI",
       "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
       "url": "https://it.chili.com/content/i-fratelli-sisters-2019/0fc1316d-e727-4070-a28c-67246ad01f12",
       "price": "2,99€"
-     },
-     {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ccb8bace-0f84-6fb9-1c79-624d0f6bb443",
-      "price": "3,99€"
      },
      {
       "name": "Apple TV Store",
@@ -1583,16 +1583,16 @@
     ],
     "rent": [
      {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bca9f6b5-d269-b8a8-e881-508b3d6aa535",
+      "price": "2,99€"
+     },
+     {
       "name": "CHILI",
       "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
       "url": "https://it.chili.com/content/under-the-skin-2014/b31a36b6-29ad-426c-9a0a-16f174481c86",
       "price": "2,99€"
-     },
-     {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bca9f6b5-d269-b8a8-e881-508b3d6aa535",
-      "price": "3,99€"
      },
      {
       "name": "Apple TV Store",
@@ -1751,7 +1751,7 @@
       "name": "Amazon Video",
       "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
       "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5aa9f7b0-8c98-6039-4790-74b4e9fbcfbf",
-      "price": "3,99€"
+      "price": "2,99€"
      },
      {
       "name": "Apple TV Store",
@@ -3191,16 +3191,16 @@
     ],
     "rent": [
      {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7aa9f6fa-8d1b-f815-7413-9d916f063e73",
+      "price": "2,99€"
+     },
+     {
       "name": "CHILI",
       "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
       "url": "https://it.chili.com/content/gli-uccelli-1963/62926b0d-3eb6-4771-90af-36e1499b0b1f",
       "price": "2,99€"
-     },
-     {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7aa9f6fa-8d1b-f815-7413-9d916f063e73",
-      "price": "3,99€"
      },
      {
       "name": "Apple TV Store",
@@ -4140,7 +4140,7 @@
       "name": "Amazon Video",
       "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
       "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.70b99ae4-bbfb-2e40-e7d1-7a5c08e65ea3",
-      "price": "3,99€"
+      "price": "2,99€"
      },
      {
       "name": "Apple TV Store",
