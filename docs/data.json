@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-09T16:46:36+00:00",
+ "updated": "2026-12-09T17:01:55+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -355,7 +355,7 @@
       "name": "Amazon Video",
       "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
       "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9657c3d2-8c21-44b7-a6d3-fa3351c80928",
-      "price": "3,99€"
+      "price": "2,99€"
      },
      {
       "name": "Apple TV Store",
@@ -1946,7 +1946,7 @@
       "name": "Amazon Video",
       "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
       "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.412fa607-dde3-4bd7-91c2-c3fe10af9de4",
-      "price": "3,99€"
+      "price": "2,99€"
      },
      {
       "name": "Apple TV Store",
@@ -3089,7 +3089,7 @@
       "name": "Amazon Video",
       "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
       "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7ea9f686-f3eb-a6ac-3cd2-6c3d6716be77",
-      "price": "3,99€"
+      "price": "2,99€"
      },
      {
       "name": "Apple TV Store",
