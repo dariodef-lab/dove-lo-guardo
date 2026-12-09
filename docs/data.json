@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-09T13:01:55+00:00",
+ "updated": "2026-12-09T13:16:21+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -821,16 +821,7 @@
    "jw": "https://justwatch.com/it/film/wild-horse-nine",
    "poster": "https://images.justwatch.com/poster/355724781/s718/wild-horse-nine.jpg",
    "release": "2026-10-30",
-   "offers": {
-    "cinema": [
-     {
-      "name": "Cinelandia",
-      "icon": "https://images.justwatch.com/icon/314582947/s100/cinelandia.png",
-      "url": "https://www.cinelandia.it/wild-horse-nine/",
-      "price": null
-     }
-    ]
-   },
+   "offers": {},
    "title_it": "Wild Horse Nine",
    "backdrop": "https://images.justwatch.com/backdrop/343212175/s1920/wild-horse-nine.jpg",
    "desc": "Cile, 1973. Chris e Lee sono due agenti della CIA distaccati in Sud America, costretti ad affrontare un complicato viaggio da Santiago all'Isola di Pasqua che metterà a dura prova la loro fiducia reciproca.",
