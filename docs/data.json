@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-10T03:46:19+00:00",
+ "updated": "2026-12-10T04:01:48+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -759,7 +759,6 @@
    "desc": "La storia è ambientata nel magazzino dell'ACME, il produttore di qualsiasi oggetto utilizzato dai personaggi dei Looney Tunes.\n",
    "runtime": 103,
    "genres": [
-    "act",
     "ani",
     "cmy",
     "fnt",
