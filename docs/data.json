@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-10T23:01:54+00:00",
+ "updated": "2026-12-10T23:16:17+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -1239,12 +1239,6 @@
     ],
     "buy": [
      {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2bda638a-f1c1-4041-b5c0-bd0e2981467a",
-      "price": "7,99€"
-     },
-     {
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
       "url": "https://tv.apple.com/it/movie/trainspotting/umc.cmc.7h6dams52clx8k350g3qhw1et?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1837884534",
@@ -1278,7 +1272,16 @@
    "jw": "https://justwatch.com/it/film/good-luck-have-fun-dont-die",
    "poster": "https://images.justwatch.com/poster/358310052/s718/good-luck-have-fun-dont-die.jpg",
    "release": "2026-02-13",
-   "offers": {},
+   "offers": {
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.30f8db17-5f7e-4c3c-a349-9792f0872b4b",
+      "price": "2,99€"
+     }
+    ]
+   },
    "title_it": "Good Luck, Have Fun, Don't Die",
    "backdrop": "https://images.justwatch.com/backdrop/338622480/s1920/good-luck-have-fun-dont-die.jpg",
    "desc": "Un uomo sposato che passa troppo tempo con un gioco di ruolo fantasy online incontra un uomo proveniente dal futuro con uno strano piano.",
