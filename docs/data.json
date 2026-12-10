@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-10T09:46:26+00:00",
+ "updated": "2026-12-10T10:01:53+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -814,8 +814,7 @@
    "runtime": 129,
    "genres": [
     "cmy",
-    "drm",
-    "scf"
+    "drm"
    ],
    "imdb": 7.5,
    "found": true,
@@ -2011,7 +2010,7 @@
    "title_it": "Will Hunting - Genio ribelle",
    "backdrop": "https://images.justwatch.com/backdrop/327369524/s1920/good-will-hunting.jpg",
    "desc": "Will Hunting è un ragazzo orfano dedito a piccoli furti, ma con grandi capacità per la matematica. Queste doti vengono notate da un professore universitario, che mandandolo da un suo amico psichiatra cerca di aiutarlo a togliersi dalla strada.",
-   "runtime": 127,
+   "runtime": 126,
    "genres": [
     "drm",
     "rma"
