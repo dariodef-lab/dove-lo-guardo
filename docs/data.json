@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-10T09:01:55+00:00",
+ "updated": "2026-12-10T09:16:25+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -2749,6 +2749,7 @@
    "runtime": 169,
    "genres": [
     "drm",
+    "hst",
     "war"
    ],
    "imdb": 8.6,
@@ -3463,7 +3464,7 @@
    "title_it": "The Imitation Game",
    "backdrop": "https://images.justwatch.com/backdrop/354912972/s1920/the-imitation-game.jpg",
    "desc": "Manchester, primi anni '50. Alan Turing, brillante matematico ed esperto di crittografia, viene interrogato dall'agente di polizia che lo ha arrestato per atti osceni. Turing inizia a raccontare la sua storia partendo dall'episodio di maggiore rilevanza pubblica: il periodo, durante la Seconda Guerra Mondiale, in cui fu affidato a lui e ad un piccolo gruppo di cervelloni, fra cui un campione di scacchi e un'esperta di enigmistica, il compito di decrittare il codice Enigma, ideato dai Nazisti per comunicare le loro operazioni militari in forma segreta. È il primo di una serie di flashback che scandaglieranno la vita dello scienziato morto suicida a 41 anni e considerato oggi uno dei padri dell'informatica in quanto ideatore di una macchina progenitrice del computer.",
-   "runtime": 113,
+   "runtime": 114,
    "genres": [
     "drm",
     "hst",
@@ -4385,7 +4386,7 @@
    "title_it": "Il cielo sopra Berlino",
    "backdrop": "https://images.justwatch.com/backdrop/119949997/s1920/il-cielo-sopra-berlino.jpg",
    "desc": "Due angeli, Damiel e Cassiel, scendono dal cielo sopra Berlino sulla città ed osservano il comportamento degli umani, la loro disperazione, ma non possono fare nulla per aiutarli. Alla fine Damiel, innamoratosi di una bella trapezista dal cuore puro, perderà la sua condizione di angelo e resterà nella città.",
-   "runtime": 127,
+   "runtime": 128,
    "genres": [
     "drm",
     "fnt",
