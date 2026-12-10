@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-10T09:16:25+00:00",
+ "updated": "2026-12-10T09:31:36+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -991,7 +991,7 @@
       "name": "Rakuten TV",
       "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
       "url": "https://www.rakuten.tv/it/movies/tetris",
-      "price": "9,99€"
+      "price": "10,99€"
      }
     ]
    },
@@ -1108,7 +1108,7 @@
       "name": "Rakuten TV",
       "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
       "url": "https://www.rakuten.tv/it/movies/la-fine-di-oak-street",
-      "price": "11,99€"
+      "price": "12,99€"
      },
      {
       "name": "Timvision",
