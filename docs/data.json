@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-10T07:16:21+00:00",
+ "updated": "2026-12-10T07:31:54+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -15,6 +15,14 @@
    "poster": "https://images.justwatch.com/poster/158869845/s718/krampus.jpg",
    "release": "2015-11-26",
    "offers": {
+    "stream": [
+     {
+      "name": "Netflix",
+      "icon": "https://images.justwatch.com/icon/207360008/s100/netflix.png",
+      "url": "https://www.netflix.com/title/80059328",
+      "price": null
+     }
+    ],
     "rent": [
      {
       "name": "Amazon Video",
