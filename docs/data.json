@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-10T10:01:53+00:00",
+ "updated": "2026-12-10T10:16:20+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -192,9 +192,8 @@
    "title_it": "I sogni segreti di Walter Mitty",
    "backdrop": "https://images.justwatch.com/backdrop/257628274/s1920/the-secret-life-of-walter-mitty.jpg",
    "desc": "Walter Mitty è un editor fotografico alla rivista Life, e moderno sognatore che compie regolarmente dei viaggi immaginari, lontano dalla sua regolare esistenza, entrando in un mondo di fantasie caratterizzate da grande eroismo, appassionate relazioni amorose e costanti trionfi contro il pericolo. Quando Walter e la sua collega, della quale è innamorato, rischiano di perdere il lavoro, lui compirà il viaggio più straordinario di quanto avrebbe potuto mai sognare.",
-   "runtime": 114,
+   "runtime": 125,
    "genres": [
-    "act",
     "cmy",
     "drm",
     "fnt",
