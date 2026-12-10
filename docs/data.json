@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-10T01:46:17+00:00",
+ "updated": "2026-12-10T02:02:00+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -427,7 +427,7 @@
    "title_it": "Primetime",
    "backdrop": "https://images.justwatch.com/backdrop/353478436/s1920/primetime.jpg",
    "desc": "Nel 2006 il giornalista Chris Hansen si prepara a fare la storia della televisione con To Catch a Predator, il controverso format che, attraverso operazioni sotto copertura e telecamere nascoste, smaschera in diretta tv predatori sessuali colti sul fatto. Mentre il programma diventa un fenomeno nazionale e il suo conduttore un’icona del pubblico, il confine tra informazione, giustizia e spettacolo si fa sempre più ambiguo e il cortocircuito fra cronaca, intrattenimento e voyeurismo televisivo sempre più insostenibile.",
-   "runtime": 111,
+   "runtime": 110,
    "genres": [
     "cmy",
     "crm",
