@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-11T19:31:33+00:00",
+ "updated": "2026-12-11T19:46:35+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -1763,7 +1763,7 @@
    "title_it": "L'uomo senza sonno",
    "backdrop": "https://images.justwatch.com/backdrop/193098210/s1920/luomo-senza-sonno.jpg",
    "desc": "Trevor, un tornitore sofferente di insonnia, vive eventi insoliti al lavoro e a casa. Un uomo strano lo segue ovunque, ma nessun altro sembra vederlo.",
-   "runtime": 101,
+   "runtime": 102,
    "genres": [
     "drm",
     "trl",
