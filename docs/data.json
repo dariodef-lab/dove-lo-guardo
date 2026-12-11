@@ -1,10 +1,27 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-11T05:46:25+00:00",
+ "updated": "2026-12-11T06:02:01+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
- "errors": [],
+ "errors": [
+  "The Ladykillers: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Call Me by Your Name: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The Birds: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The Wrong Man: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The Apprentice: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The Imitation Game: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Wuthering Heights: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Metropolis: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Hiroshima Mon Amour: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "What's Eating Gilbert Grape: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Aftersun: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The Great Beauty: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "This Is England: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Enemy: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Wings of Desire: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "High and Low: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)"
+ ],
  "films": [
   {
    "slug": "a-talent-for-murder-2026",
@@ -1285,6 +1302,14 @@
       "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
       "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.30f8db17-5f7e-4c3c-a349-9792f0872b4b",
       "price": "2,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.30f8db17-5f7e-4c3c-a349-9792f0872b4b",
+      "price": "7,99€"
      }
     ]
    },
