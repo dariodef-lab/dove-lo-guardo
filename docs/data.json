@@ -1,15 +1,10 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-11T18:46:23+00:00",
+ "updated": "2026-12-11T19:01:48+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
- "errors": [
-  "A Talent for Murder: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "Krampus: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "Dune: Part Three: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "The Secret Life of Walter Mitty: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)"
- ],
+ "errors": [],
  "films": [
   {
    "slug": "a-talent-for-murder-2026",
@@ -1768,7 +1763,7 @@
    "title_it": "L'uomo senza sonno",
    "backdrop": "https://images.justwatch.com/backdrop/193098210/s1920/luomo-senza-sonno.jpg",
    "desc": "Trevor, un tornitore sofferente di insonnia, vive eventi insoliti al lavoro e a casa. Un uomo strano lo segue ovunque, ma nessun altro sembra vederlo.",
-   "runtime": 102,
+   "runtime": 101,
    "genres": [
     "drm",
     "trl",
