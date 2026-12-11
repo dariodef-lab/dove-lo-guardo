@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-11T06:46:26+00:00",
+ "updated": "2026-12-11T07:02:09+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -1248,7 +1248,7 @@
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
       "url": "https://tv.apple.com/it/movie/trainspotting/umc.cmc.7h6dams52clx8k350g3qhw1et?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1837884534",
-      "price": "7,99€"
+      "price": "3,99€"
      },
      {
       "name": "Rakuten TV",
@@ -3886,7 +3886,7 @@
    "title_it": "Blow-up",
    "backdrop": "https://images.justwatch.com/backdrop/334403940/s1920/blow-up.jpg",
    "desc": "Un fotografo di moda il cui mondo è fatto da passerelle, musica pop, droga e sesso facile trova la propria vita vuota e noiosa. Durante un set fotografico scatta l'istantanea di un omicidio, ma non se ne accorgerà fino a quando non svilupperà la pellicola. A quel punto continuerà a zoomare fino ai più piccoli dettagli per risolvere il caso.",
-   "runtime": 111,
+   "runtime": 110,
    "genres": [
     "drm",
     "trl",
@@ -4049,8 +4049,7 @@
    "desc": "Endora, una sperduta cittadina dell'Iowa, popolazione 1091 anime. Gilbert è un giovane uomo, poco più che un ragazzo. Ha una madre il cui peso, oltre 250 chili, sta lentamente distruggendo le fondamenta della casa. Non esce di casa da anni e vive mangiando, fumando e guardando la televisione in continuazione, tanto da essere diventata una sorta di mostruosa attrazione per i ragazzini che vengono a spiarla dalla finestra. Il fratello minore di Gilbert è handicappato. Incapace di badare a se stesso, ma capacissimo di mettersi nei guai, è sorvegliato e accudito amorevolmente da Gilbert. Un giorno arriva a Endora una sconosciuta che scatena una serie di eventi inaspettati.",
    "runtime": 118,
    "genres": [
-    "drm",
-    "rma"
+    "drm"
    ],
    "imdb": 7.7,
    "found": true,
