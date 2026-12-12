@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-12T15:46:31+00:00",
+ "updated": "2026-12-12T16:02:00+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -1285,6 +1285,12 @@
       "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
       "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.30f8db17-5f7e-4c3c-a349-9792f0872b4b",
       "price": "2,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/good-luck-have-fun-don-t-die",
+      "price": "4,99€"
      }
     ],
     "buy": [
@@ -1293,6 +1299,12 @@
       "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
       "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.30f8db17-5f7e-4c3c-a349-9792f0872b4b",
       "price": "7,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/good-luck-have-fun-don-t-die",
+      "price": "11,99€"
      }
     ]
    },
