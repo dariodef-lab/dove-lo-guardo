@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-13T03:31:34+00:00",
+ "updated": "2026-12-13T03:46:14+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -2090,7 +2090,7 @@
    "title_it": "Il sospetto",
    "backdrop": "https://images.justwatch.com/backdrop/344343341/s1920/the-hunt.jpg",
    "desc": "Dopo un difficile divorzio, il quarantenne Lucas ha una nuova compagna e un nuovo lavoro, e sta finalmente recuperando il rapporto col figlio adolescente, Marcus. Ma qualcosa va storto. Durante le feste natalizie, una storia inventata, una bugia qualsiasi si diffonde come un virus. Lo shock e i sospetti prendono il sopravvento e la piccola comunità viene travolta da un’ondata di isteria collettiva, mentre Lucas combatte una battaglia solitaria per difendere la sua vita e la sua dignità.",
-   "runtime": 116,
+   "runtime": 106,
    "genres": [
     "drm",
     "eur"
