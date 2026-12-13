@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-13T22:16:21+00:00",
+ "updated": "2026-12-13T22:31:31+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -298,12 +298,11 @@
    "title_it": "La casa di Jack",
    "backdrop": "https://images.justwatch.com/backdrop/75061175/s1920/la-casa-di-jack.jpg",
    "desc": "Stati Uniti d'America, 1970. Jack è un ingegnere psicopatico con tendenze ossessivo-compulsive. Dopo aver ammazzato una donna che gli aveva chiesto soccorso per strada, si convince di dover continuare ad uccidere per raggiungere la perfezione. Ogni suo omicidio deve essere un'opera d'arte: sempre più complessa e ingegnosa. Inizia così una partita a scacchi contro la polizia, lunga dodici anni, condotta dal più astuto e spietato omicida seriale.",
-   "runtime": 155,
+   "runtime": 152,
    "genres": [
     "crm",
     "drm",
     "hrr",
-    "trl",
     "eur"
    ],
    "imdb": 6.8,
