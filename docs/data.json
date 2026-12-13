@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-13T14:23:59+00:00",
+ "updated": "2026-12-13T14:31:34+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -79,16 +79,16 @@
       "price": "3,99€"
      },
      {
-      "name": "Apple TV Store",
-      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
-      "url": "https://tv.apple.com/it/movie/krampus-natale-non-e-sempre-natale/umc.cmc.1581dctnu9e7p2710675hcis4?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1056393442",
-      "price": "3,99€"
-     },
-     {
       "name": "CHILI",
       "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
       "url": "https://it.chili.com/content/krampus-natale-non-e-sempre-natale-2015/4db1eea5-8538-49b3-93dd-83c4702f4aac",
       "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/krampus-natale-non-e-sempre-natale/umc.cmc.1581dctnu9e7p2710675hcis4?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1056393442",
+      "price": "7,99€"
      },
      {
       "name": "Rakuten TV",
