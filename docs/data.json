@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-13T12:02:05+00:00",
+ "updated": "2026-12-13T12:16:25+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -2190,7 +2190,7 @@
    "title_it": "In the Mood for Love",
    "backdrop": "https://images.justwatch.com/backdrop/318474271/s1920/in-the-mood-for-love.jpg",
    "desc": "Hong Kong, 1962. I coniugi Chow e i coniugi Chan si trasferiscono lo stesso giorno in due appartamenti contigui. Sono il signor Chow e la signora Chan a rientrare più di frequente a casa ed è così che nel giro di breve tempo scoprono che i rispettivi consorti sono amanti. La volontà di comprendere le ragioni del tradimento subito li porterà a frequentarsi sempre più spesso e a condividere le sensazioni provate.",
-   "runtime": 99,
+   "runtime": 98,
    "genres": [
     "drm",
     "rma"
@@ -3052,7 +3052,7 @@
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
       "url": "https://tv.apple.com/it/movie/se-mi-lasci-ti-cancello/umc.cmc.4sao10xsyfeqf1t185lhrvo65?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A856341024",
-      "price": "3,99€"
+      "price": "6,99€"
      },
      {
       "name": "Timvision",
