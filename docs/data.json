@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-13T22:31:31+00:00",
+ "updated": "2026-12-13T22:46:22+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -73,16 +73,16 @@
     ],
     "buy": [
      {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.deaa6a35-0e84-6b8a-aa9f-4f9745912943",
-      "price": "3,99€"
-     },
-     {
       "name": "CHILI",
       "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
       "url": "https://it.chili.com/content/krampus-natale-non-e-sempre-natale-2015/4db1eea5-8538-49b3-93dd-83c4702f4aac",
       "price": "3,99€"
+     },
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.deaa6a35-0e84-6b8a-aa9f-4f9745912943",
+      "price": "7,99€"
      },
      {
       "name": "Apple TV Store",
@@ -3045,7 +3045,7 @@
       "name": "Amazon Video",
       "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
       "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6ea9f799-61a1-0498-97e6-0aecca75d7e8",
-      "price": "3,99€"
+      "price": "6,99€"
      },
      {
       "name": "Apple TV Store",
