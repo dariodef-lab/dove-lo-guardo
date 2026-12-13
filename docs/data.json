@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-13T09:31:30+00:00",
+ "updated": "2026-12-13T09:46:17+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -124,7 +124,7 @@
      {
       "name": "Notorious Cinemas",
       "icon": "https://images.justwatch.com/icon/314799186/s100/notoriouscinemas.png",
-      "url": "https://www.notoriouscinemas.it/generic/scheda.php?id=48610",
+      "url": "https://www.notoriouscinemas.it/generic/scheda.php?id=48638",
       "price": null
      },
      {
@@ -4135,7 +4135,7 @@
    "title_it": "Aftersun",
    "backdrop": "https://images.justwatch.com/backdrop/302228381/s1920/aftersun.jpg",
    "desc": "In un resort che ha visto giorni migliori, l’undicenne Sophie si gode i rari momenti che riesce a trascorrere con suo padre, l’idealista e amorevole Calum. Vent’anni dopo, il ricordo della loro ultima vacanza diventa un ritratto potente e straziante del loro rapporto.",
-   "runtime": 96,
+   "runtime": 101,
    "genres": [
     "drm"
    ],
@@ -4773,7 +4773,7 @@
      {
       "name": "Timvision",
       "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
-      "url": "https://www.timvision.it/h/pSVOD171845_92900018?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "url": "https://www.timvision.it/h/9050312592_92900001?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
       "price": null
      }
     ],
