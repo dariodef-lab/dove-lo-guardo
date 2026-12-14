@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-14T07:46:19+00:00",
+ "updated": "2026-12-14T08:02:01+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -214,8 +214,9 @@
    "title_it": "I sogni segreti di Walter Mitty",
    "backdrop": "https://images.justwatch.com/backdrop/257628274/s1920/the-secret-life-of-walter-mitty.jpg",
    "desc": "Walter Mitty è un editor fotografico alla rivista Life, e moderno sognatore che compie regolarmente dei viaggi immaginari, lontano dalla sua regolare esistenza, entrando in un mondo di fantasie caratterizzate da grande eroismo, appassionate relazioni amorose e costanti trionfi contro il pericolo. Quando Walter e la sua collega, della quale è innamorato, rischiano di perdere il lavoro, lui compirà il viaggio più straordinario di quanto avrebbe potuto mai sognare.",
-   "runtime": 125,
+   "runtime": 115,
    "genres": [
+    "act",
     "cmy",
     "drm",
     "fnt",
@@ -516,7 +517,7 @@
      {
       "name": "Starplex",
       "icon": "https://images.justwatch.com/icon/315269427/s100/starplex.png",
-      "url": "http://www.romanodilombardia.starplex.it/romanodilombardia/programmazione-sk?idfilm=6128",
+      "url": "http://www.maranovicentino.starplex.it/maranovi/programmazione-sk?idfilm=6128",
       "price": null
      },
      {
