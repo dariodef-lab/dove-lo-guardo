@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-15T04:31:41+00:00",
+ "updated": "2026-12-15T04:46:21+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -4153,10 +4153,10 @@
      }
     ]
    },
-   "title_it": "The Great Beauty",
+   "title_it": "La grande bellezza",
    "backdrop": "https://images.justwatch.com/backdrop/339897137/s1920/the-great-beauty.jpg",
    "desc": "Scrittore di un solo libro giovanile, \"L'apparato umano\", Jep Gambardella, giornalista di costume, critico teatrale, opinionista tuttologo, compie sessantacinque anni chiamando a sé, in una festa barocca e cafona, il campionario freaks di amici e conoscenti con cui ama trascorrere infinite serate sul bordo del suo terrazzo con vista sul Colosseo. Trasferitosi a Roma in giovane età, come un novello vitellone in cerca di fortuna, Jep rifluisce presto nel girone dantesco dell'alto borgo, diventandone il cantore supremo, il divo disincantato. Jep Gambardella tutti seduce e tutti fustiga con la sua lingua affilata, la sua intelligenza acuta, la sua disincantata ironia.",
-   "runtime": 141,
+   "runtime": 142,
    "genres": [
     "drm",
     "eur"
