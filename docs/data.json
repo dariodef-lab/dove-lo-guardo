@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-15T14:01:50+00:00",
+ "updated": "2026-12-15T14:16:27+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -751,7 +751,8 @@
    "runtime": 129,
    "genres": [
     "cmy",
-    "drm"
+    "drm",
+    "scf"
    ],
    "imdb": 7.5,
    "found": true,
