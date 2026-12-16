@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-16T04:46:20+00:00",
+ "updated": "2026-12-16T05:01:55+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -1311,7 +1311,7 @@
      {
       "name": "Timvision",
       "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
-      "url": "https://www.timvision.it/h/9050296700_92900001?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "url": "https://www.timvision.it/h/pSVOD60334_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
       "price": null
      }
     ],
@@ -1375,6 +1375,7 @@
    "genres": [
     "act",
     "crm",
+    "drm",
     "trl"
    ],
    "imdb": 8.4,
@@ -4070,7 +4071,7 @@
    "title_it": "Aftersun",
    "backdrop": "https://images.justwatch.com/backdrop/302228381/s1920/aftersun.jpg",
    "desc": "In un resort che ha visto giorni migliori, l’undicenne Sophie si gode i rari momenti che riesce a trascorrere con suo padre, l’idealista e amorevole Calum. Vent’anni dopo, il ricordo della loro ultima vacanza diventa un ritratto potente e straziante del loro rapporto.",
-   "runtime": 101,
+   "runtime": 96,
    "genres": [
     "drm"
    ],
@@ -4708,7 +4709,7 @@
      {
       "name": "Timvision",
       "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
-      "url": "https://www.timvision.it/h/9050312592_92900001?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "url": "https://www.timvision.it/h/pSVOD171845_92900018?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
       "price": null
      }
     ],
