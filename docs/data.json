@@ -1,31 +1,10 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-16T08:02:08+00:00",
+ "updated": "2026-12-16T08:16:23+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
- "errors": [
-  "A Talent for Murder: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "Dune: Part Three: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "The Secret Life of Walter Mitty: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "The House That Jack Built: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "The Lobster: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "Babylon: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "Primetime: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "You Can See Everything: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "Ebenezer: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "Paths of Glory: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "The Smashing Machine: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "The Spiral: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "Coyote vs. Acme: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "The Only Living Pickpocket in New York: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "Digger: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "Wild Horse Nine: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "Normal: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "Brothers: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "Tetris: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "The Invite: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)"
- ],
+ "errors": [],
  "films": [
   {
    "slug": "a-talent-for-murder-2026",
@@ -713,6 +692,12 @@
       "price": "1,99€"
      },
      {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/coyote-vs-acme-2026/45822b93-1c67-4385-ae6c-7e53a9124cc7",
+      "price": "3,99€"
+     },
+     {
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
       "url": "https://tv.apple.com/it/movie/coyote-vs-acme/umc.cmc.5euh580mcrgptjho1eflpidw8?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6844203088",
@@ -720,6 +705,12 @@
      }
     ],
     "buy": [
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/coyote-vs-acme-2026/45822b93-1c67-4385-ae6c-7e53a9124cc7",
+      "price": "6,99€"
+     },
      {
       "name": "Amazon Video",
       "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
@@ -1820,7 +1811,7 @@
    "title_it": "Yi yi - E uno... e due!",
    "backdrop": "https://images.justwatch.com/backdrop/353873524/s1920/yi-yi-e-uno-e-due.jpg",
    "desc": "Nj Jian e sua moglie Min-Min formano, con i loro due bambini, una famiglia di classe media di Taipei, dove vivono insieme alla madre di Min-Min. NJ, a causa di contrasti con la direzione della sua azienda di informatica, sta ipotizzando di associarsi con Ota, un innovatore nel campo della progettazione di giochi. Il giorno delle nozze della sorella di Min-Min, però una serie di imprevisti vanno a sconvolgere la vita della famiglia di NJ.",
-   "runtime": 173,
+   "runtime": 174,
    "genres": [
     "doc",
     "drm",
@@ -3785,7 +3776,7 @@
    "title_it": "Non aprite quella porta - Parte 2",
    "backdrop": "https://images.justwatch.com/backdrop/335427471/s1920/non-aprite-quella-porta-parte-2.jpg",
    "desc": "Nel Texas (siamo nel 1973) varie persone sono misteriosamente sparite nel nulla, tra gli altri il giovane congiunto dello sceriffo Lefty che ha giurato vendetta e che un giorno viene chiamato via radio presso una macchina, letteralmente insanguinata e tagliata in due da una gigantesca motosega. Stretch, una ragazza che lavora presso una trasmittente locale, è in possesso della registrazione di una conversazione svoltasi la sera prima tra la stazione in parola e due ragazzi occupanti la vettura, ad un certo momento terrorizzati da eventi inesplicabili. Scomparsi i suddetti, Stretch pensa bene di consegnare il nastro allo sceriffo, però due specie di mostri umani le piombano in ufficio, distruggendo tutto con una motosega, quasi massacrando il suo compagno di lavoro e recando il corpo di quest'ultimo in una loro spaventosa dimora sotterranea in aperta campagna.",
-   "runtime": 96,
+   "runtime": 100,
    "genres": [
     "cmy",
     "hrr"
