@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-16T01:16:17+00:00",
+ "updated": "2026-12-16T01:31:46+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -689,6 +689,12 @@
       "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
       "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f39c6f6e-d0ac-4918-a172-f92f96207587",
       "price": "1,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/coyote-vs-acme/umc.cmc.5euh580mcrgptjho1eflpidw8?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6844203088",
+      "price": "4,99€"
      }
     ],
     "buy": [
@@ -697,6 +703,12 @@
       "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
       "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f39c6f6e-d0ac-4918-a172-f92f96207587",
       "price": "7,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/coyote-vs-acme/umc.cmc.5euh580mcrgptjho1eflpidw8?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6844203088",
+      "price": "9,99€"
      }
     ]
    },
