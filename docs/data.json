@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-16T21:16:27+00:00",
+ "updated": "2026-12-16T21:31:37+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -3816,6 +3816,12 @@
    "release": "1966-12-18",
    "offers": {
     "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6c81d50d-8eec-4142-8bb4-9e10272860fa",
+      "price": "0,99€"
+     },
      {
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
