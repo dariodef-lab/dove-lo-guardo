@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-16T05:01:55+00:00",
+ "updated": "2026-12-16T05:16:33+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -133,6 +133,7 @@
    "desc": "Walter Mitty è un editor fotografico alla rivista Life, e moderno sognatore che compie regolarmente dei viaggi immaginari, lontano dalla sua regolare esistenza, entrando in un mondo di fantasie caratterizzate da grande eroismo, appassionate relazioni amorose e costanti trionfi contro il pericolo. Quando Walter e la sua collega, della quale è innamorato, rischiano di perdere il lavoro, lui compirà il viaggio più straordinario di quanto avrebbe potuto mai sognare.",
    "runtime": 114,
    "genres": [
+    "act",
     "cmy",
     "drm",
     "fnt",
@@ -778,7 +779,16 @@
    "jw": "https://justwatch.com/it/film/wild-horse-nine",
    "poster": "https://images.justwatch.com/poster/355724781/s718/wild-horse-nine.jpg",
    "release": "2026-10-30",
-   "offers": {},
+   "offers": {
+    "stream": [
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/pSVOD260975_92900010?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": null
+     }
+    ]
+   },
    "title_it": "Wild Horse Nine",
    "backdrop": "https://images.justwatch.com/backdrop/343212175/s1920/wild-horse-nine.jpg",
    "desc": "Cile, 1973. Chris e Lee sono due agenti della CIA distaccati in Sud America, costretti ad affrontare un complicato viaggio da Santiago all'Isola di Pasqua che metterà a dura prova la loro fiducia reciproca.",
@@ -4408,7 +4418,7 @@
      {
       "name": "Timvision",
       "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
-      "url": "https://www.timvision.it/h/pSVOD52191_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "url": "https://www.timvision.it/h/pSVOD42635_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
       "price": null
      }
     ]
