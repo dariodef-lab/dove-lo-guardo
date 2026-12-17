@@ -1,13 +1,16 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-17T23:02:25+00:00",
+ "updated": "2026-12-17T23:16:45+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [
-  "The House That Jack Built: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "Primetime: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "Paths of Glory: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)"
+  "The Texas Chainsaw Massacre 2: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Blow-Up: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Aftersun: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The Great Beauty: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "This Is England: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The Matrix: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)"
  ],
  "films": [
   {
@@ -201,12 +204,6 @@
     ],
     "buy": [
      {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fa143b5b-1e77-4d38-9f41-2ce297c31d17",
-      "price": "7,99€"
-     },
-     {
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
       "url": "https://tv.apple.com/it/movie/la-casa-di-jack/umc.cmc.2e4dle8l17ktwz57hjxnqg25s?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1453161866",
@@ -270,12 +267,6 @@
      }
     ],
     "buy": [
-     {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a6bbf7d9-e433-1442-b2a6-d4ff2d4d84c9",
-      "price": "5,99€"
-     },
      {
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
@@ -697,6 +688,14 @@
    "poster": "https://images.justwatch.com/poster/347840774/s718/coyote-vs-acme.jpg",
    "release": "2026-08-20",
    "offers": {
+    "stream": [
+     {
+      "name": "Paramount+ Amazon Channel",
+      "icon": "https://images.justwatch.com/icon/246478651/s100/amazonparamountplus.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f39c6f6e-d0ac-4918-a172-f92f96207587",
+      "price": null
+     }
+    ],
     "rent": [
      {
       "name": "Amazon Video",
@@ -905,12 +904,6 @@
      }
     ],
     "buy": [
-     {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.40b6ead7-1f41-f6a1-c86f-7f320b97076d",
-      "price": "3,99€"
-     },
      {
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
@@ -1253,12 +1246,6 @@
     ],
     "buy": [
      {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2bda638a-f1c1-4041-b5c0-bd0e2981467a",
-      "price": "3,99€"
-     },
-     {
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
       "url": "https://tv.apple.com/it/movie/trainspotting/umc.cmc.7h6dams52clx8k350g3qhw1et?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1837884534",
@@ -1427,12 +1414,6 @@
      }
     ],
     "buy": [
-     {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1ea9f6f7-7781-df4e-60bf-d24b8365b375",
-      "price": "7,99€"
-     },
      {
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
@@ -1836,12 +1817,6 @@
      }
     ],
     "buy": [
-     {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5aa9f7b0-8c98-6039-4790-74b4e9fbcfbf",
-      "price": "7,99€"
-     },
      {
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
@@ -2271,12 +2246,6 @@
     ],
     "buy": [
      {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2eba90ac-934d-259d-f556-755bc6051f45",
-      "price": "3,99€"
-     },
-     {
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
       "url": "https://tv.apple.com/it/movie/persona/umc.cmc.75cc4hugsyzg204nw5htn7hki?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1221982945",
@@ -2406,12 +2375,6 @@
     ],
     "buy": [
      {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cebb1452-ee60-4809-432b-57019ae34bf0",
-      "price": "7,99€"
-     },
-     {
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
       "url": "https://tv.apple.com/it/movie/fa-la-cosa-giusta/umc.cmc.lcpoq9lw7napkt74kemrkeha?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A937027912",
@@ -2501,12 +2464,6 @@
      }
     ],
     "buy": [
-     {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b4841ee8-a862-4300-a4d1-bd2ab532beab",
-      "price": "7,99€"
-     },
      {
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
@@ -2624,12 +2581,6 @@
      }
     ],
     "buy": [
-     {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.87ab22c7-4136-4c03-bd3b-0d4f94ba1d1d",
-      "price": "7,99€"
-     },
      {
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
@@ -3058,12 +3009,6 @@
     ],
     "buy": [
      {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6ea9f799-61a1-0498-97e6-0aecca75d7e8",
-      "price": "6,99€"
-     },
-     {
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
       "url": "https://tv.apple.com/it/movie/se-mi-lasci-ti-cancello/umc.cmc.4sao10xsyfeqf1t185lhrvo65?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A856341024",
@@ -3197,12 +3142,6 @@
      }
     ],
     "buy": [
-     {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7ea9f686-f3eb-a6ac-3cd2-6c3d6716be77",
-      "price": "7,99€"
-     },
      {
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
@@ -3427,12 +3366,6 @@
       "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
       "url": "https://it.chili.com/content/the-apprentice-2024/cf734d05-9ff2-4658-bb71-4351956768a6",
       "price": "6,99€"
-     },
-     {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ed56a9d4-d2b0-4d61-bf0d-031e63927bca",
-      "price": "7,99€"
      },
      {
       "name": "Apple TV Store",
@@ -4956,12 +4889,6 @@
      }
     ],
     "buy": [
-     {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.26a9f7b2-b437-f814-5317-1b79d2d7944c",
-      "price": "7,99€"
-     },
      {
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
