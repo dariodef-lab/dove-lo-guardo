@@ -1,28 +1,10 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-17T06:46:28+00:00",
+ "updated": "2026-12-17T07:01:57+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
- "errors": [
-  "A Talent for Murder: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "The Secret Life of Walter Mitty: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "The House That Jack Built: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "The Lobster: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "Babylon: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "Primetime: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "Hiroshima Mon Amour: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "This Is England: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "Wings of Desire: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "The Face of Another: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "Psycho: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "Seven Samurai: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "The Matrix: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "The Irishman: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "Blow: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "Paranormal Activity: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
-  "Nobody 2: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)"
- ],
+ "errors": [],
  "films": [
   {
    "slug": "a-talent-for-murder-2026",
@@ -68,7 +50,7 @@
      {
       "name": "Notorious Cinemas",
       "icon": "https://images.justwatch.com/icon/314799186/s100/notoriouscinemas.png",
-      "url": "https://www.notoriouscinemas.it/generic/scheda.php?id=48610",
+      "url": "https://www.notoriouscinemas.it/generic/scheda.php?id=48637",
       "price": null
      },
      {
@@ -1026,7 +1008,16 @@
    "jw": "https://justwatch.com/it/film/the-invite-il-piacere-e-tutto-nostro",
    "poster": "https://images.justwatch.com/poster/347187366/s718/the-invite-il-piacere-e-tutto-nostro.jpg",
    "release": "2026-06-25",
-   "offers": {},
+   "offers": {
+    "buy": [
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/the-invite-il-piacere-e-tutto-nostro",
+      "price": "14,99€"
+     }
+    ]
+   },
    "title_it": "The Invite - Il Piacere è tutto nostro",
    "backdrop": "https://images.justwatch.com/backdrop/344771245/s1920/the-invite-il-piacere-e-tutto-nostro.jpg",
    "desc": "Il matrimonio di Joe e Angela è ormai logorato dalla routine, ma quando invitano a cena i loro enigmatici vicini di casa, una coppia affascinante e spregiudicata, la serata – e la loro relazione – prenderà una piega inaspettata.",
