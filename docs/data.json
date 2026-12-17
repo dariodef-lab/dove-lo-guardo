@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-17T11:31:44+00:00",
+ "updated": "2026-12-17T11:46:22+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -1010,6 +1010,12 @@
    "release": "2026-06-25",
    "offers": {
     "buy": [
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/the-invite---il-piacere-e-tutto-nostro/umc.cmc.3sbug5lvmkkj1z2j3myx2g7wd?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6841505940",
+      "price": "13,99€"
+     },
      {
       "name": "Amazon Video",
       "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
