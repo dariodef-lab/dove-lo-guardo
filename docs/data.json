@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-17T16:31:45+00:00",
+ "updated": "2026-12-17T16:46:23+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -707,6 +707,12 @@
       "price": "3,99€"
      },
      {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD60238795_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "3,99€"
+     },
+     {
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
       "url": "https://tv.apple.com/it/movie/coyote-vs-acme/umc.cmc.5euh580mcrgptjho1eflpidw8?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6844203088",
@@ -742,6 +748,12 @@
       "name": "Rakuten TV",
       "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
       "url": "https://www.rakuten.tv/it/movies/coyote-vs-acme",
+      "price": "9,99€"
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD60238795_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
       "price": "9,99€"
      }
     ]
@@ -1374,7 +1386,7 @@
      {
       "name": "Timvision",
       "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
-      "url": "https://www.timvision.it/h/9050296700_92900001?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "url": "https://www.timvision.it/h/pSVOD60334_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
       "price": null
      }
     ],
