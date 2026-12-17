@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-17T20:16:29+00:00",
+ "updated": "2026-12-17T20:31:49+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -1032,6 +1032,12 @@
       "name": "Amazon Video",
       "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
       "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.37ee30c1-18b4-4f8e-a9d2-7651dbecfbec",
+      "price": "14,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/the-invite-il-piacere-e-tutto-nostro-2026/5104f7bb-6686-4333-ad08-e2322c5be715",
       "price": "14,99€"
      },
      {
