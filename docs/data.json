@@ -1,10 +1,31 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-18T09:31:53+00:00",
+ "updated": "2026-12-18T09:46:46+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
- "errors": [],
+ "errors": [
+  "The Skin I Live In: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Stalker: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "1408: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The Ladykillers: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "I Saw the Devil: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Raising Arizona: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Saving Private Ryan: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The Graduate: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "M: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Eternal Sunshine of the Spotless Mind: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Call Me by Your Name: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "North by Northwest: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The Birds: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The Wrong Man: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The Apprentice: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The Imitation Game: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Wuthering Heights: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The Texas Chainsaw Massacre 2: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Blow-Up: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Hiroshima Mon Amour: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)"
+ ],
  "films": [
   {
    "slug": "a-talent-for-murder-2026",
@@ -1381,7 +1402,7 @@
      {
       "name": "Timvision",
       "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
-      "url": "https://www.timvision.it/h/9050296700_92900001?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "url": "https://www.timvision.it/h/pSVOD171917_92900018?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
       "price": null
      }
     ],
@@ -1815,6 +1836,12 @@
      }
     ],
     "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5aa9f7b0-8c98-6039-4790-74b4e9fbcfbf",
+      "price": "3,99€"
+     },
      {
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
