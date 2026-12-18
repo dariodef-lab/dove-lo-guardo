@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-18T23:02:09+00:00",
+ "updated": "2026-12-18T23:16:33+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -56,7 +56,7 @@
      {
       "name": "Starplex",
       "icon": "https://images.justwatch.com/icon/315269427/s100/starplex.png",
-      "url": "http://www.sondrio.starplex.it/sondrio/programmazione-sk?idfilm=6028",
+      "url": "http://www.romanodilombardia.starplex.it/romanodilombardia/programmazione-sk?idfilm=6028",
       "price": null
      }
     ]
@@ -449,7 +449,7 @@
      {
       "name": "Starplex",
       "icon": "https://images.justwatch.com/icon/315269427/s100/starplex.png",
-      "url": "http://www.curtatone.starplex.it/curtatone/programmazione-sk?idfilm=6128",
+      "url": "http://www.maranovicentino.starplex.it/maranovi/programmazione-sk?idfilm=6128",
       "price": null
      },
      {
@@ -3593,7 +3593,7 @@
       "name": "Amazon Video",
       "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
       "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2bcfdcd0-0738-465a-a24d-94f7af946b13",
-      "price": "1,99€"
+      "price": "3,99€"
      },
      {
       "name": "Apple TV Store",
@@ -3869,7 +3869,7 @@
       "name": "Amazon Video",
       "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
       "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6c81d50d-8eec-4142-8bb4-9e10272860fa",
-      "price": "0,99€"
+      "price": "2,99€"
      },
      {
       "name": "Pijama Films",
