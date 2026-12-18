@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-18T10:46:24+00:00",
+ "updated": "2026-12-18T11:02:06+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -140,9 +140,8 @@
    "title_it": "I sogni segreti di Walter Mitty",
    "backdrop": "https://images.justwatch.com/backdrop/257628274/s1920/the-secret-life-of-walter-mitty.jpg",
    "desc": "Walter Mitty è un editor fotografico alla rivista Life, e moderno sognatore che compie regolarmente dei viaggi immaginari, lontano dalla sua regolare esistenza, entrando in un mondo di fantasie caratterizzate da grande eroismo, appassionate relazioni amorose e costanti trionfi contro il pericolo. Quando Walter e la sua collega, della quale è innamorato, rischiano di perdere il lavoro, lui compirà il viaggio più straordinario di quanto avrebbe potuto mai sognare.",
-   "runtime": 114,
+   "runtime": 125,
    "genres": [
-    "act",
     "cmy",
     "drm",
     "fnt",
@@ -1699,16 +1698,16 @@
       "price": "3,99€"
      },
      {
-      "name": "Apple TV Store",
-      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
-      "url": "https://tv.apple.com/it/movie/under-the-skin/umc.cmc.1zykdmts3zoih21i9apfdwjp7?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A962168170",
-      "price": "3,99€"
-     },
-     {
       "name": "Rakuten TV",
       "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
       "url": "https://www.rakuten.tv/it/movies/under-the-skin",
       "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/under-the-skin/umc.cmc.1zykdmts3zoih21i9apfdwjp7?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A962168170",
+      "price": "4,99€"
      }
     ]
    },
@@ -3437,16 +3436,16 @@
       "price": "3,99€"
      },
      {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/the-apprentice-alle-origini-di-trump/umc.cmc.gqlgc62ubabtnfsr31nhr5v2?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1779295189",
+      "price": "4,99€"
+     },
+     {
       "name": "CHILI",
       "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
       "url": "https://it.chili.com/content/the-apprentice-2024/cf734d05-9ff2-4658-bb71-4351956768a6",
       "price": "6,99€"
-     },
-     {
-      "name": "Apple TV Store",
-      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
-      "url": "https://tv.apple.com/it/movie/the-apprentice-alle-origini-di-trump/umc.cmc.gqlgc62ubabtnfsr31nhr5v2?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1779295189",
-      "price": "9,99€"
      },
      {
       "name": "Rakuten TV",
