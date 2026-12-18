@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-18T15:46:56+00:00",
+ "updated": "2026-12-18T16:02:03+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -3699,6 +3699,14 @@
       "url": "https://www.timvision.it/h/pSVOD42411_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
       "price": null
      }
+    ],
+    "rent": [
+     {
+      "name": "Pijama Films",
+      "icon": "https://images.justwatch.com/icon/350637525/s100/pijamafilms.png",
+      "url": "https://pijamafilms.com/watch/metropolis",
+      "price": "3,72€"
+     }
     ]
    },
    "title_it": "Metropolis",
@@ -3862,6 +3870,12 @@
       "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
       "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6c81d50d-8eec-4142-8bb4-9e10272860fa",
       "price": "0,99€"
+     },
+     {
+      "name": "Pijama Films",
+      "icon": "https://images.justwatch.com/icon/350637525/s100/pijamafilms.png",
+      "url": "https://pijamafilms.com/watch/blow-up",
+      "price": "3,72€"
      },
      {
       "name": "Apple TV Store",
