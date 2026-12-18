@@ -1,10 +1,23 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-18T14:02:00+00:00",
+ "updated": "2026-12-18T14:16:45+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
- "errors": [],
+ "errors": [
+  "Yi Yi: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "1408: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The Ladykillers: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "North by Northwest: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The Wrong Man: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Metropolis: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "What's Eating Gilbert Grape: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The Great Beauty: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Wings of Desire: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Psycho: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Seven Samurai: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Blow: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)"
+ ],
  "films": [
   {
    "slug": "a-talent-for-murder-2026",
@@ -4292,7 +4305,7 @@
    "title_it": "This Is England",
    "backdrop": "https://images.justwatch.com/backdrop/343208330/s1920/this-is-england.jpg",
    "desc": "Luglio 1983. Shaun ha 12 dodici anni, vive con sua mamma, suo padre è morto nella guerra delle Falkland. A scuola è vittima del bullismo ed è considerato da tutti un perdente, proprio in questo periodo turbolento, Shaun si trova sempre più isolato dal resto dei giovani ragazzi e passa le giornate alla spiaggia praticamente solo. Dopo l'ennesimo litigio a scuola, dovuto al suo abbigliamento ritenuto da sfigato con i pantaloni a zampa di elefante, Shaun incontra un gruppo di skinheads che sembrano non curarsi dei suoi vestiti. Grazie a loro troverà degli amici veri che lo faranno sentire parte di qualcosa e il coraggio che gli è sempre mancato, riuscendo a respingere la timidezza per conoscere Smell, una ragazza più grande di lui.",
-   "runtime": 102,
+   "runtime": 101,
    "genres": [
     "crm",
     "drm"
