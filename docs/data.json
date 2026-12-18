@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-18T11:02:06+00:00",
+ "updated": "2026-12-18T11:16:24+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -140,8 +140,9 @@
    "title_it": "I sogni segreti di Walter Mitty",
    "backdrop": "https://images.justwatch.com/backdrop/257628274/s1920/the-secret-life-of-walter-mitty.jpg",
    "desc": "Walter Mitty è un editor fotografico alla rivista Life, e moderno sognatore che compie regolarmente dei viaggi immaginari, lontano dalla sua regolare esistenza, entrando in un mondo di fantasie caratterizzate da grande eroismo, appassionate relazioni amorose e costanti trionfi contro il pericolo. Quando Walter e la sua collega, della quale è innamorato, rischiano di perdere il lavoro, lui compirà il viaggio più straordinario di quanto avrebbe potuto mai sognare.",
-   "runtime": 125,
+   "runtime": 114,
    "genres": [
+    "act",
     "cmy",
     "drm",
     "fnt",
@@ -1066,7 +1067,8 @@
    "runtime": 107,
    "genres": [
     "cmy",
-    "drm"
+    "drm",
+    "rma"
    ],
    "imdb": 7.4,
    "found": true,
@@ -2423,7 +2425,7 @@
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
       "url": "https://tv.apple.com/it/movie/fa-la-cosa-giusta/umc.cmc.lcpoq9lw7napkt74kemrkeha?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A937027912",
-      "price": "7,99€"
+      "price": "4,99€"
      },
      {
       "name": "CHILI",
@@ -3128,15 +3130,15 @@
     ],
     "buy": [
      {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.825fe455-5a7f-4f29-9505-fd634b3edc09",
-      "price": "7,99€"
-     },
-     {
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
       "url": "https://tv.apple.com/it/movie/chiamami-col-tuo-nome/umc.cmc.4qs91ldaqauuwed1v8i1dz1c7?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1346989388",
+      "price": "4,99€"
+     },
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.825fe455-5a7f-4f29-9505-fd634b3edc09",
       "price": "7,99€"
      },
      {
