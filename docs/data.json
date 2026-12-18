@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-18T11:16:24+00:00",
+ "updated": "2026-12-18T11:31:44+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -206,7 +206,7 @@
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
       "url": "https://tv.apple.com/it/movie/la-casa-di-jack/umc.cmc.2e4dle8l17ktwz57hjxnqg25s?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1453161866",
-      "price": "7,99€"
+      "price": "4,99€"
      },
      {
       "name": "CHILI",
@@ -921,16 +921,16 @@
       "price": "3,99€"
      },
      {
-      "name": "Apple TV Store",
-      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
-      "url": "https://tv.apple.com/it/movie/brothers/umc.cmc.5qifhqdk12xhm8phpuzxbf0yn?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A549824184",
-      "price": "3,99€"
-     },
-     {
       "name": "Timvision",
       "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
       "url": "https://www.timvision.it/h/TVOD50342925_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
       "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/brothers/umc.cmc.5qifhqdk12xhm8phpuzxbf0yn?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A549824184",
+      "price": "4,99€"
      }
     ]
    },
@@ -2287,16 +2287,16 @@
       "price": "3,99€"
      },
      {
-      "name": "Apple TV Store",
-      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
-      "url": "https://tv.apple.com/it/movie/persona/umc.cmc.75cc4hugsyzg204nw5htn7hki?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1221982945",
-      "price": "3,99€"
-     },
-     {
       "name": "Rakuten TV",
       "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
       "url": "https://www.rakuten.tv/it/movies/persona",
       "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/persona/umc.cmc.75cc4hugsyzg204nw5htn7hki?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1221982945",
+      "price": "4,99€"
      },
      {
       "name": "CHILI",
@@ -4975,7 +4975,7 @@
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
       "url": "https://tv.apple.com/it/movie/blow/umc.cmc.23bqhavqzs2gh3zfwxc67lfbc?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A555721628",
-      "price": "7,99€"
+      "price": "4,99€"
      },
      {
       "name": "Rakuten TV",
