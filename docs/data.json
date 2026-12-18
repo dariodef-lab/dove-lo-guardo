@@ -1,10 +1,20 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-18T06:31:42+00:00",
+ "updated": "2026-12-18T06:46:52+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
- "errors": [],
+ "errors": [
+  "High and Low: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The Face of Another: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Lost Highway: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Psycho: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The Matrix: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The Irishman: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Blow: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Paranormal Activity: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Nobody 2: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)"
+ ],
  "films": [
   {
    "slug": "a-talent-for-murder-2026",
@@ -1841,7 +1851,7 @@
    "title_it": "Yi yi - E uno... e due!",
    "backdrop": "https://images.justwatch.com/backdrop/353873524/s1920/yi-yi-e-uno-e-due.jpg",
    "desc": "Nj Jian e sua moglie Min-Min formano, con i loro due bambini, una famiglia di classe media di Taipei, dove vivono insieme alla madre di Min-Min. NJ, a causa di contrasti con la direzione della sua azienda di informatica, sta ipotizzando di associarsi con Ota, un innovatore nel campo della progettazione di giochi. Il giorno delle nozze della sorella di Min-Min, però una serie di imprevisti vanno a sconvolgere la vita della famiglia di NJ.",
-   "runtime": 174,
+   "runtime": 173,
    "genres": [
     "doc",
     "drm",
