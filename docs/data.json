@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-18T10:01:55+00:00",
+ "updated": "2026-12-18T10:16:23+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -266,6 +266,12 @@
      }
     ],
     "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a6bbf7d9-e433-1442-b2a6-d4ff2d4d84c9",
+      "price": "3,99€"
+     },
      {
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
@@ -1255,6 +1261,12 @@
      }
     ],
     "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2bda638a-f1c1-4041-b5c0-bd0e2981467a",
+      "price": "3,99€"
+     },
      {
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
@@ -4952,6 +4964,12 @@
      }
     ],
     "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.26a9f7b2-b437-f814-5317-1b79d2d7944c",
+      "price": "3,99€"
+     },
      {
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
