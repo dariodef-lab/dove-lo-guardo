@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-19T03:46:29+00:00",
+ "updated": "2026-12-19T04:02:02+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -1256,7 +1256,7 @@
       "name": "Amazon Video",
       "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
       "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2bda638a-f1c1-4041-b5c0-bd0e2981467a",
-      "price": "3,99€"
+      "price": "4,99€"
      },
      {
       "name": "Apple TV Store",
@@ -1684,16 +1684,16 @@
     ],
     "buy": [
      {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bca9f6b5-d269-b8a8-e881-508b3d6aa535",
-      "price": "3,99€"
-     },
-     {
       "name": "Rakuten TV",
       "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
       "url": "https://www.rakuten.tv/it/movies/under-the-skin",
       "price": "3,99€"
+     },
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bca9f6b5-d269-b8a8-e881-508b3d6aa535",
+      "price": "4,99€"
      },
      {
       "name": "Apple TV Store",
@@ -3119,16 +3119,16 @@
     ],
     "buy": [
      {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.825fe455-5a7f-4f29-9505-fd634b3edc09",
+      "price": "4,99€"
+     },
+     {
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
       "url": "https://tv.apple.com/it/movie/chiamami-col-tuo-nome/umc.cmc.4qs91ldaqauuwed1v8i1dz1c7?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1346989388",
       "price": "4,99€"
-     },
-     {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.825fe455-5a7f-4f29-9505-fd634b3edc09",
-      "price": "7,99€"
      },
      {
       "name": "Rakuten TV",
