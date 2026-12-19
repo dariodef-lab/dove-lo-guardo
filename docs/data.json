@@ -1,10 +1,12 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-19T17:02:02+00:00",
+ "updated": "2026-12-19T17:16:28+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
- "errors": [],
+ "errors": [
+  "Blow: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)"
+ ],
  "films": [
   {
    "slug": "a-talent-for-murder-2026",
@@ -56,7 +58,7 @@
      {
       "name": "Starplex",
       "icon": "https://images.justwatch.com/icon/315269427/s100/starplex.png",
-      "url": "http://www.romanodilombardia.starplex.it/romanodilombardia/programmazione-sk?idfilm=6028",
+      "url": "http://www.sondrio.starplex.it/sondrio/programmazione-sk?idfilm=6028",
       "price": null
      }
     ]
@@ -448,7 +450,7 @@
      {
       "name": "Starplex",
       "icon": "https://images.justwatch.com/icon/315269427/s100/starplex.png",
-      "url": "http://www.maranovicentino.starplex.it/maranovi/programmazione-sk?idfilm=6128",
+      "url": "http://www.curtatone.starplex.it/curtatone/programmazione-sk?idfilm=6128",
       "price": null
      },
      {
