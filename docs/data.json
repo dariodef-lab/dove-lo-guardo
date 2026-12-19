@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-19T20:16:20+00:00",
+ "updated": "2026-12-19T20:31:43+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -703,6 +703,12 @@
       "icon": "https://images.justwatch.com/icon/246478651/s100/amazonparamountplus.png",
       "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f39c6f6e-d0ac-4918-a172-f92f96207587",
       "price": null
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/pSVOD275785_92900017?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": null
      }
     ],
     "rent": [
@@ -1396,7 +1402,7 @@
      {
       "name": "Timvision",
       "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
-      "url": "https://www.timvision.it/h/9050296700_92900001?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "url": "https://www.timvision.it/h/pSVOD60334_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
       "price": null
      }
     ],
