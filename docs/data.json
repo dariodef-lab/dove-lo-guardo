@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-20T10:31:47+00:00",
+ "updated": "2026-12-20T10:46:37+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -400,16 +400,7 @@
    "jw": "https://justwatch.com/it/film/you-can-see-everything",
    "poster": "https://images.justwatch.com/poster/358561373/s718/you-can-see-everything.jpg",
    "release": "2026-10-16",
-   "offers": {
-    "cinema": [
-     {
-      "name": "The Space Cinema",
-      "icon": "https://images.justwatch.com/icon/314533789/s100/thespacecinema.png",
-      "url": "https://www.thespacecinema.it/film/you-can-see-everything-lingua-originale",
-      "price": null
-     }
-    ]
-   },
+   "offers": {},
    "title_it": "You Can See Everything",
    "backdrop": "https://images.justwatch.com/backdrop/354294169/s1920/you-can-see-everything.jpg",
    "desc": "Trentaquattro giorni prima di entrare in prigione, Elizabeth Holmes, la controversa fondatrice di una società della Silicon Valley, invita una troupe cinematografica scettica a documentare ogni suo passo. Quello che inizia come un ritratto intimo di una figura enigmatica condannata per frode si trasforma in un sorprendente viaggio di tre anni negli abissi di una realtà sempre più inquietante e difficile da decifrare.",
