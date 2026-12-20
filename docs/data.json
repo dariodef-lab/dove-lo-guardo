@@ -1,11 +1,98 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-20T12:16:26+00:00",
+ "updated": "2026-12-20T12:31:44+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
  "films": [
+  {
+   "slug": "bonnie-and-clyde",
+   "title": "Bonnie and Clyde",
+   "year": 1967,
+   "lb": "https://letterboxd.com/film/bonnie-and-clyde/",
+   "jw": "https://justwatch.com/it/film/bonnie-and-clyde",
+   "poster": "https://images.justwatch.com/poster/175537164/s718/bonnie-and-clyde.jpg",
+   "release": "1967-08-13",
+   "offers": {
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.baa9f6e1-9c24-a690-38ac-05dbace590b3",
+      "price": "2,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/gangster-story/umc.cmc.7kl9ddums5ph3oqt783kmja6q?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A639110269",
+      "price": "3,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/gangster-story-1967/09dd8def-ce69-44a3-bba8-8980a5357123",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/gangster-story-bonnie-clyde",
+      "price": "3,99€"
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD50401612_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.baa9f6e1-9c24-a690-38ac-05dbace590b3",
+      "price": "3,99€"
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD50401612_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "7,90€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/gangster-story/umc.cmc.7kl9ddums5ph3oqt783kmja6q?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A639110269",
+      "price": "7,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/gangster-story-bonnie-clyde",
+      "price": "7,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/gangster-story-1967/09dd8def-ce69-44a3-bba8-8980a5357123",
+      "price": "8,99€"
+     }
+    ]
+   },
+   "title_it": "Gangster Story",
+   "backdrop": "https://images.justwatch.com/backdrop/8737365/s1920/bonnie-and-clyde.jpg",
+   "desc": "Nel 1933 a Dallas Clyde Barrow, giovane ladro d'auto, e Bonnie Parker, cameriera, si mettono insieme e diventano, con alcuni complici, la banda di rapinatori di banche più famosa d'America.",
+   "runtime": 111,
+   "genres": [
+    "act",
+    "crm",
+    "drm"
+   ],
+   "imdb": 7.7,
+   "found": true,
+   "added": "2026-12-20"
+  },
   {
    "slug": "a-talent-for-murder-2026",
    "title": "A Talent for Murder",
