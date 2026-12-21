@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-21T16:01:52+00:00",
+ "updated": "2026-12-21T16:16:27+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -3050,9 +3050,10 @@
    "title_it": "M - Il mostro di Düsseldorf",
    "backdrop": "https://images.justwatch.com/backdrop/176242564/s1920/m-il-mostro-di-dusseldorf.jpg",
    "desc": "Nel 1931 Fritz Lang gira M - Il mostro di Düsseldorf (suo primo film sonoro), in cui un ignoto assassino violenta e uccide numerose bambine senza lasciare alcuna traccia. Nella città viene organizzata una fitta rete di ricerche a cui partecipano anche i mendicanti e i criminali. Così si scopre il primo indizio: l'assassino quando avvicina le vittime fischietta un macabro motivo, tratto dal Peer Gynt di Grieg. Presto il mostro viene individuato da un venditore di palloncini che riesce con un gesso a segnargli sulle spalle una grande M (che sta per Morder, assassino).",
-   "runtime": 117,
+   "runtime": 110,
    "genres": [
     "crm",
+    "drm",
     "trl",
     "eur"
    ],
@@ -3581,7 +3582,7 @@
     ]
    },
    "title_it": "The Imitation Game",
-   "backdrop": "https://images.justwatch.com/backdrop/354912972/s1920/the-imitation-game.jpg",
+   "backdrop": "https://images.justwatch.com/backdrop/258185874/s1920/the-imitation-game.jpg",
    "desc": "Manchester, primi anni '50. Alan Turing, brillante matematico ed esperto di crittografia, viene interrogato dall'agente di polizia che lo ha arrestato per atti osceni. Turing inizia a raccontare la sua storia partendo dall'episodio di maggiore rilevanza pubblica: il periodo, durante la Seconda Guerra Mondiale, in cui fu affidato a lui e ad un piccolo gruppo di cervelloni, fra cui un campione di scacchi e un'esperta di enigmistica, il compito di decrittare il codice Enigma, ideato dai Nazisti per comunicare le loro operazioni militari in forma segreta. È il primo di una serie di flashback che scandaglieranno la vita dello scienziato morto suicida a 41 anni e considerato oggi uno dei padri dell'informatica in quanto ideatore di una macchina progenitrice del computer.",
    "runtime": 114,
    "genres": [
