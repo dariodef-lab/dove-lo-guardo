@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-21T03:16:25+00:00",
+ "updated": "2026-12-21T03:31:45+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -137,7 +137,7 @@
      {
       "name": "Notorious Cinemas",
       "icon": "https://images.justwatch.com/icon/314799186/s100/notoriouscinemas.png",
-      "url": "https://www.notoriouscinemas.it/generic/scheda.php?id=48637",
+      "url": "https://www.notoriouscinemas.it/generic/scheda.php?id=48067",
       "price": null
      },
      {
