@@ -1,11 +1,88 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-21T21:46:06+00:00",
+ "updated": "2026-12-21T22:02:04+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
  "films": [
+  {
+   "slug": "silent-night-2021",
+   "title": "Silent Night",
+   "year": 2021,
+   "lb": "https://letterboxd.com/film/silent-night-2021/",
+   "jw": "https://justwatch.com/it/film/silent-night-2021",
+   "poster": "https://images.justwatch.com/poster/256791687/s718/silent-night-2021.jpg",
+   "release": "2021-12-03",
+   "offers": {
+    "stream": [
+     {
+      "name": "Amazon Prime Video",
+      "icon": "https://images.justwatch.com/icon/322992749/s100/amazonprimevideo.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cdc12330-5ed9-41ad-8dcc-e06102feb230",
+      "price": null
+     },
+     {
+      "name": "Amazon Prime Video with Ads",
+      "icon": "https://images.justwatch.com/icon/322992746/s100/amazonprimevideowithads.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cdc12330-5ed9-41ad-8dcc-e06102feb230",
+      "price": null
+     },
+     {
+      "name": "HBO Max",
+      "icon": "https://images.justwatch.com/icon/332884837/s100/max.png",
+      "url": "https://www.hbomax.com/it/en/movie/0d12b4b8-f12b-400f-841a-1cbdf2cc95a5",
+      "price": null
+     },
+     {
+      "name": "HBO Max Amazon Channel",
+      "icon": "https://images.justwatch.com/icon/343788557/s100/amazonhbomax.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cdc12330-5ed9-41ad-8dcc-e06102feb230",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cdc12330-5ed9-41ad-8dcc-e06102feb230",
+      "price": "1,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/silent-night/umc.cmc.1yzqmig1dkvqk42x6p9zikoua?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6813617650",
+      "price": "4,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cdc12330-5ed9-41ad-8dcc-e06102feb230",
+      "price": "7,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/silent-night/umc.cmc.1yzqmig1dkvqk42x6p9zikoua?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6813617650",
+      "price": "7,99€"
+     }
+    ]
+   },
+   "title_it": "Silent Night",
+   "backdrop": "https://images.justwatch.com/backdrop/256791689/s1920/silent-night-2021.jpg",
+   "desc": "Durante una cena di Natale in una casa di campagna, un gruppo di amici cerca di vivere una serata normale mentre una nube tossica sta per sterminare l'umanità. Con una pillola fornita dal governo per evitare sofferenze, quella notte diventa il loro ultimo, drammatico addio.",
+   "runtime": 92,
+   "genres": [
+    "cmy",
+    "drm",
+    "hrr"
+   ],
+   "imdb": 5.8,
+   "found": true,
+   "added": "2026-12-21"
+  },
   {
    "slug": "bonnie-and-clyde",
    "title": "Bonnie and Clyde",
@@ -137,7 +214,7 @@
      {
       "name": "Notorious Cinemas",
       "icon": "https://images.justwatch.com/icon/314799186/s100/notoriouscinemas.png",
-      "url": "https://www.notoriouscinemas.it/generic/scheda.php?id=49003",
+      "url": "https://www.notoriouscinemas.it/generic/scheda.php?id=48610",
       "price": null
      },
      {
