@@ -1,10 +1,31 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-21T12:02:02+00:00",
+ "updated": "2026-12-21T12:16:52+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
- "errors": [],
+ "errors": [
+  "Saving Private Ryan: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The Graduate: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Eternal Sunshine of the Spotless Mind: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Call Me by Your Name: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The Birds: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The Wrong Man: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The Apprentice: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The Imitation Game: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Wuthering Heights: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Metropolis: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Hamnet: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The Texas Chainsaw Massacre 2: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Hiroshima Mon Amour: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "What's Eating Gilbert Grape: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Aftersun: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The Great Beauty: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "This Is England: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Enemy: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Wings of Desire: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "High and Low: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)"
+ ],
  "films": [
   {
    "slug": "bonnie-and-clyde",
@@ -760,7 +781,7 @@
    "year": 2026,
    "lb": "https://letterboxd.com/film/coyote-vs-acme/",
    "jw": "https://justwatch.com/it/film/coyote-vs-acme",
-   "poster": "https://images.justwatch.com/poster/347840774/s718/coyote-vs-acme.jpg",
+   "poster": "https://images.justwatch.com/poster/359596713/s718/coyote-vs-acme.jpg",
    "release": "2026-08-20",
    "offers": {
     "stream": [
