@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-22T14:46:28+00:00",
+ "updated": "2026-12-22T15:02:03+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -1435,69 +1435,6 @@
     "drm"
    ],
    "imdb": 8.1,
-   "found": true,
-   "added": "2026-12-04"
-  },
-  {
-   "slug": "good-luck-have-fun-dont-die",
-   "title": "Good Luck, Have Fun, Don't Die",
-   "year": 2025,
-   "lb": "https://letterboxd.com/film/good-luck-have-fun-dont-die/",
-   "jw": "https://justwatch.com/it/film/good-luck-have-fun-dont-die",
-   "poster": "https://images.justwatch.com/poster/358310052/s718/good-luck-have-fun-dont-die.jpg",
-   "release": "2026-02-13",
-   "offers": {
-    "rent": [
-     {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.30f8db17-5f7e-4c3c-a349-9792f0872b4b",
-      "price": "2,99€"
-     },
-     {
-      "name": "Apple TV Store",
-      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
-      "url": "https://tv.apple.com/it/movie/good-luck-have-fun-dont-die/umc.cmc.7jtkucfs19f2zz383s5n0katk?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6845742489",
-      "price": "4,99€"
-     },
-     {
-      "name": "Rakuten TV",
-      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
-      "url": "https://www.rakuten.tv/it/movies/good-luck-have-fun-don-t-die",
-      "price": "4,99€"
-     }
-    ],
-    "buy": [
-     {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.30f8db17-5f7e-4c3c-a349-9792f0872b4b",
-      "price": "7,99€"
-     },
-     {
-      "name": "Rakuten TV",
-      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
-      "url": "https://www.rakuten.tv/it/movies/good-luck-have-fun-don-t-die",
-      "price": "11,99€"
-     },
-     {
-      "name": "Apple TV Store",
-      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
-      "url": "https://tv.apple.com/it/movie/good-luck-have-fun-dont-die/umc.cmc.7jtkucfs19f2zz383s5n0katk?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6845742489",
-      "price": "12,99€"
-     }
-    ]
-   },
-   "title_it": "Good Luck, Have Fun, Don't Die",
-   "backdrop": "https://images.justwatch.com/backdrop/338622480/s1920/good-luck-have-fun-dont-die.jpg",
-   "desc": "Un uomo sposato che passa troppo tempo con un gioco di ruolo fantasy online incontra un uomo proveniente dal futuro con uno strano piano.",
-   "runtime": 134,
-   "genres": [
-    "act",
-    "cmy",
-    "scf"
-   ],
-   "imdb": 7,
    "found": true,
    "added": "2026-12-04"
   },
