@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-23T06:16:35+00:00",
+ "updated": "2026-12-23T06:31:56+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -3044,6 +3044,12 @@
       "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
       "url": "https://it.chili.com/content/m-il-mostro-di-dusseldorf-1931/c3a37a41-6c7a-4139-8e0a-84bc775f11fc",
       "price": "2,99€"
+     },
+     {
+      "name": "Pijama Films",
+      "icon": "https://images.justwatch.com/icon/350637525/s100/pijamafilms.png",
+      "url": "https://pijamafilms.com/watch/m-the-murderers-are-among-us",
+      "price": "3,73€"
      }
     ],
     "buy": [
