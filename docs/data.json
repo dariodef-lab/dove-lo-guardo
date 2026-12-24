@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-24T12:31:46+00:00",
+ "updated": "2026-12-24T12:46:28+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -1167,54 +1167,6 @@
     "trl"
    ],
    "imdb": 7.4,
-   "found": true,
-   "added": "2026-12-04"
-  },
-  {
-   "slug": "the-invite-2026",
-   "title": "The Invite",
-   "year": 2026,
-   "lb": "https://letterboxd.com/film/the-invite-2026/",
-   "jw": "https://justwatch.com/it/film/the-invite-il-piacere-e-tutto-nostro",
-   "poster": "https://images.justwatch.com/poster/347187366/s718/the-invite-il-piacere-e-tutto-nostro.jpg",
-   "release": "2026-06-25",
-   "offers": {
-    "buy": [
-     {
-      "name": "Apple TV Store",
-      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
-      "url": "https://tv.apple.com/it/movie/the-invite---il-piacere-e-tutto-nostro/umc.cmc.3sbug5lvmkkj1z2j3myx2g7wd?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6841505940",
-      "price": "13,99€"
-     },
-     {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.37ee30c1-18b4-4f8e-a9d2-7651dbecfbec",
-      "price": "14,99€"
-     },
-     {
-      "name": "CHILI",
-      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
-      "url": "https://it.chili.com/content/the-invite-il-piacere-e-tutto-nostro-2026/5104f7bb-6686-4333-ad08-e2322c5be715",
-      "price": "14,99€"
-     },
-     {
-      "name": "Rakuten TV",
-      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
-      "url": "https://www.rakuten.tv/it/movies/the-invite-il-piacere-e-tutto-nostro",
-      "price": "14,99€"
-     }
-    ]
-   },
-   "title_it": "The Invite - Il Piacere è tutto nostro",
-   "backdrop": "https://images.justwatch.com/backdrop/344771245/s1920/the-invite-il-piacere-e-tutto-nostro.jpg",
-   "desc": "Il matrimonio di Joe e Angela è ormai logorato dalla routine, ma quando invitano a cena i loro enigmatici vicini di casa, una coppia affascinante e spregiudicata, la serata – e la loro relazione – prenderà una piega inaspettata.",
-   "runtime": 107,
-   "genres": [
-    "cmy",
-    "drm"
-   ],
-   "imdb": 7.3,
    "found": true,
    "added": "2026-12-04"
   },
