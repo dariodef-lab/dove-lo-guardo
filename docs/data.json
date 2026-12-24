@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-24T08:31:54+00:00",
+ "updated": "2026-12-24T08:46:30+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -220,7 +220,7 @@
      {
       "name": "Starplex",
       "icon": "https://images.justwatch.com/icon/315269427/s100/starplex.png",
-      "url": "http://www.sondrio.starplex.it/sondrio/programmazione-sk?idfilm=6028",
+      "url": "http://www.curtatone.starplex.it/curtatone/programmazione-sk?idfilm=6028",
       "price": null
      }
     ]
