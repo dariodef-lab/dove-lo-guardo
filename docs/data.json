@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-25T05:31:52+00:00",
+ "updated": "2026-12-25T05:46:32+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -1226,6 +1226,12 @@
      }
     ],
     "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.44c05f67-8490-458a-9ce6-ddc17528574f",
+      "price": "6,99€"
+     },
      {
       "name": "Rakuten TV",
       "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
@@ -3625,6 +3631,12 @@
      }
     ],
     "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2bcfdcd0-0738-465a-a24d-94f7af946b13",
+      "price": "6,99€"
+     },
      {
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
