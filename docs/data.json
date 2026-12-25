@@ -1,10 +1,31 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-25T17:16:36+00:00",
+ "updated": "2026-12-25T17:32:03+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
- "errors": [],
+ "errors": [
+  "Bonnie and Clyde: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "A Talent for Murder: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Dune: Part Three: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Ebenezer: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Paths of Glory: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The Smashing Machine: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The End of Oak Street: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Miller's Crossing: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Kingsman: The Golden Circle: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The Sisters Brothers: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The Game: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Apocalypse Now: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The Skin I Live In: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Stalker: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The Ladykillers: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "I Saw the Devil: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Raising Arizona: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "The Graduate: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "Call Me by Your Name: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)",
+  "North by Northwest: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)"
+ ],
  "films": [
   {
    "slug": "silent-night-2021",
