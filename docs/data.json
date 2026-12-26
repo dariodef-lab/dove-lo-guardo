@@ -1,10 +1,12 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-26T02:02:05+00:00",
+ "updated": "2026-12-26T02:16:56+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
- "errors": [],
+ "errors": [
+  "Blow: JustWatch non ha risposto (Client error '429 Too Many Requests' for url 'https://apis.justwatch.com/graphql'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)"
+ ],
  "films": [
   {
    "slug": "silent-night-2021",
