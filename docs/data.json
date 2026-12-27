@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-27T05:02:10+00:00",
+ "updated": "2026-12-27T05:16:27+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -1422,6 +1422,12 @@
       "name": "HBO Max Amazon Channel",
       "icon": "https://images.justwatch.com/icon/343788557/s100/amazonhbomax.png",
       "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1ea9f6f7-7781-df4e-60bf-d24b8365b375",
+      "price": null
+     },
+     {
+      "name": "Netflix",
+      "icon": "https://images.justwatch.com/icon/207360008/s100/netflix.png",
+      "url": "https://www.netflix.com/title/70213514",
       "price": null
      },
      {
