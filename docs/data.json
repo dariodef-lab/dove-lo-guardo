@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-27T23:31:44+00:00",
+ "updated": "2026-12-27T23:46:29+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -3424,6 +3424,12 @@
       "name": "Amazon Prime Video with Ads",
       "icon": "https://images.justwatch.com/icon/322992746/s100/amazonprimevideowithads.png",
       "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.55dc9062-f3e7-4949-8c7b-3892098a4c6e",
+      "price": null
+     },
+     {
+      "name": "Sky Go",
+      "icon": "https://images.justwatch.com/icon/346742420/s100/skygo.png",
+      "url": "https://skygo.sky.it/",
       "price": null
      },
      {
