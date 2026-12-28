@@ -1,11 +1,49 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-28T09:46:32+00:00",
+ "updated": "2026-12-28T10:02:07+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
  "films": [
+  {
+   "slug": "the-hunger-games-sunrise-on-the-reaping",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "year": 2026,
+   "lb": "https://letterboxd.com/film/the-hunger-games-sunrise-on-the-reaping/",
+   "jw": "https://justwatch.com/it/film/the-hunger-games-sunrise-on-the-reaping",
+   "poster": "https://images.justwatch.com/poster/354694709/s718/the-hunger-games-sunrise-on-the-reaping.jpg",
+   "release": "2026-11-18",
+   "offers": {
+    "cinema": [
+     {
+      "name": "Cinelandia",
+      "icon": "https://images.justwatch.com/icon/314582947/s100/cinelandia.png",
+      "url": "https://www.cinelandia.it/the-hunger-games-lalba-sulla-mietitura/",
+      "price": null
+     },
+     {
+      "name": "Starplex",
+      "icon": "https://images.justwatch.com/icon/315269427/s100/starplex.png",
+      "url": "http://www.maranovicentino.starplex.it/maranovi/programmazione-sk?idfilm=5981",
+      "price": null
+     }
+    ]
+   },
+   "title_it": "Hunger Games - L'alba sulla mietitura",
+   "backdrop": "https://images.justwatch.com/backdrop/339131843/s1920/the-hunger-games-sunrise-on-the-reaping.jpg",
+   "desc": "Ventiquattro anni prima delle vicende di Katniss Everdeen, il giovane Haymitch Abernathy viene scelto come tributo del Distretto 12 per i cinquantesimi Hunger Games, la seconda Edizione della Memoria. Nell’arena dovrà lottare per sopravvivere contro avversari e un sistema spietato.",
+   "runtime": 159,
+   "genres": [
+    "act",
+    "fnt",
+    "trl",
+    "scf"
+   ],
+   "imdb": 7.4,
+   "found": true,
+   "added": "2026-12-28"
+  },
   {
    "slug": "bonnie-and-clyde",
    "title": "Bonnie and Clyde",
