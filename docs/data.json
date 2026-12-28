@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-28T10:31:49+00:00",
+ "updated": "2026-12-28T10:46:33+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -580,7 +580,7 @@
    "lb": "https://letterboxd.com/film/ebenezer-2026/",
    "jw": "https://justwatch.com/it/film/scrooge-e-gli-spiriti-del-natale",
    "poster": "https://images.justwatch.com/poster/357718798/s718/scrooge-e-gli-spiriti-del-natale.jpg",
-   "release": "2026-11-11",
+   "release": "2026-11-13",
    "offers": {
     "cinema": [
      {
@@ -609,7 +609,7 @@
      }
     ]
    },
-   "title_it": "Scrooge e gli spiriti del Natale",
+   "title_it": "Scrooge e gli spiriti del Natale (2026)",
    "backdrop": "https://images.justwatch.com/backdrop/347517103/s1920/scrooge-e-gli-spiriti-del-natale.jpg",
    "desc": "Un anziano avaro intraprende un viaggio soprannaturale dopo che le visite del fantasma del suo ex socio in affari e degli Spiriti del Natale passato, presente e ancora da venire lo costringono a confrontarsi con il suo passato e a lottare per una seconda possibilità di felicità.",
    "runtime": 115,
