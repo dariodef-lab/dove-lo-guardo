@@ -1,32 +1,11 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-28T10:46:33+00:00",
+ "updated": "2026-12-28T11:02:06+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
  "films": [
-  {
-   "slug": "the-dropout",
-   "title": "The Dropout",
-   "year": 2022,
-   "lb": "https://letterboxd.com/film/the-dropout/",
-   "jw": "",
-   "poster": "https://images.justwatch.com/poster/310371500/s718/.jpg",
-   "release": "2023-04-25",
-   "offers": {},
-   "title_it": "The Dropout",
-   "backdrop": null,
-   "desc": "Facing an approaching deadline on a screenplay he hasn't started, Nathan has to decide what life he truly wants for himself",
-   "runtime": 5,
-   "genres": [
-    "cmy",
-    "drm"
-   ],
-   "imdb": null,
-   "found": true,
-   "added": "2026-12-28"
-  },
   {
    "slug": "finding-harry-the-craft-behind-the-magic",
    "title": "Finding Harry: The Craft Behind the Magic",
