@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-28T08:46:54+00:00",
+ "updated": "2026-12-28T09:02:14+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -470,28 +470,6 @@
     "trl"
    ],
    "imdb": 6.8,
-   "found": true,
-   "added": "2026-12-04"
-  },
-  {
-   "slug": "you-can-see-everything",
-   "title": "You Can See Everything",
-   "year": 2026,
-   "lb": "https://letterboxd.com/film/you-can-see-everything/",
-   "jw": "https://justwatch.com/it/film/you-can-see-everything",
-   "poster": "https://images.justwatch.com/poster/358561373/s718/you-can-see-everything.jpg",
-   "release": "2026-10-16",
-   "offers": {},
-   "title_it": "You Can See Everything",
-   "backdrop": "https://images.justwatch.com/backdrop/354294169/s1920/you-can-see-everything.jpg",
-   "desc": "Trentaquattro giorni prima di entrare in prigione, Elizabeth Holmes, la controversa fondatrice di una società della Silicon Valley, invita una troupe cinematografica scettica a documentare ogni suo passo. Quello che inizia come un ritratto intimo di una figura enigmatica condannata per frode si trasforma in un sorprendente viaggio di tre anni negli abissi di una realtà sempre più inquietante e difficile da decifrare.",
-   "runtime": 175,
-   "genres": [
-    "cmy",
-    "crm",
-    "doc"
-   ],
-   "imdb": 8.6,
    "found": true,
    "added": "2026-12-04"
   },
