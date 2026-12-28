@@ -1,11 +1,73 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-28T10:16:36+00:00",
+ "updated": "2026-12-28T10:31:49+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
  "films": [
+  {
+   "slug": "the-dropout",
+   "title": "The Dropout",
+   "year": 2022,
+   "lb": "https://letterboxd.com/film/the-dropout/",
+   "jw": "",
+   "poster": "https://images.justwatch.com/poster/310371500/s718/.jpg",
+   "release": "2023-04-25",
+   "offers": {},
+   "title_it": "The Dropout",
+   "backdrop": null,
+   "desc": "Facing an approaching deadline on a screenplay he hasn't started, Nathan has to decide what life he truly wants for himself",
+   "runtime": 5,
+   "genres": [
+    "cmy",
+    "drm"
+   ],
+   "imdb": null,
+   "found": true,
+   "added": "2026-12-28"
+  },
+  {
+   "slug": "finding-harry-the-craft-behind-the-magic",
+   "title": "Finding Harry: The Craft Behind the Magic",
+   "year": 2026,
+   "lb": "https://letterboxd.com/film/finding-harry-the-craft-behind-the-magic/",
+   "jw": "https://justwatch.com/it/film/finding-harry-the-craft-behind-the-magic",
+   "poster": "https://images.justwatch.com/poster/344211729/s718/finding-harry-the-craft-behind-the-magic.jpg",
+   "release": "2026-04-05",
+   "offers": {
+    "stream": [
+     {
+      "name": "HBO Max",
+      "icon": "https://images.justwatch.com/icon/332884837/s100/max.png",
+      "url": "https://www.hbomax.com/it/en/movie/3968afe9-23c3-4ea9-8a81-0b3a015ec2a2",
+      "price": null
+     },
+     {
+      "name": "HBO Max Amazon Channel",
+      "icon": "https://images.justwatch.com/icon/343788557/s100/amazonhbomax.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0fdeef9c-6fc7-474d-8446-42ac742e161e",
+      "price": null
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/pSVOD210754_92900018?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": null
+     }
+    ]
+   },
+   "title_it": "Finding Harry - L'arte dietro la magia",
+   "backdrop": "https://images.justwatch.com/backdrop/357276400/s1920/finding-harry-the-craft-behind-the-magic.jpg",
+   "desc": "Attraverso interviste ai membri dei team di casting, scenografia, costumi ed effetti speciali, segui il percorso dietro le quinte che ha portato i libri di Harry Potter sul piccolo schermo. Scopri come è stato scelto il nuovo Trio d'Oro e celebra la cura dei dettagli di artisti, artigiani e tecnici che si sono uniti per dare vita al mondo magico.",
+   "runtime": 26,
+   "genres": [
+    "doc"
+   ],
+   "imdb": 6.8,
+   "found": true,
+   "added": "2026-12-28"
+  },
   {
    "slug": "the-hunger-games-sunrise-on-the-reaping",
    "title": "The Hunger Games: Sunrise on the Reaping",

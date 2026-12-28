@@ -138,6 +138,14 @@
   "tmdb": "38",
   "year": 2004
  },
+ "finding-harry-the-craft-behind-the-magic": {
+  "first_seen": "2026-12-28",
+  "jw": "tm2861987",
+  "jw_checked": "2026-12-28",
+  "title": "Finding Harry: The Craft Behind the Magic",
+  "tmdb": "1662432",
+  "year": 2026
+ },
  "good-luck-have-fun-dont-die": {
   "first_seen": "2026-12-04",
   "jw": "tm1602729",
@@ -385,6 +393,14 @@
   "title": "The Dark Knight Rises",
   "tmdb": "49026",
   "year": 2012
+ },
+ "the-dropout": {
+  "first_seen": "2026-12-28",
+  "jw": "tm1338272",
+  "jw_checked": "2026-12-28",
+  "title": "The Dropout",
+  "tmdb": null,
+  "year": 2022
  },
  "the-end-of-oak-street": {
   "first_seen": "2026-12-04",
