@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-28T19:31:49+00:00",
+ "updated": "2026-12-28T19:46:28+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -731,16 +731,16 @@
     ],
     "rent": [
      {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/the-smashing-machine-2025/9d52255d-cdf4-4d86-897e-763bb99322dd",
+      "price": "5,99€"
+     },
+     {
       "name": "Amazon Video",
       "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
       "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3c768706-d144-46bf-896e-2eab8d6861e7",
       "price": "6,99€"
-     },
-     {
-      "name": "CHILI",
-      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
-      "url": "https://it.chili.com/content/the-smashing-machine-2025/9d52255d-cdf4-4d86-897e-763bb99322dd",
-      "price": "7,99€"
      },
      {
       "name": "Rakuten TV",
@@ -766,7 +766,7 @@
       "name": "CHILI",
       "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
       "url": "https://it.chili.com/content/the-smashing-machine-2025/9d52255d-cdf4-4d86-897e-763bb99322dd",
-      "price": "13,99€"
+      "price": "10,99€"
      },
      {
       "name": "Rakuten TV",
@@ -1213,6 +1213,12 @@
       "price": "6,99€"
      },
      {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/la-fine-di-oak-street-2026/e37c3e3d-ee97-48ba-94db-5a3ff4d0f290",
+      "price": "6,99€"
+     },
+     {
       "name": "Rakuten TV",
       "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
       "url": "https://www.rakuten.tv/it/movies/la-fine-di-oak-street",
@@ -1222,12 +1228,6 @@
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
       "url": "https://tv.apple.com/it/movie/the-end-of-oak-street/umc.cmc.zgc43vpna42wfgfi645em0sm?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6788867495",
-      "price": "11,99€"
-     },
-     {
-      "name": "CHILI",
-      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
-      "url": "https://it.chili.com/content/la-fine-di-oak-street-2026/e37c3e3d-ee97-48ba-94db-5a3ff4d0f290",
       "price": "11,99€"
      },
      {
@@ -3624,6 +3624,12 @@
     ],
     "buy": [
      {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/cime-tempestose-2026/8207b03f-20d7-4300-a1c8-553ef75d00ff",
+      "price": "5,99€"
+     },
+     {
       "name": "Amazon Video",
       "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
       "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2bcfdcd0-0738-465a-a24d-94f7af946b13",
@@ -3633,12 +3639,6 @@
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
       "url": "https://tv.apple.com/it/movie/cime-tempestose/umc.cmc.1oyq4d498nwaixjpt8g5hnoeg?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1871345950",
-      "price": "9,99€"
-     },
-     {
-      "name": "CHILI",
-      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
-      "url": "https://it.chili.com/content/cime-tempestose-2026/8207b03f-20d7-4300-a1c8-553ef75d00ff",
       "price": "9,99€"
      },
      {
@@ -3766,7 +3766,7 @@
       "name": "CHILI",
       "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
       "url": "https://it.chili.com/content/hamnet-nel-nome-del-figlio-2025/1e0fb84b-d8f6-4af5-a5ec-235edd6831a0",
-      "price": "3,99€"
+      "price": "2,99€"
      },
      {
       "name": "Rakuten TV",
@@ -3783,6 +3783,12 @@
     ],
     "buy": [
      {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/hamnet-nel-nome-del-figlio-2025/1e0fb84b-d8f6-4af5-a5ec-235edd6831a0",
+      "price": "5,99€"
+     },
+     {
       "name": "Amazon Video",
       "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
       "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.10635317-c01d-45b8-8386-6ee3add2f932",
@@ -3793,12 +3799,6 @@
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
       "url": "https://tv.apple.com/it/movie/hamnet---nel-nome-del-figlio/umc.cmc.p2exlu4b39urhhyqwam13q4r?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1864070947",
       "price": "7,99€"
-     },
-     {
-      "name": "CHILI",
-      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
-      "url": "https://it.chili.com/content/hamnet-nel-nome-del-figlio-2025/1e0fb84b-d8f6-4af5-a5ec-235edd6831a0",
-      "price": "9,99€"
      },
      {
       "name": "Rakuten TV",
