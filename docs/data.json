@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-29T17:02:22+00:00",
+ "updated": "2026-12-29T17:16:28+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -202,44 +202,6 @@
    "imdb": 6.2,
    "found": true,
    "added": "2026-12-10"
-  },
-  {
-   "slug": "dune-part-three",
-   "title": "Dune: Part Three",
-   "year": 2026,
-   "lb": "https://letterboxd.com/film/dune-part-three/",
-   "jw": "https://justwatch.com/it/film/dune-part-three",
-   "poster": "https://images.justwatch.com/poster/347190028/s718/dune-part-three.jpg",
-   "release": "2026-12-15",
-   "offers": {
-    "cinema": [
-     {
-      "name": "Notorious Cinemas",
-      "icon": "https://images.justwatch.com/icon/314799186/s100/notoriouscinemas.png",
-      "url": "https://www.notoriouscinemas.it/generic/scheda.php?id=48637",
-      "price": null
-     },
-     {
-      "name": "Starplex",
-      "icon": "https://images.justwatch.com/icon/315269427/s100/starplex.png",
-      "url": "http://www.romanodilombardia.starplex.it/romanodilombardia/programmazione-sk?idfilm=6028",
-      "price": null
-     }
-    ]
-   },
-   "title_it": "Dune - Parte tre",
-   "backdrop": "https://images.justwatch.com/backdrop/358564615/s1920/dune-part-three.jpg",
-   "desc": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
-   "runtime": 150,
-   "genres": [
-    "act",
-    "drm",
-    "trl",
-    "scf"
-   ],
-   "imdb": 7.8,
-   "found": true,
-   "added": "2026-12-06"
   },
   {
    "slug": "the-secret-life-of-walter-mitty-2013",
