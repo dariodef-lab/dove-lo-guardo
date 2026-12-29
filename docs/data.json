@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-29T20:02:05+00:00",
+ "updated": "2026-12-29T20:16:26+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -43,7 +43,7 @@
    "genres": [
     "doc"
    ],
-   "imdb": 6.8,
+   "imdb": 6.9,
    "found": true,
    "added": "2026-12-28"
   },
@@ -81,7 +81,7 @@
     "trl",
     "scf"
    ],
-   "imdb": 7.4,
+   "imdb": 7.3,
    "found": true,
    "added": "2026-12-28"
   },
@@ -922,7 +922,7 @@
     "drm",
     "scf"
    ],
-   "imdb": 7.5,
+   "imdb": 7.4,
    "found": true,
    "added": "2026-12-04"
   },
