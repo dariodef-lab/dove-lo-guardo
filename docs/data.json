@@ -1,11 +1,409 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-29T22:46:29+00:00",
+ "updated": "2026-12-29T23:02:18+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
  "films": [
+  {
+   "slug": "michael-2026",
+   "title": "Michael",
+   "year": 2026,
+   "lb": "https://letterboxd.com/film/michael-2026/",
+   "jw": "https://justwatch.com/it/film/michael-2025-0",
+   "poster": "https://images.justwatch.com/poster/346268366/s718/michael-2025-0.jpg",
+   "release": "2026-04-22",
+   "offers": {
+    "stream": [
+     {
+      "name": "Now TV",
+      "icon": "https://images.justwatch.com/icon/243753092/s100/nowtv.png",
+      "url": "https://www.nowtv.it/watch/asset/michael/R_635770_HD",
+      "price": null
+     },
+     {
+      "name": "Sky Go",
+      "icon": "https://images.justwatch.com/icon/346742420/s100/skygo.png",
+      "url": "https://skygo.sky.it/",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/michael",
+      "price": "1,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/michael-2026/477c797d-97d6-4ec8-83e4-f55a851c8a7d",
+      "price": "2,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/michael/umc.cmc.655k6wal020m8folvcy526dff?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1891848932",
+      "price": "9,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e550f717-08ac-4492-b350-e06b87c1ad05",
+      "price": "4,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/michael/umc.cmc.655k6wal020m8folvcy526dff?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1891848932",
+      "price": "4,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/michael",
+      "price": "5,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/michael-2026/477c797d-97d6-4ec8-83e4-f55a851c8a7d",
+      "price": "6,99€"
+     }
+    ]
+   },
+   "title_it": "Michael",
+   "backdrop": "https://images.justwatch.com/backdrop/322008367/s1920/michael-2025-0.jpg",
+   "desc": "La storia del celebre musicista Michael Jackson, noto come il Re del Pop.\r\n",
+   "runtime": 127,
+   "genres": [
+    "drm",
+    "hst",
+    "msc"
+   ],
+   "imdb": 7.3,
+   "found": true,
+   "added": "2026-12-29"
+  },
+  {
+   "slug": "the-hunger-games-mockingjay-part-2",
+   "title": "The Hunger Games: Mockingjay – Part 2",
+   "year": 2015,
+   "lb": "https://letterboxd.com/film/the-hunger-games-mockingjay-part-2/",
+   "jw": "https://justwatch.com/it/film/the-hunger-games-mockingjay-part-2",
+   "poster": "https://images.justwatch.com/poster/340509056/s718/the-hunger-games-mockingjay-part-2.jpg",
+   "release": "2015-11-18",
+   "offers": {
+    "stream": [
+     {
+      "name": "Amazon Prime Video",
+      "icon": "https://images.justwatch.com/icon/322992749/s100/amazonprimevideo.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7d822c7c-5302-4099-a8c2-a367c9f791dc",
+      "price": null
+     },
+     {
+      "name": "Amazon Prime Video with Ads",
+      "icon": "https://images.justwatch.com/icon/322992746/s100/amazonprimevideowithads.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7d822c7c-5302-4099-a8c2-a367c9f791dc",
+      "price": null
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/pSVOD272063_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7d822c7c-5302-4099-a8c2-a367c9f791dc",
+      "price": "2,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/hunger-games-il-canto-della-rivolta-parte-2-2015/0fa2d375-1b81-44c4-965a-fcacb28988e4",
+      "price": "2,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/hunger-games-il-canto-della-rivolta-parte-2/umc.cmc.37ja072ck7v26jgowe1soqbdy?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1056392117",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/hunger-games-il-canto-della-rivolta-parte-2-4620e1ef-59c6-46c7-8c26-158e48b394a6",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7d822c7c-5302-4099-a8c2-a367c9f791dc",
+      "price": "7,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/hunger-games-il-canto-della-rivolta-parte-2/umc.cmc.37ja072ck7v26jgowe1soqbdy?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1056392117",
+      "price": "7,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/hunger-games-il-canto-della-rivolta-parte-2-2015/0fa2d375-1b81-44c4-965a-fcacb28988e4",
+      "price": "7,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/hunger-games-il-canto-della-rivolta-parte-2-4620e1ef-59c6-46c7-8c26-158e48b394a6",
+      "price": "7,99€"
+     }
+    ]
+   },
+   "title_it": "Hunger Games: Il canto della rivolta - Parte 2",
+   "backdrop": "https://images.justwatch.com/backdrop/185347246/s1920/the-hunger-games-mockingjay-part-2.jpg",
+   "desc": "La resistenza si sta facendo sotto. I distretti ribelli sono ormai tutti riuniti sotto un'unica bandiera, quella dei ribelli, e sta per iniziare la marcia verso Panem, prenderla equivale a destituire il regime. Katniss è l'arma numero uno della resistenza, non per le sue doti di stratega o per la sua abilità sul campo, ma per la sua immagine. Prima sfruttata come volto simbolo dell'intrattenimento e della distrazione di massa, ora è invece diventata il corpo della ribellione, l'unica a cui la massa dia ascolto, l'unica a cui tutti credano anche se la sua immagine è stata continuamente manipolata. Per questo motivo decide di abbandonare i ribelli e di cercare di trovare la sua vendetta e uccidere il presidente Snow da sola. Ora tutti la vogliono morta però: la vuole morta Peeta, che ha subito il lavaggio del cervello; la vuole morta il presidente Snow; la vuole morta la resistenza, perché diventerebbe un martire e unirebbe ancora di più le truppe.",
+   "runtime": 137,
+   "genres": [
+    "act",
+    "trl",
+    "scf",
+    "eur"
+   ],
+   "imdb": 6.6,
+   "found": true,
+   "added": "2026-12-29"
+  },
+  {
+   "slug": "the-hunger-games-mockingjay-part-1",
+   "title": "The Hunger Games: Mockingjay – Part 1",
+   "year": 2014,
+   "lb": "https://letterboxd.com/film/the-hunger-games-mockingjay-part-1/",
+   "jw": "https://justwatch.com/it/film/the-hunger-games-mockingjay-part-1",
+   "poster": "https://images.justwatch.com/poster/340517567/s718/the-hunger-games-mockingjay-part-1.jpg",
+   "release": "2014-11-19",
+   "offers": {
+    "stream": [
+     {
+      "name": "Amazon Prime Video",
+      "icon": "https://images.justwatch.com/icon/322992749/s100/amazonprimevideo.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a64e7077-9e2a-4c9d-956a-697b8d098848",
+      "price": null
+     },
+     {
+      "name": "Amazon Prime Video with Ads",
+      "icon": "https://images.justwatch.com/icon/322992746/s100/amazonprimevideowithads.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a64e7077-9e2a-4c9d-956a-697b8d098848",
+      "price": null
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/pSVOD222488_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a64e7077-9e2a-4c9d-956a-697b8d098848",
+      "price": "2,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/hunger-games-il-canto-della-rivolta-parte-i-2014/fb35de61-a7b8-4ec1-80de-16d9f359dbe9",
+      "price": "2,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/hunger-games-il-canto-della-rivolta---parte-1/umc.cmc.mpg70roi67930oo7b35cl39v?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A947984177",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/hunger-games-il-canto-della-rivolta-parte-1",
+      "price": "3,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a64e7077-9e2a-4c9d-956a-697b8d098848",
+      "price": "7,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/hunger-games-il-canto-della-rivolta---parte-1/umc.cmc.mpg70roi67930oo7b35cl39v?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A947984177",
+      "price": "7,99€"
+     },
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/hunger-games-il-canto-della-rivolta-parte-i-2014/fb35de61-a7b8-4ec1-80de-16d9f359dbe9",
+      "price": "7,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/hunger-games-il-canto-della-rivolta-parte-1",
+      "price": "7,99€"
+     }
+    ]
+   },
+   "title_it": "Hunger Games: Il canto della rivolta - Parte 1",
+   "backdrop": "https://images.justwatch.com/backdrop/335475871/s1920/the-hunger-games-mockingjay-part-1.jpg",
+   "desc": "Katniss Everdeen (Jennifer Lawrence) si trova ora nel Distretto 13 dopo aver annientato i giochi per sempre. Sotto la guida della Presidente Coin (Julianne Moore) e i consigli dei suoi fidati amici, Katniss spiega le sue ali in una battaglia per salvare Peeta (Josh Hutcherson) e un intero Paese incoraggiato dalla sua forza.",
+   "runtime": 123,
+   "genres": [
+    "act",
+    "trl",
+    "scf"
+   ],
+   "imdb": 6.6,
+   "found": true,
+   "added": "2026-12-29"
+  },
+  {
+   "slug": "the-hunger-games-the-ballad-of-songbirds-snakes",
+   "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+   "year": 2023,
+   "lb": "https://letterboxd.com/film/the-hunger-games-the-ballad-of-songbirds-snakes/",
+   "jw": "https://justwatch.com/it/film/hunger-games-la-ballata-dellusignolo-e-del-serpente",
+   "poster": "https://images.justwatch.com/poster/309933530/s718/hunger-games-la-ballata-dellusignolo-e-del-serpente.jpg",
+   "release": "2023-11-15",
+   "offers": {
+    "stream": [
+     {
+      "name": "Amazon Prime Video",
+      "icon": "https://images.justwatch.com/icon/322992749/s100/amazonprimevideo.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4688a42c-9563-43d8-a422-d9b68ac2ceb3",
+      "price": null
+     },
+     {
+      "name": "Amazon Prime Video with Ads",
+      "icon": "https://images.justwatch.com/icon/322992746/s100/amazonprimevideowithads.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4688a42c-9563-43d8-a422-d9b68ac2ceb3",
+      "price": null
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/pSVOD64027_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": null
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4688a42c-9563-43d8-a422-d9b68ac2ceb3",
+      "price": "3,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/hunger-games-la-ballata-dellusignolo-e-del-serpente/umc.cmc.4vck516h5k6fsg7r7srnfyp4w?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1729975365",
+      "price": "3,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/hunger-games-la-ballata-dell-usignolo-e-del-serpente",
+      "price": "4,99€"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4688a42c-9563-43d8-a422-d9b68ac2ceb3",
+      "price": "9,99€"
+     },
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/hunger-games-la-ballata-dellusignolo-e-del-serpente/umc.cmc.4vck516h5k6fsg7r7srnfyp4w?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1729975365",
+      "price": "10,99€"
+     },
+     {
+      "name": "Rakuten TV",
+      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
+      "url": "https://www.rakuten.tv/it/movies/hunger-games-la-ballata-dell-usignolo-e-del-serpente",
+      "price": "11,99€"
+     }
+    ]
+   },
+   "title_it": "Hunger Games: La ballata dell'usignolo e del serpente",
+   "backdrop": "https://images.justwatch.com/backdrop/305251909/s1920/hunger-games-la-ballata-dellusignolo-e-del-serpente.jpg",
+   "desc": "Molto prima delle avventure di Hunger Games, Coriolanus Snow è un giovane ragazzo deciso a riabilitare il nome della sua famiglia caduta in disgrazia. La decima edizione degli Hunger Games si avvicina, e Snow è nominato mentore di Lucy Grey Baird, la ragazza tributo del miserabile Distretto 12.",
+   "runtime": 157,
+   "genres": [
+    "act",
+    "scf"
+   ],
+   "imdb": 6.6,
+   "found": true,
+   "added": "2026-12-29"
+  },
+  {
+   "slug": "werwulf",
+   "title": "Werwulf",
+   "year": 2026,
+   "lb": "https://letterboxd.com/film/werwulf/",
+   "jw": "https://justwatch.com/it/film/werwulf",
+   "poster": "https://images.justwatch.com/poster/359658084/s718/werwulf.jpg",
+   "release": "2026-12-24",
+   "offers": {
+    "cinema": [
+     {
+      "name": "Notorious Cinemas",
+      "icon": "https://images.justwatch.com/icon/314799186/s100/notoriouscinemas.png",
+      "url": "https://www.notoriouscinemas.it/generic/scheda.php?id=49032",
+      "price": null
+     },
+     {
+      "name": "Starplex",
+      "icon": "https://images.justwatch.com/icon/315269427/s100/starplex.png",
+      "url": "http://www.maranovicentino.starplex.it/maranovi/programmazione-sk?idfilm=6265",
+      "price": null
+     },
+     {
+      "name": "The Space Cinema",
+      "icon": "https://images.justwatch.com/icon/314533789/s100/thespacecinema.png",
+      "url": "https://www.thespacecinema.it/film/werwulf",
+      "price": null
+     }
+    ]
+   },
+   "title_it": "Licantropo",
+   "backdrop": "https://images.justwatch.com/backdrop/354987824/s1920/werwulf.jpg",
+   "desc": "Nella Gran Bretagna medievale, una creatura misteriosa si aggira per la campagna nebbiosa, trasformando il folklore locale in una realtà terrificante mentre gli abitanti del villaggio affrontano un'antica minaccia soprannaturale.",
+   "runtime": 120,
+   "genres": [
+    "hrr",
+    "trl"
+   ],
+   "imdb": 7.5,
+   "found": true,
+   "added": "2026-12-29"
+  },
   {
    "slug": "finding-harry-the-craft-behind-the-magic",
    "title": "Finding Harry: The Craft Behind the Magic",

@@ -242,6 +242,14 @@
   "tmdb": "19",
   "year": 1927
  },
+ "michael-2026": {
+  "first_seen": "2026-12-29",
+  "jw": "tm1436931",
+  "jw_checked": "2026-12-29",
+  "title": "Michael",
+  "tmdb": "936075",
+  "year": 2026
+ },
  "millers-crossing": {
   "first_seen": "2026-12-04",
   "jw": "tm153756",
@@ -450,6 +458,22 @@
   "tmdb": "398173",
   "year": 2018
  },
+ "the-hunger-games-mockingjay-part-1": {
+  "first_seen": "2026-12-29",
+  "jw": "tm158648",
+  "jw_checked": "2026-12-29",
+  "title": "The Hunger Games: Mockingjay – Part 1",
+  "tmdb": "131631",
+  "year": 2014
+ },
+ "the-hunger-games-mockingjay-part-2": {
+  "first_seen": "2026-12-29",
+  "jw": "tm133531",
+  "jw_checked": "2026-12-29",
+  "title": "The Hunger Games: Mockingjay – Part 2",
+  "tmdb": "131634",
+  "year": 2015
+ },
  "the-hunger-games-sunrise-on-the-reaping": {
   "first_seen": "2026-12-28",
   "jw": "tm1497365",
@@ -457,6 +481,14 @@
   "title": "The Hunger Games: Sunrise on the Reaping",
   "tmdb": "1300968",
   "year": 2026
+ },
+ "the-hunger-games-the-ballad-of-songbirds-snakes": {
+  "first_seen": "2026-12-29",
+  "jw": "tm1150069",
+  "jw_checked": "2026-12-29",
+  "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+  "tmdb": "695721",
+  "year": 2023
  },
  "the-hunt-2012": {
   "first_seen": "2026-12-04",
@@ -617,6 +649,14 @@
   "title": "Under the Skin",
   "tmdb": "97370",
   "year": 2013
+ },
+ "werwulf": {
+  "first_seen": "2026-12-29",
+  "jw": "tm1588155",
+  "jw_checked": "2026-12-29",
+  "title": "Werwulf",
+  "tmdb": "1421903",
+  "year": 2026
  },
  "whats-eating-gilbert-grape": {
   "first_seen": "2026-12-04",
