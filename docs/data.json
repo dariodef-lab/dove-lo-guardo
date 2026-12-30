@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-30T08:16:32+00:00",
+ "updated": "2026-12-30T08:31:56+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -1310,7 +1310,16 @@
    "jw": "https://justwatch.com/it/film/untitled-alejandro-g-inarritu-film",
    "poster": "https://images.justwatch.com/poster/355006336/s718/untitled-alejandro-g-inarritu-film.jpg",
    "release": "2026-09-28",
-   "offers": {},
+   "offers": {
+    "buy": [
+     {
+      "name": "CHILI",
+      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
+      "url": "https://it.chili.com/content/digger-2026/917480ed-1f15-4b40-bf85-fe0b6f116b24",
+      "price": "14,99€"
+     }
+    ]
+   },
    "title_it": "Digger",
    "backdrop": "https://images.justwatch.com/backdrop/350387153/s1920/untitled-alejandro-g-inarritu-film.jpg",
    "desc": "Su richiesta del presidente degli Stati Uniti, il magnate del petrolio Digger Rockwell deve salvare la Terra da un disastro ambientale causato dalla sua stessa azienda.",
