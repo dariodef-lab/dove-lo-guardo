@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-30T13:16:54+00:00",
+ "updated": "2026-12-30T13:31:55+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -1312,6 +1312,12 @@
    "release": "2026-09-28",
    "offers": {
     "buy": [
+     {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/digger/umc.cmc.65rojvduq1urqor9zvraro48w?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6834037085",
+      "price": "13,99€"
+     },
      {
       "name": "CHILI",
       "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
