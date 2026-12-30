@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-30T13:46:36+00:00",
+ "updated": "2026-12-30T14:02:04+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -1312,6 +1312,12 @@
    "release": "2026-09-28",
    "offers": {
     "buy": [
+     {
+      "name": "Amazon Video",
+      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.adcf011f-ff5e-4192-bdb2-2385f40136dc",
+      "price": "13,99€"
+     },
      {
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
