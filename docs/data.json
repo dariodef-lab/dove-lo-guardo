@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-30T23:02:00+00:00",
+ "updated": "2026-12-30T23:16:35+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -1795,18 +1795,6 @@
       "name": "Netflix",
       "icon": "https://images.justwatch.com/icon/207360008/s100/netflix.png",
       "url": "https://www.netflix.com/title/70213514",
-      "price": null
-     },
-     {
-      "name": "Now TV",
-      "icon": "https://images.justwatch.com/icon/243753092/s100/nowtv.png",
-      "url": "https://www.nowtv.it/watch/asset/il-cavaliere-oscuro-il-ritorno/R_179066_HD",
-      "price": null
-     },
-     {
-      "name": "Sky Go",
-      "icon": "https://images.justwatch.com/icon/346742420/s100/skygo.png",
-      "url": "https://skygo.sky.it/",
       "price": null
      },
      {
