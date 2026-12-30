@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-30T18:37:25+00:00",
+ "updated": "2026-12-30T18:46:35+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -441,7 +441,7 @@
    "genres": [
     "doc"
    ],
-   "imdb": 6.9,
+   "imdb": 6.8,
    "found": true,
    "added": "2026-12-28"
   },
