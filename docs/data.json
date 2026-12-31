@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-31T00:02:20+00:00",
+ "updated": "2026-12-31T00:06:00+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -4068,12 +4068,6 @@
       "name": "Artiflix",
       "icon": "https://images.justwatch.com/icon/339924825/s100/artflix.png",
       "url": "https://www.td3j0sk.com/2KJ22T61/KF6NB2N",
-      "price": null
-     },
-     {
-      "name": "MUBI",
-      "icon": "https://images.justwatch.com/icon/164970114/s100/mubi.png",
-      "url": "https://mubi.com/films/metropolis",
       "price": null
      },
      {
