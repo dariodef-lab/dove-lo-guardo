@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-31T22:16:55+00:00",
+ "updated": "2026-12-31T22:31:44+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -372,6 +372,12 @@
    "release": "2026-12-24",
    "offers": {
     "cinema": [
+     {
+      "name": "Cinelandia",
+      "icon": "https://images.justwatch.com/icon/314582947/s100/cinelandia.png",
+      "url": "https://www.cinelandia.it/werwulf/",
+      "price": null
+     },
      {
       "name": "Notorious Cinemas",
       "icon": "https://images.justwatch.com/icon/314799186/s100/notoriouscinemas.png",
