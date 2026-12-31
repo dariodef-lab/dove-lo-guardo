@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-31T22:46:32+00:00",
+ "updated": "2026-12-31T23:02:10+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -3639,18 +3639,6 @@
    "release": "1963-03-28",
    "offers": {
     "stream": [
-     {
-      "name": "Now TV",
-      "icon": "https://images.justwatch.com/icon/243753092/s100/nowtv.png",
-      "url": "https://www.nowtv.it/watch/asset/gli-uccelli/R_203791_HD",
-      "price": null
-     },
-     {
-      "name": "Sky Go",
-      "icon": "https://images.justwatch.com/icon/346742420/s100/skygo.png",
-      "url": "https://skygo.sky.it/",
-      "price": null
-     },
      {
       "name": "Timvision",
       "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
