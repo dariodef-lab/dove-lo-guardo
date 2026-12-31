@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-31T23:02:10+00:00",
+ "updated": "2026-12-31T23:16:30+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -857,12 +857,6 @@
      }
     ],
     "buy": [
-     {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9657c3d2-8c21-44b7-a6d3-fa3351c80928",
-      "price": "4,99€"
-     },
      {
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
@@ -2411,12 +2405,6 @@
       "price": null
      },
      {
-      "name": "Now TV",
-      "icon": "https://images.justwatch.com/icon/243753092/s100/nowtv.png",
-      "url": "https://www.nowtv.it/watch/asset/will-hunting-genio-ribelle/R_587934_HD",
-      "price": null
-     },
-     {
       "name": "Paramount Plus",
       "icon": "https://images.justwatch.com/icon/242706661/s100/paramountplus.png",
       "url": "https://www.paramountplus.com/movies/good-will-hunting/TJVP4hMKvPO3rGPArWlM1IC_53Vu21D_?searchReferral=",
@@ -2426,12 +2414,6 @@
       "name": "Paramount+ Amazon Channel",
       "icon": "https://images.justwatch.com/icon/246478651/s100/amazonparamountplus.png",
       "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.412fa607-dde3-4bd7-91c2-c3fe10af9de4",
-      "price": null
-     },
-     {
-      "name": "Sky Go",
-      "icon": "https://images.justwatch.com/icon/346742420/s100/skygo.png",
-      "url": "https://skygo.sky.it/",
       "price": null
      },
      {
@@ -3492,6 +3474,14 @@
    "poster": "https://images.justwatch.com/poster/48084952/s718/chiamami-col-tuo-nome.jpg",
    "release": "2017-10-01",
    "offers": {
+    "stream": [
+     {
+      "name": "Sony Pictures Core Amazon Channel",
+      "icon": "https://images.justwatch.com/icon/347188102/s100/amazonspcore.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.825fe455-5a7f-4f29-9505-fd634b3edc09",
+      "price": null
+     }
+    ],
     "rent": [
      {
       "name": "Amazon Video",
@@ -4077,12 +4067,6 @@
       "price": null
      },
      {
-      "name": "MUBI Amazon Channel",
-      "icon": "https://images.justwatch.com/icon/241732473/s100/amazonmubi.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1542531d-ca90-4db4-9e1b-086770f1e0cb",
-      "price": null
-     },
-     {
       "name": "Timvision",
       "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
       "url": "https://www.timvision.it/h/pSVOD42411_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
@@ -4346,6 +4330,14 @@
    "poster": "https://images.justwatch.com/poster/8679487/s718/hiroshima-mon-amour.jpg",
    "release": "1959-06-10",
    "offers": {
+    "stream": [
+     {
+      "name": "MUBI Amazon Channel",
+      "icon": "https://images.justwatch.com/icon/241732473/s100/amazonmubi.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6346fefa-6657-4a2a-a80c-4f7413787a55",
+      "price": null
+     }
+    ],
     "rent": [
      {
       "name": "Amazon Video",
@@ -4792,6 +4784,14 @@
    "poster": "https://images.justwatch.com/poster/61076433/s718/il-cielo-sopra-berlino.jpg",
    "release": "1987-09-23",
    "offers": {
+    "stream": [
+     {
+      "name": "MUBI Amazon Channel",
+      "icon": "https://images.justwatch.com/icon/241732473/s100/amazonmubi.png",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.42389950-8561-4b84-a167-adf2ec216f2c",
+      "price": null
+     }
+    ],
     "rent": [
      {
       "name": "CHILI",
@@ -4997,18 +4997,6 @@
    "release": "1960-06-22",
    "offers": {
     "stream": [
-     {
-      "name": "Now TV",
-      "icon": "https://images.justwatch.com/icon/243753092/s100/nowtv.png",
-      "url": "https://www.nowtv.it/watch/asset/psyco/R_203782_HD",
-      "price": null
-     },
-     {
-      "name": "Sky Go",
-      "icon": "https://images.justwatch.com/icon/346742420/s100/skygo.png",
-      "url": "https://skygo.sky.it/",
-      "price": null
-     },
      {
       "name": "Timvision",
       "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
