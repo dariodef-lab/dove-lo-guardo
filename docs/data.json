@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-31T08:02:09+00:00",
+ "updated": "2026-12-31T08:16:54+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -3081,6 +3081,12 @@
    "release": "1998-07-24",
    "offers": {
     "stream": [
+     {
+      "name": "Disney Plus",
+      "icon": "https://images.justwatch.com/icon/313118777/s100/disneyplus.png",
+      "url": "https://www.disneyplus.com/browse/entity-140e577e-315b-47d4-9caa-7419b79c3b80",
+      "price": null
+     },
      {
       "name": "Infinity Selection Amazon Channel",
       "icon": "https://images.justwatch.com/icon/292990286/s100/amazoninfinity.png",
