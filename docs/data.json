@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2026-12-31T11:16:30+00:00",
+ "updated": "2026-12-31T11:32:02+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -1323,6 +1323,12 @@
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
       "url": "https://tv.apple.com/it/movie/digger/umc.cmc.65rojvduq1urqor9zvraro48w?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6834037085",
       "price": "13,99€"
+     },
+     {
+      "name": "Timvision",
+      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
+      "url": "https://www.timvision.it/h/TVOD60239256_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
+      "price": "14,90€"
      },
      {
       "name": "CHILI",
