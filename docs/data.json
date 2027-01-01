@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2027-01-01T14:31:45+00:00",
+ "updated": "2027-01-01T14:46:21+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -858,16 +858,16 @@
     ],
     "buy": [
      {
+      "name": "Apple TV Store",
+      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
+      "url": "https://tv.apple.com/it/movie/babylon/umc.cmc.7kk8f30mb8n6pilf1evoeys7g?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1658502468",
+      "price": "4,99€"
+     },
+     {
       "name": "Amazon Video",
       "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
       "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9657c3d2-8c21-44b7-a6d3-fa3351c80928",
       "price": "5,99€"
-     },
-     {
-      "name": "Apple TV Store",
-      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
-      "url": "https://tv.apple.com/it/movie/babylon/umc.cmc.7kk8f30mb8n6pilf1evoeys7g?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1658502468",
-      "price": "9,99€"
      },
      {
       "name": "Rakuten TV",
