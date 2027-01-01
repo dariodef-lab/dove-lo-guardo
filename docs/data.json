@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2027-01-01T13:01:54+00:00",
+ "updated": "2027-01-01T13:16:45+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -1807,6 +1807,12 @@
       "name": "Netflix",
       "icon": "https://images.justwatch.com/icon/207360008/s100/netflix.png",
       "url": "https://www.netflix.com/title/70213514",
+      "price": null
+     },
+     {
+      "name": "Sky Go",
+      "icon": "https://images.justwatch.com/icon/346742420/s100/skygo.png",
+      "url": "https://skygo.sky.it/",
       "price": null
      },
      {
