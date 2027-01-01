@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2027-01-01T20:31:49+00:00",
+ "updated": "2027-01-01T20:46:31+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -1943,7 +1943,7 @@
       "name": "Amazon Video",
       "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
       "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f2af4c2f-8bf6-e4ce-7374-78b5e4fdb44b",
-      "price": "4,99€"
+      "price": "8,99€"
      },
      {
       "name": "Apple TV Store",
