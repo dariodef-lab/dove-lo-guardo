@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2027-01-02T05:32:08+00:00",
+ "updated": "2027-01-02T05:46:26+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -2771,14 +2771,6 @@
    "poster": "https://images.justwatch.com/poster/314704583/s718/1408.jpg",
    "release": "2007-06-22",
    "offers": {
-    "free": [
-     {
-      "name": "Plex",
-      "icon": "https://images.justwatch.com/icon/301832745/s100/plex.png",
-      "url": "https://watch.plex.tv/movie/1408-2007?catalog=1&utm_content=5d77682c8718ba001e312aee&utm_medium=deeplink&utm_source=justWatch-v2-catalog&autoplay=1",
-      "price": null
-     }
-    ],
     "rent": [
      {
       "name": "Amazon Video",
