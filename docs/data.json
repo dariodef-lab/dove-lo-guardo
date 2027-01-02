@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2027-01-02T01:31:45+00:00",
+ "updated": "2027-01-02T01:46:49+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -4249,6 +4249,12 @@
    "offers": {
     "stream": [
      {
+      "name": "MUBI",
+      "icon": "https://images.justwatch.com/icon/164970114/s100/mubi.png",
+      "url": "https://mubi.com/films/hiroshima-mon-amour",
+      "price": null
+     },
+     {
       "name": "MUBI Amazon Channel",
       "icon": "https://images.justwatch.com/icon/241732473/s100/amazonmubi.png",
       "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6346fefa-6657-4a2a-a80c-4f7413787a55",
@@ -4702,6 +4708,12 @@
    "release": "1987-09-23",
    "offers": {
     "stream": [
+     {
+      "name": "MUBI",
+      "icon": "https://images.justwatch.com/icon/164970114/s100/mubi.png",
+      "url": "https://mubi.com/films/wings-of-desire",
+      "price": null
+     },
      {
       "name": "MUBI Amazon Channel",
       "icon": "https://images.justwatch.com/icon/241732473/s100/amazonmubi.png",
