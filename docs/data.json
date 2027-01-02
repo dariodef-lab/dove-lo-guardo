@@ -1,11 +1,32 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2027-01-02T10:16:44+00:00",
+ "updated": "2027-01-02T10:32:01+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
  "films": [
+  {
+   "slug": "anything-but-ghosts",
+   "title": "Anything But Ghosts",
+   "year": 2027,
+   "lb": "https://letterboxd.com/film/anything-but-ghosts/",
+   "jw": "https://justwatch.com/it/film/anything-but-ghosts",
+   "poster": "https://images.justwatch.com/poster/355375629/s718/anything-but-ghosts.jpg",
+   "release": "2027-05-05",
+   "offers": {},
+   "title_it": "Anything But Ghosts",
+   "backdrop": "https://images.justwatch.com/backdrop/347873526/s1920/anything-but-ghosts.jpg",
+   "desc": "When a group of fame-seeking wannabe \"ghosthunters\" find themselves in over their heads, things spiral wildly and terrifyingly out of control.",
+   "runtime": 0,
+   "genres": [
+    "cmy",
+    "hrr"
+   ],
+   "imdb": null,
+   "found": true,
+   "added": "2027-01-02"
+  },
   {
    "slug": "michael-2026",
    "title": "Michael",
