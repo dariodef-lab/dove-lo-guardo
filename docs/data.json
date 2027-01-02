@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2027-01-02T14:16:22+00:00",
+ "updated": "2027-01-02T14:31:45+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -2054,7 +2054,7 @@
    "title_it": "Under the Skin",
    "backdrop": "https://images.justwatch.com/backdrop/302450018/s1920/under-the-skin.jpg",
    "desc": "Salvata in extremis dalla morte da un enigmatico Bad Man, una giovane aliena viene mandata sulla Terra con il compito di annientare l'umanità. Assunte sembianze da donna e il nome di Laura Flynn (Scarlett Johansson), comincia a seminare vittime per le colline scozzesi ricorrendo al sesso, unica arma a sua disposizione. Con il passare del tempo, però, Laura comincia ad assaporare i benefici apportati dall'essere umano e inaspettatamente mostra i primi segni di un tenero sentimento quando è attratta  da un uomo di mezza età, andando contro agli scopi per cui era stata mandata sulla Terra.",
-   "runtime": 107,
+   "runtime": 108,
    "genres": [
     "drm",
     "hrr",
@@ -3056,12 +3056,6 @@
       "price": "2,99€"
      },
      {
-      "name": "Timvision",
-      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
-      "url": "https://www.timvision.it/h/TVOD50297272_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
-      "price": "2,99€"
-     },
-     {
       "name": "Apple TV Store",
       "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
       "url": "https://tv.apple.com/it/movie/salvate-il-soldato-ryan/umc.cmc.42f75umn5z16fkpofphe4re85?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A661279226",
@@ -3092,12 +3086,6 @@
       "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
       "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9b56b999-8e52-4354-9915-03d43db4ffd5",
       "price": "5,99€"
-     },
-     {
-      "name": "Timvision",
-      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
-      "url": "https://www.timvision.it/h/TVOD50297272_92900100?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
-      "price": "7,90€"
      },
      {
       "name": "Apple TV Store",
