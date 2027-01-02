@@ -1,7 +1,7 @@
 {
  "user": "dariodef",
  "country": "IT",
- "updated": "2027-01-02T00:31:58+00:00",
+ "updated": "2027-01-02T00:46:31+00:00",
  "letterboxd_ok": true,
  "first_run": "2026-12-04",
  "errors": [],
@@ -180,101 +180,6 @@
     "trl",
     "scf",
     "eur"
-   ],
-   "imdb": 6.6,
-   "found": true,
-   "added": "2026-12-29"
-  },
-  {
-   "slug": "the-hunger-games-mockingjay-part-1",
-   "title": "The Hunger Games: Mockingjay – Part 1",
-   "year": 2014,
-   "lb": "https://letterboxd.com/film/the-hunger-games-mockingjay-part-1/",
-   "jw": "https://justwatch.com/it/film/the-hunger-games-mockingjay-part-1",
-   "poster": "https://images.justwatch.com/poster/340517567/s718/the-hunger-games-mockingjay-part-1.jpg",
-   "release": "2014-11-19",
-   "offers": {
-    "stream": [
-     {
-      "name": "Amazon Prime Video",
-      "icon": "https://images.justwatch.com/icon/322992749/s100/amazonprimevideo.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a64e7077-9e2a-4c9d-956a-697b8d098848",
-      "price": null
-     },
-     {
-      "name": "Amazon Prime Video with Ads",
-      "icon": "https://images.justwatch.com/icon/322992746/s100/amazonprimevideowithads.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a64e7077-9e2a-4c9d-956a-697b8d098848",
-      "price": null
-     },
-     {
-      "name": "Timvision",
-      "icon": "https://images.justwatch.com/icon/344848278/s100/timvision.png",
-      "url": "https://www.timvision.it/h/pSVOD222488_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app",
-      "price": null
-     }
-    ],
-    "rent": [
-     {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a64e7077-9e2a-4c9d-956a-697b8d098848",
-      "price": "2,99€"
-     },
-     {
-      "name": "CHILI",
-      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
-      "url": "https://it.chili.com/content/hunger-games-il-canto-della-rivolta-parte-i-2014/fb35de61-a7b8-4ec1-80de-16d9f359dbe9",
-      "price": "2,99€"
-     },
-     {
-      "name": "Apple TV Store",
-      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
-      "url": "https://tv.apple.com/it/movie/hunger-games-il-canto-della-rivolta---parte-1/umc.cmc.mpg70roi67930oo7b35cl39v?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A947984177",
-      "price": "3,99€"
-     },
-     {
-      "name": "Rakuten TV",
-      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
-      "url": "https://www.rakuten.tv/it/movies/hunger-games-il-canto-della-rivolta-parte-1",
-      "price": "3,99€"
-     }
-    ],
-    "buy": [
-     {
-      "name": "Amazon Video",
-      "icon": "https://images.justwatch.com/icon/340823436/s100/amazon.png",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a64e7077-9e2a-4c9d-956a-697b8d098848",
-      "price": "7,99€"
-     },
-     {
-      "name": "Apple TV Store",
-      "icon": "https://images.justwatch.com/icon/338253243/s100/itunes.png",
-      "url": "https://tv.apple.com/it/movie/hunger-games-il-canto-della-rivolta---parte-1/umc.cmc.mpg70roi67930oo7b35cl39v?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A947984177",
-      "price": "7,99€"
-     },
-     {
-      "name": "CHILI",
-      "icon": "https://images.justwatch.com/icon/335773758/s100/chili.png",
-      "url": "https://it.chili.com/content/hunger-games-il-canto-della-rivolta-parte-i-2014/fb35de61-a7b8-4ec1-80de-16d9f359dbe9",
-      "price": "7,99€"
-     },
-     {
-      "name": "Rakuten TV",
-      "icon": "https://images.justwatch.com/icon/128599720/s100/wuaki.png",
-      "url": "https://www.rakuten.tv/it/movies/hunger-games-il-canto-della-rivolta-parte-1",
-      "price": "7,99€"
-     }
-    ]
-   },
-   "title_it": "Hunger Games: Il canto della rivolta - Parte 1",
-   "backdrop": "https://images.justwatch.com/backdrop/335475871/s1920/the-hunger-games-mockingjay-part-1.jpg",
-   "desc": "Katniss Everdeen (Jennifer Lawrence) si trova ora nel Distretto 13 dopo aver annientato i giochi per sempre. Sotto la guida della Presidente Coin (Julianne Moore) e i consigli dei suoi fidati amici, Katniss spiega le sue ali in una battaglia per salvare Peeta (Josh Hutcherson) e un intero Paese incoraggiato dalla sua forza.",
-   "runtime": 123,
-   "genres": [
-    "act",
-    "trl",
-    "scf"
    ],
    "imdb": 6.6,
    "found": true,
